@@ -1,0 +1,499 @@
+[
+  {
+    "id": "06c5ba69-5e3d-46da-a858-4bf3e22ecad2",
+    "text": "ما هو الوسيط الذي تختاره للحصول على صيانة منخفضة ومساعدة كاملة؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7131e9b-3de5-4c42-87bc-feac26d3f73c",
+        "text": "خدمة شاملة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "eac70a47-c4fa-47ec-8857-5b2286cc8c15",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "265c5ec9-2623-4a3c-a360-d6a116567a19",
+        "text": "مستشار روبو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9278c106-b1bc-4c58-9248-d92c665b914a",
+        "text": "تخفيض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3",
+    "text": "ما نوع الوسطاء الأتمتة الاستثمار ويستخدمون التكنولوجيا لإدارة محفظتك؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1f9e94b7-fa5d-4679-a48f-91f5b28addf6",
+        "text": "مستشار روبو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_1f9e94b7-fa5d-4679-a48f-91f5b28addf6.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "817a84bb-5ae0-4610-9f61-c17fcbccd77b",
+        "text": "خدمة شاملة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_817a84bb-5ae0-4610-9f61-c17fcbccd77b.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "989d96d0-798c-4cea-bfc3-6fc58c398af4",
+        "text": "تخفيض",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_989d96d0-798c-4cea-bfc3-6fc58c398af4.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "db8c956a-2753-41af-aeab-efa1fe69a64f",
+        "text": "العقارات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_db8c956a-2753-41af-aeab-efa1fe69a64f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "33d006a2-f3e7-4f9c-91d1-c2e13be8a450",
+    "text": "توفر شركات الوساطة <label>0</label> مجموعة واسعة من الخدمات: إدارة الأموال ، والمساعدة الضريبية ، وتخطيط التقاعد ، والبحث وتحليل السوق.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "79fa6bd5-5230-4856-8a3c-3f52bf264d96",
+        "text": "تخفيض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "12260690-a0de-4e2d-abe3-c814e94fa183",
+        "text": "قديم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1596bb56-3a8c-4612-b3ca-124edf589571",
+        "text": "خدمة شاملة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "572cfdf2-d7fd-40e2-a4ba-e4d2490059c1",
+    "text": "ما نوع وسيط أكثر ملاءمة للمبتدئين أو الشباب الذين ليس لديهم الكثير من المال للاستثمار؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92494bb6-ce5b-49b0-b72b-d0497d961d7f",
+        "text": "خدمة شاملة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d20561fb-4ea2-404d-bfcd-14bfbd5e7aac",
+        "text": "مستشار روبو",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c4477da0-2d36-4491-992f-0a4adb9ea91b",
+        "text": "تخفيض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a9ffed17-751e-4fe4-9b25-fca1d7698a08",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "57d81836-2bf2-4152-b360-e73c4286c4a2",
+    "text": "ما الذي يستخدمه وسطاء المستشارين Robo لإدارة محفظتك وأتمتة الاستثمار؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "447528bf-f3f8-4784-b587-beaac0417e90",
+        "text": "التنبؤات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b1e36268-63de-4712-a2d1-abded7351a91",
+        "text": "خبرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0f7a0e6b-04a8-441f-bbe2-2ce8f33dafca",
+        "text": "تكنولوجيا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c6800dc9-c2c7-4b91-9462-abcca9b3517d",
+        "text": "علوم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5a82787d-86ee-4369-848e-0e91fe0e1257",
+    "text": "تتأثر معدلات عمولة <label>0</label> بمستوى الخدمة التي تتلقاها.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3feaf6b5-cf49-4593-b738-9da40847969b",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2f7390e8-163c-4295-8e81-7a92d259978a",
+        "text": "استثمار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a550ebeb-7fbc-4b25-ba09-e8a341725b10",
+        "text": "وسيط",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "61246dc0-37fe-4b0f-8045-ad3d84339ddb",
+    "text": "الوسطاء الخصم هم الأنسب للمستثمرين الذين يحتاجون إلى مساعدة مكثفة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_61246dc0-37fe-4b0f-8045-ad3d84339ddb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d33723dc-a2c7-468a-8aa1-2ad4bf312fee",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "529f9e92-8144-48c5-92e8-20bb8cc6dc3c",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "749bba59-adf4-458b-a32a-3ac8a0f1f0b0",
+    "text": "عادةً ما لا يقدم وسطاء <label>0</label> مشورة استثمارية ولكنهم قد يوفرون الوصول إلى الموارد للتعلم وإجراء البحوث.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c731edd-d95f-4823-bdc6-e63de48e7568",
+        "text": "خدمة شاملة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2dab5f11-8fd0-4d57-9c27-7283283688ef",
+        "text": "إجابات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05240051-6e57-4bed-a1bc-df80d1e51645",
+        "text": "تخفيض",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "780057a2-a397-49dc-9f29-411de76dcc36",
+    "text": "سوف يتقاضى وسطاء الخدمات الكامل دائمًا فرض أقل من سماسرة الخصم ، لكنهم يوفرون أقل بكثير من حيث المشورة والبحث.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_780057a2-a397-49dc-9f29-411de76dcc36.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a5deae38-7acf-4f55-ae7b-eea9698b6dde",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "94c1f508-b874-40ce-a847-8368777cba49",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a105273a-473e-4cad-a996-b3c9f03c142a",
+    "text": "ما نوع الوسطاء الذين يتقاضون رسومًا ثابتة لخدماتهم أو عمولاتهم على الصفقات التي ينفذونها اعتمادًا على حجم الحساب؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cd485d3f-81bb-4766-ac1e-cac8c443f542",
+        "text": "العقارات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_cd485d3f-81bb-4766-ac1e-cac8c443f542.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c3a5200d-e0fb-408a-84e4-5874d04cbbf5",
+        "text": "مستشار روبو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_c3a5200d-e0fb-408a-84e4-5874d04cbbf5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "37e04c1b-ead0-4412-9b7b-70eed2fc7b33",
+        "text": "خدمة شاملة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_37e04c1b-ead0-4412-9b7b-70eed2fc7b33.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "31443df4-290b-42a0-98eb-93af38495cb6",
+        "text": "تخفيض",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_31443df4-290b-42a0-98eb-93af38495cb6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b70b1206-2f73-4e4e-8f35-101094e15f2e",
+    "text": "ما نوع وسيط أكثر ملاءمة للمبتدئين أو الشباب الذين ليس لديهم الكثير من المال للاستثمار؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7b7ec0b-45af-4e1d-aca3-7da729464dde",
+        "text": "خدمة شاملة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_b7b7ec0b-45af-4e1d-aca3-7da729464dde.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ced739fe-7e11-48df-9f5d-43c3989a6a43",
+        "text": "مستشار روبو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_ced739fe-7e11-48df-9f5d-43c3989a6a43.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "aec58580-f717-4a88-bc0a-a97a083bfa8c",
+        "text": "تخفيض",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_aec58580-f717-4a88-bc0a-a97a083bfa8c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "42f01834-5f34-4740-a51f-cb607a690532",
+        "text": "العقارات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_42f01834-5f34-4740-a51f-cb607a690532.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b94876d2-89a0-4ccc-9588-f5544188f3aa",
+    "text": "ما نوع الوسطاء الذين يتقاضون رسومًا ثابتة لخدماتهم أو عمولاتهم على الصفقات التي ينفذونها اعتمادًا على حجم الحساب؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "687a025a-741e-4e70-ab18-71c5bf2e8f24",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d435744b-8a8c-4b7e-b5ac-f432ba11f020",
+        "text": "مستشار روبو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "204959f2-e7f2-4d19-8fa3-84386c63b39d",
+        "text": "خدمة شاملة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "2b2885c8-6053-45fc-8ac4-8bf7c34cf794",
+        "text": "تخفيض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dc7771b7-0a7a-4107-9e60-6d261e3e92bb",
+    "text": "يقوم مستشار Robo بأتمتة الاستثمار ويستخدم التكنولوجيا لإدارة محفظتك.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_dc7771b7-0a7a-4107-9e60-6d261e3e92bb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b463ef43-c3aa-42e6-8e83-5ae94f5f5b19",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b2851475-668d-4885-8e5f-5fe01ece9b54",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fa7aae80-ff17-45c1-aa8d-827d2c7ce73c",
+    "text": "تشمل الأنواع الرئيسية من الوسطاء الخدمات الكاملة والخصم والسماسرة المستشارين.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_fa7aae80-ff17-45c1-aa8d-827d2c7ce73c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cddc10ad-eb05-4315-9607-8d47a06a6cfc",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2123bc80-e9af-44b0-bfd2-66c054666939",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

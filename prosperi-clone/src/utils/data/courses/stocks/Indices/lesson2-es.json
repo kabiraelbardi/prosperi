@@ -1,0 +1,583 @@
+[
+  {
+    "id": "08084a58-6a61-44d5-9472-fb81bee9e59a",
+    "text": "Un índice de mercado es un <label>0</label> de acciones, bonos u otras inversiones.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "35229334-49ec-4722-81d7-a34194da25e4",
+        "text": "nombres",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4d4bef3f-6746-4025-8775-a788b870b379",
+        "text": "precio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cd561af8-71b7-4adb-a107-c6f9bbb9f2bb",
+        "text": "pronósticos",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a06ccb54-7801-4b9f-99d5-784d6eae5026",
+        "text": "actuación",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2b9403e1-945e-450a-95f0-293250bc7ce1",
+        "text": "grupo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "2b67ff7f-9150-41e8-9b62-6e9c1c517369",
+    "text": "Los inversores usan índices para evaluar el <label>0</label> de un mercado determinado.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "00505e5c-94ec-474d-bb66-22ea0b575c9a",
+        "text": "origen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "562a3f88-d705-44e6-8cef-d3c66778252f",
+        "text": "ánimo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e5fb8d26-a5c4-4985-b3fa-52bcd81ccabd",
+        "text": "color",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0a1e2b7b-1a92-44c0-9fe8-109707766d45",
+        "text": "nombre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1289630e-d2c6-4609-80d7-d4584295b627",
+        "text": "actuación",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3cdad154-a38d-4637-b3e2-9e204e70ea04",
+    "text": "Un índice de mercado es un grupo de acciones, bonos u otras inversiones.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_bb223e15-c09a-4847-8e95-c8c858880a8d_3cdad154-a38d-4637-b3e2-9e204e70ea04.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e5f99f38-2a9f-40cf-a879-dc5317b1f39f",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f21aa1ea-c85a-4bf1-bc76-ff2f6d415b03",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "445bbcf7-4ef1-4ef7-9788-63b9429ed54d",
+    "text": "Los inversores usan <label>0</label> para evaluar el <label>1</label> de un mercado determinado.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "28c452a6-f36b-4173-b582-fae3e273b044",
+        "text": "ánimo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7e1acc42-5c3a-4957-bfad-97153bba2ee5",
+        "text": "suerte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5fd8a74e-5057-4113-906f-5c4bb7d7765a",
+        "text": "origen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5c50ddbb-d732-42a1-9c07-6b16f4a24dfb",
+        "text": "tarjetas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "79658b02-1fc7-4d3f-9334-ba0a646e6e1b",
+        "text": "índices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9e07fad7-69f1-49ce-a2c8-f5b45320a43d",
+        "text": "actuación",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4fd9ce3c-ff53-4f43-b840-6af03600284d",
+    "text": "¿Qué puede rastrear el rendimiento de una sola industria, región o mercado en su conjunto?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5dddf3f-3b2d-42e9-91e4-0db76404ef31",
+        "text": "índice de mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ae1a66cf-d0bd-4988-80db-f75e1740e4dd",
+        "text": "existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "57aaec36-163b-49fc-9f67-e0796a90123e",
+        "text": "termómetro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b6742abb-e26c-4aa8-80b5-e116ad3ae680",
+        "text": "tarjetas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5d6da8d8-6efe-4556-a191-f2a8e4e54681",
+    "text": "<label>0</label> es uno de los índices de mercado más utilizados.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7b2b9217-4af1-4009-978a-722fc5208e2f",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "96690fb6-1329-48d1-ac87-66a1510f1191",
+        "text": "Tasa de inflación",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5a7709b1-52b6-481b-8df6-1b3c59aeb393",
+        "text": "Tasa básica",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dcb36c64-823c-4936-a760-fe89d880cd1b",
+        "text": "Precio del petróleo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2539efa5-9100-4921-9a3c-087705e2231f",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "67480030-8b68-4f34-a3d2-9408b3aeb0ea",
+    "text": "¿Cuál es el término para un grupo de acciones, bonos u otras inversiones?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6b3bb4fe-9c3f-4d5c-9c5d-985a08d3ee08",
+        "text": "oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "58804f4e-9b5f-4d50-88c2-95efc3df3f0d",
+        "text": "índice de mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "cfa5bc4c-7be2-4664-b487-f6a39acd786c",
+        "text": "existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "14bcfcaa-01de-45f6-865c-c557a5e22d82",
+        "text": "dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "677da820-2b18-4568-91e9-756b7206562a",
+    "text": "S&P 500 es uno de los índices de mercado más utilizados.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_bb223e15-c09a-4847-8e95-c8c858880a8d_677da820-2b18-4568-91e9-756b7206562a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "497ca6d2-4506-4762-8983-dcdf123fdc0f",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "77122367-6fa4-499b-8125-0b2f0a6ea76e",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "686a7db5-d49a-4cf0-95fb-d58e94b53472",
+    "text": "Un mercado <label>0</label> es un grupo de acciones, bonos u otras inversiones.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "77eee225-7e2f-44ae-aa24-584b0b006f17",
+        "text": "clima",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "19c0ac64-61ec-4a86-baad-669eeba4502f",
+        "text": "estrategia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bcddd025-e54b-4287-80f4-0dbf94e3a0d1",
+        "text": "ánimo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3aad7aa0-249d-4d98-a9b3-eb2299f215fa",
+        "text": "vínculo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "62533cad-ceaf-40a2-a471-5b73dae210f6",
+        "text": "índice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "8a850c61-65a2-413b-a156-23dc55723bb7",
+    "text": "S&P 500 es uno de los <label>0</label> más utilizados.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1570a4f3-926e-4ba3-9abf-aad14cb38512",
+        "text": "cepo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e05d614f-67b8-4664-8fca-e09633b0c415",
+        "text": "monedas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "80482e06-bb90-47eb-9752-b896bea5306c",
+        "text": "tarjetas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "46a7a87c-293a-4900-9aea-278ecf321721",
+        "text": "cautiverio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c40f5e13-6c05-4b2c-8180-a13c90afab96",
+        "text": "índices de mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9d7f33cd-c8d7-408c-82a5-b82ccc1367d0",
+    "text": "Los inversores usan <label>0</label> para evaluar el rendimiento de un mercado determinado.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "50f1a181-d57c-4687-a921-929300588855",
+        "text": "clima",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "64df449f-73c1-4576-b700-7c1389d255c0",
+        "text": "tarjetas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "21895d39-cce5-4c31-9445-998519d2d887",
+        "text": "suerte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "36f0a781-2db1-44c4-ae5c-5be2c3eff023",
+        "text": "café",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f6ed89a6-00f4-427d-a040-493778e86972",
+        "text": "índices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a1d0c4df-1db9-479f-819c-133d4757b795",
+    "text": "Un <label>0</label> puede rastrear el rendimiento de la industria única, la región o el mercado en general.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "de5a06d2-f341-4c86-8c80-a383adc5ff76",
+        "text": "existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ab8c6c6a-bd4a-4c46-8faa-4113677f6423",
+        "text": "dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7177bd08-9b48-4943-bc16-18a211ed7af3",
+        "text": "termómetro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4de3aae1-acee-4ed1-afee-458118de5526",
+        "text": "tarjetas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "177f4225-072b-4119-ac1a-b175224ed8ea",
+        "text": "índice de mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bdf76872-04fd-4217-bccb-f5d09d37cecb",
+    "text": "Un índice de mercado puede rastrear el rendimiento de la industria única, la región o el mercado en general.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "95f621d9-98fd-429e-a119-aefcdf968373",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c63b7aaa-affd-483b-aa2d-80f80cb1f3a6",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d3ee00d8-88b9-4cee-9d1f-7209a6a46e7a",
+    "text": "Los inversores usan índices para evaluar el rendimiento de un mercado determinado.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_bb223e15-c09a-4847-8e95-c8c858880a8d_d3ee00d8-88b9-4cee-9d1f-7209a6a46e7a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f50c2efc-9000-40e4-be83-202fd9eed394",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6033b144-1bb3-45d4-9d12-9c0507d415a4",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

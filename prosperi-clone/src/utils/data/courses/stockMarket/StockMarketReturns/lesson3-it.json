@@ -1,0 +1,492 @@
+[
+  {
+    "id": "123175ff-e9a9-4e59-abdf-59c1ad9fa612",
+    "text": "A causa della pandemia di coronavirus Covid-19, i mercati azionari hanno subito un calo nel territorio del mercato degli orsi.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_123175ff-e9a9-4e59-abdf-59c1ad9fa612.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d1924f27-96e1-464f-9760-5d0e32f66efb",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9b84fccf-bd56-4f85-b71a-a7a7ddaba536",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5870f162-7e29-4c78-9f92-2d274e8cfc41",
+    "text": "Quale crollo del mercato è avvenuto nel 1929?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b6e92666-694a-4fe6-b826-8443631d209b",
+        "text": "Grande Depressione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_5870f162-7e29-4c78-9f92-2d274e8cfc41_b6e92666-694a-4fe6-b826-8443631d209b.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dadd2307-dda6-42d8-9a01-1b03baa84e31",
+        "text": "Pandemia di covid-19",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_5870f162-7e29-4c78-9f92-2d274e8cfc41_dadd2307-dda6-42d8-9a01-1b03baa84e31.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "40befb9f-2827-4a14-807a-6e7a6a57a71b",
+        "text": "seconda guerra mondiale",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_5870f162-7e29-4c78-9f92-2d274e8cfc41_40befb9f-2827-4a14-807a-6e7a6a57a71b.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "21112233-91ee-4f41-92ae-f2a865372de6",
+        "text": "Bubble dotcom scoppi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_5870f162-7e29-4c78-9f92-2d274e8cfc41_21112233-91ee-4f41-92ae-f2a865372de6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5b90f714-59dd-4a3e-8d90-0f0542e695c0",
+    "text": "Una rapida perdita percentuale a due cifre in pochi giorni in un indice azionario, come l'indice S&P 500 o DJIA è un segno comune di un crollo del mercato azionario.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_5b90f714-59dd-4a3e-8d90-0f0542e695c0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1f057288-2a4e-4d4b-bb30-a799fed298c9",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3a9e8e3c-7ee0-4026-9b1d-e5e881234e3f",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8ab0e763-c374-4cd6-bba8-69c01ba3f94e",
+    "text": "La <label>0</label> ha perso oltre $ 500 miliardi durante l'incidente <label>1</label> nero nel 1987.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "13fa93be-83d0-4aed-b7fb-c2131d97d949",
+        "text": "Venerdì",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b61ec3a3-3ab1-414e-b55d-2c1b21cd9fb8",
+        "text": "Indice DJIA",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3a2ae293-9a60-4cab-b037-cc94958f58f0",
+        "text": "Lunedi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9e60a3a5-5b68-4ed2-8194-530947d3aab6",
+    "text": "Il Black Monday (1987) è stato anche in gran parte causato dall'investitore ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd1d0ae9-a305-474b-8123-53130026f80a",
+        "text": "interesse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f8e0dfad-cdfa-4648-bac6-9fd869335da5",
+        "text": "calma",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f9f80cf7-5185-4b88-b3b3-ebe054a37b27",
+        "text": "panica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b262f528-ba72-4177-9eab-95ff8ba992f8",
+        "text": "pace",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a88c5501-4f4c-49d7-a64b-4730e87f3f69",
+    "text": "A causa dell'aumento degli investimenti in Internet e ___ titoli, si è formata la bolla dot-com.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2cc2e8f3-798b-41f9-83ff-c04c6dfee2c3",
+        "text": "tecnologia",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_a88c5501-4f4c-49d7-a64b-4730e87f3f69_2cc2e8f3-798b-41f9-83ff-c04c6dfee2c3.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d47c95be-d44e-4efe-9f6e-2c8cc5dcbfcc",
+        "text": "assistenza sanitaria",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_a88c5501-4f4c-49d7-a64b-4730e87f3f69_d47c95be-d44e-4efe-9f6e-2c8cc5dcbfcc.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "499ebb8a-587c-480a-ad6e-36c35efe7a12",
+        "text": "immobiliare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_a88c5501-4f4c-49d7-a64b-4730e87f3f69_499ebb8a-587c-480a-ad6e-36c35efe7a12.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "07786e9e-e406-453d-9fe6-5267ea14b060",
+        "text": "energia",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_a88c5501-4f4c-49d7-a64b-4730e87f3f69_07786e9e-e406-453d-9fe6-5267ea14b060.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "aa1f602e-5abc-495a-b04b-a04d02d849f6",
+    "text": "A causa della pandemia di coronavirus Covid-19 in <label>0</label>, i mercati azionari hanno subito un calo del territorio di mercato <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d50a26cd-2b8e-4ba8-be33-d0a52044ec27",
+        "text": "toro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa8142a7-4f92-47e2-ae54-21c5a2375b67",
+        "text": "2020",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bcd47cff-1799-4494-a8ed-3973f7021ff1",
+        "text": "orsa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b3e5b633-8ac4-4c12-b7b8-ee4edbc6ea23",
+    "text": "A causa della pandemia ___, i mercati azionari hanno subito un calo nel territorio del mercato degli orsi.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a25c9847-7e07-4bda-ae6e-423b540dea14",
+        "text": "influenza",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_b3e5b633-8ac4-4c12-b7b8-ee4edbc6ea23_a25c9847-7e07-4bda-ae6e-423b540dea14.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "15057c71-6fb6-4b47-9cca-71d2a2ca88fd",
+        "text": "Morte Nera",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_b3e5b633-8ac4-4c12-b7b8-ee4edbc6ea23_15057c71-6fb6-4b47-9cca-71d2a2ca88fd.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d952359b-389c-4a17-92cf-14840a41829d",
+        "text": "corona virus",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_b3e5b633-8ac4-4c12-b7b8-ee4edbc6ea23_d952359b-389c-4a17-92cf-14840a41829d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "228d45f6-41e2-47ab-9960-dd06c9e298b2",
+        "text": "colera",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_b3e5b633-8ac4-4c12-b7b8-ee4edbc6ea23_228d45f6-41e2-47ab-9960-dd06c9e298b2.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b9ac1f0e-dcc2-45cc-b479-11ce1cb0e563",
+    "text": "Una rapida perdita percentuale a due cifre in pochi giorni in un indice azionario, come l'indice <label>0</label> 500 o <label>1</label> è un segno comune di un crollo del mercato azionario.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4138d6bd-c54e-4041-9b35-be1dceb3b898",
+        "text": "Amazon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "685d70d3-321a-445d-b7b1-2de7c624b984",
+        "text": "S & p",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "96a5a616-bed8-4a08-85f5-82ea0d325fac",
+        "text": "Djia",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c2835c0d-c3de-4847-afa6-435b2a80ab4c",
+    "text": "A causa dell'aumento degli investimenti nelle azioni del settore sanitario, si è formata la bolla dot-com.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_c2835c0d-c3de-4847-afa6-435b2a80ab4c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "51a46920-77d5-4877-8e48-753afffbf739",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "103a2006-d291-40ee-ae1b-15cdccef3a2b",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "dcd2e650-ff8f-4ae1-9e72-8d0ab07c77be",
+    "text": "___ è stato il più grande calo del mercato azionario di un giorno nella storia.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7d9ebfed-dcdc-456b-a9e5-15fd26300ecb",
+        "text": "Lunedì rosso",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_dcd2e650-ff8f-4ae1-9e72-8d0ab07c77be_7d9ebfed-dcdc-456b-a9e5-15fd26300ecb.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3952d451-5dce-489a-b60b-8499544d7601",
+        "text": "Venerdì nero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_dcd2e650-ff8f-4ae1-9e72-8d0ab07c77be_3952d451-5dce-489a-b60b-8499544d7601.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "86ee7fb5-f10f-4687-b10d-a199528cf62a",
+        "text": "Black Monday",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_dcd2e650-ff8f-4ae1-9e72-8d0ab07c77be_86ee7fb5-f10f-4687-b10d-a199528cf62a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e7d5717d-80d7-4251-927f-ecf5fcc40e0e",
+        "text": "Domenica bianca",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_dcd2e650-ff8f-4ae1-9e72-8d0ab07c77be_e7d5717d-80d7-4251-927f-ecf5fcc40e0e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e0c1303e-2dec-42a4-a53c-8198b5e8900f",
+    "text": "Una rapida perdita percentuale ___ in pochi giorni in un indice azionario, come l'indice S&P 500 o DJIA è un segno comune di un crollo del mercato azionario.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b3ea336d-aaf5-4b6a-be4b-2ff2f1411af9",
+        "text": "doppia cifra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4ae91aa9-b86d-42ab-90c8-16fbc1e0bd2f",
+        "text": "singolo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5fd285f4-a813-4d98-b665-74027688522d",
+        "text": "NO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "f91acbb7-921a-4f34-9b68-486a14d94840",
+    "text": "A causa dell'aumento degli investimenti in titoli Internet e tecnologici, la bolla ___ si è formata.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "32b12542-be96-4be1-9bfd-f58b1d987132",
+        "text": "panica",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2a89b171-3e13-4910-9c38-9a95b2216304",
+        "text": "punto com",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ffb329ec-eb68-44d0-bf5b-6050f595c041",
+        "text": "tecnologia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "40c53101-26e1-4749-9256-5855f51b63c8",
+        "text": "mercato azionario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ff7f58a4-493a-4ae7-a591-6583a84a7426",
+    "text": "Il Black Monday (1987) è stato anche in gran parte causato dal panico degli investitori.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_a0752131-c145-458d-9064-ab3b2c09a0f0_ff7f58a4-493a-4ae7-a591-6583a84a7426.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a71a085e-a2be-4298-bd68-d7ff9e5cd2ca",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b801884c-dddc-406c-90d8-6dae9886774f",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

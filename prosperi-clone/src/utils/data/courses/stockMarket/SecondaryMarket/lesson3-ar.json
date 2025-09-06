@@ -1,0 +1,541 @@
+[
+  {
+    "id": "00f6d260-b696-4c79-b20e-7d30beb70646",
+    "text": "في سوق المزادات ، ينضم المشاركون من خلال الشبكات الإلكترونية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_00f6d260-b696-4c79-b20e-7d30beb70646.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "619194d1-ff4f-4e4c-bbc9-994ce4879094",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c31eae67-c84d-416e-a905-8c19fef9e188",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3d2d9a83-e23e-462a-a438-f15900f32f1e",
+    "text": "البورصات ، مثل بورصة نيويورك للأوراق المالية (NYSE) و ___ ، هي أسواق ثانوية.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ae19e313-feeb-40e2-a389-294cffc3bf1b",
+        "text": "ناسداك",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_3d2d9a83-e23e-462a-a438-f15900f32f1e_ae19e313-feeb-40e2-a389-294cffc3bf1b.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ab7d317-9c02-4524-b316-89c3c1d73965",
+        "text": "الاكتتاب العام",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_3d2d9a83-e23e-462a-a438-f15900f32f1e_2ab7d317-9c02-4524-b316-89c3c1d73965.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6c31a295-8711-4e5c-907f-505cdf354ff4",
+        "text": "أمازون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_3d2d9a83-e23e-462a-a438-f15900f32f1e_6c31a295-8711-4e5c-907f-505cdf354ff4.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "349832b7-d746-4a6c-90b7-f013355f2da3",
+        "text": "موقع ئي باي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_3d2d9a83-e23e-462a-a438-f15900f32f1e_349832b7-d746-4a6c-90b7-f013355f2da3.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4f3b4797-62c5-435e-80e1-b8974564f55c",
+    "text": "يوجه السوق الثانوي سعر الأصل نحو قيمته الفعلية من خلال قانون العرض والطلب.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_4f3b4797-62c5-435e-80e1-b8974564f55c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9c628fb8-b337-4204-a53e-70cc67ade6b4",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b48c0432-89e3-4311-974f-71ba9e954a96",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5b8d9c73-5614-4777-8aa1-0471356106f1",
+    "text": "تنقسم الأسواق الثانوية إلى نوعين: A/an ___ سوق وسوق تاجر.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cda1e14f-750d-4002-a590-77c58b1cd006",
+        "text": "خضروات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a3cebbc7-df24-482a-8db3-16606c013ef7",
+        "text": "مزاد علني",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "550129b4-74a0-488b-a2d6-e1ff718fbc41",
+        "text": "سندات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "66920873-7e50-46b3-9667-728eae394dd6",
+    "text": "في سوق المزادات ، يجتمع المشترون والبائعون في مكان واحد ويعلنون عن الأسعار التي يرغبون فيها في شراء وبيع أوراقهم المالية.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b79e14ac-b84e-412b-b99c-444be393c161",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "eca35235-5858-4dd7-b3b3-73c1ee03392f",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6fafec8d-21eb-44dd-a0a7-946f12d41cc0",
+    "text": "تنقسم الأسواق الثانوية إلى نوعين: سوق المزاد وسوق تاجر.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_6fafec8d-21eb-44dd-a0a7-946f12d41cc0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7f7c05eb-c39a-4aac-a2bf-41768ab326d8",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d6def1ed-8e0c-4f0c-b343-b8c8c46ae01b",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "81748820-7b04-4741-b20f-91bd4dac9af1",
+    "text": "من يشارك في سوق المزاد؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "57385061-531d-4b0c-b9d3-d02a77c5d03e",
+        "text": "الآباء والأطفال",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_81748820-7b04-4741-b20f-91bd4dac9af1_57385061-531d-4b0c-b9d3-d02a77c5d03e.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f03c5bfb-9d53-4d3c-a93f-32a55b8a0ecc",
+        "text": "الكلاب والقطط",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_81748820-7b04-4741-b20f-91bd4dac9af1_f03c5bfb-9d53-4d3c-a93f-32a55b8a0ecc.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4861e422-08b4-4572-ac32-351fce602eae",
+        "text": "المشترين والبائعين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_81748820-7b04-4741-b20f-91bd4dac9af1_4861e422-08b4-4572-ac32-351fce602eae.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "fcc22088-61ea-4761-b20c-84508abc5450",
+        "text": "الطلاب والمعلمين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_81748820-7b04-4741-b20f-91bd4dac9af1_fcc22088-61ea-4761-b20c-84508abc5450.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "82507add-37e9-4b7f-ac16-97e2ba8a5a7f",
+    "text": "يوجه سوق <label>0</label> سعر الأصل نحو قيمته الفعلية من خلال قانون <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7f08e767-b460-4ba9-8d9f-66872f27d5cf",
+        "text": "جاذبية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05433759-32df-42ad-907a-4c404b91d9ec",
+        "text": "أساسي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c49b3623-2201-45fa-a2f6-3a80712b4bf3",
+        "text": "جاذبية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "19f8dfcf-11f8-4469-beb7-fb5468f53f87",
+        "text": "ثانوي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "31496aa8-8a9b-4875-bb6b-969a06e786e7",
+        "text": "العرض والطلب",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9d50ac91-e2a1-47f2-b193-4155189f6f03",
+    "text": "في <label>0</label> ، يتم ضم المشاركين من خلال شبكات <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6f2b7af0-fc30-4428-87f7-424aca996238",
+        "text": "أساسي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "50ae3c62-8627-4973-b29d-9651bfb1e4ff",
+        "text": "اجتماعي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "00591c6b-e4c0-4013-b5f1-82b35084ab81",
+        "text": "تاجر",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c7625997-ee4b-4d76-aca4-b8cfe7f85075",
+        "text": "إلكتروني",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a06554b2-2ac4-4332-92f3-fa2200d821aa",
+    "text": "تطابق الكلمات مع الصور",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "99693e1c-0f09-47b5-adcf-4650706b3511",
+        "text": "نيويورك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "453c5cfe-5e34-4eac-bfc9-0dc8b100f44b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_a06554b2-2ac4-4332-92f3-fa2200d821aa_99693e1c-0f09-47b5-adcf-4650706b3511.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "378ef221-c42b-464a-9939-7d9164acb1c3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_a06554b2-2ac4-4332-92f3-fa2200d821aa_837a55c4-55f0-445e-9045-b9be9bed341e.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "837a55c4-55f0-445e-9045-b9be9bed341e",
+        "text": "ناسداك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3b521ad9-e3e7-49df-965b-cc69cefe599a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_a06554b2-2ac4-4332-92f3-fa2200d821aa_9872bbe6-56d0-43ea-b33f-65e33791efd7.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "9872bbe6-56d0-43ea-b33f-65e33791efd7",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3b2d607b-faef-48eb-bc4c-fbf20e5be2b1",
+        "text": "المستثمر",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "2663bd81-3f77-4ca4-99dc-30ddb75c6952",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_a06554b2-2ac4-4332-92f3-fa2200d821aa_3b2d607b-faef-48eb-bc4c-fbf20e5be2b1.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f3541de3-f2ad-4c3d-a839-1342e7feffaa",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_a06554b2-2ac4-4332-92f3-fa2200d821aa_b3b3aa29-e57a-4c2d-8eed-2753f4396df9.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "b3b3aa29-e57a-4c2d-8eed-2753f4396df9",
+        "text": "سوق ثانوي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "b7e4359e-9515-4ca5-af62-9c044b86a208",
+    "text": "هناك أنواع مختلفة من <label>0</label> الثانوية ، ولكن <label>1</label> هي واحدة من الأوراق المالية الأكثر شيوعا.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5c3cae99-7f8b-4e0b-b161-b8a74255880f",
+        "text": "السيارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f0b5f182-cdc3-4227-afa5-5ab28daa7fff",
+        "text": "الأسواق",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "88461472-c82b-4b3e-b981-e6b4bf7ca0af",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c6a89236-2515-4950-95b6-f61e4b0ba921",
+    "text": "في ___ ، يجتمع مشتري السوق والبائعون في مكان واحد ويعلنون عن الأسعار التي يرغبون فيها في شراء وبيع الأوراق المالية الخاصة بهم.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "55e7bf29-648a-4bb0-8014-97e1caf21eef",
+        "text": "مزاد علني",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8880cf50-1a99-4dda-841d-bed87fb9c845",
+        "text": "خضروات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bc44946e-3533-4b1f-bf77-245fddbbc3ff",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e219fec9-c139-4de6-8605-1bdb99d2e6c3",
+    "text": "___ تنقسم الأسواق إلى نوعين: سوق المزاد وسوق تاجر.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "365af002-bb0b-4f97-be0d-9a1342266d9b",
+        "text": "أساسي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_e219fec9-c139-4de6-8605-1bdb99d2e6c3_365af002-bb0b-4f97-be0d-9a1342266d9b.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "67b05dfe-c8a7-46ad-bfb2-b40e6f45f2b4",
+        "text": "بعد الثانوي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_e219fec9-c139-4de6-8605-1bdb99d2e6c3_67b05dfe-c8a7-46ad-bfb2-b40e6f45f2b4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "358fa38b-efcd-434d-bfd8-4f8b0f4ea31d",
+        "text": "ثانوي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_e219fec9-c139-4de6-8605-1bdb99d2e6c3_358fa38b-efcd-434d-bfd8-4f8b0f4ea31d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "24e36b05-44c8-4ba1-bf85-522f04617294",
+        "text": "عملة مشفرة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_b6df6219-683b-457a-88af-e9eefab0c451_e219fec9-c139-4de6-8605-1bdb99d2e6c3_24e36b05-44c8-4ba1-bf85-522f04617294.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fa09d5c0-cd66-4e0c-b5e5-d28583f39746",
+    "text": "في سوق الوكلاء ، ينضم المشاركون من خلال شبكات ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9cb823e8-3c7a-4634-8888-0a3912751603",
+        "text": "إلكتروني",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ff8fdbfd-512d-4f18-86b1-e67d5ed293c0",
+        "text": "اجتماعي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cbcd54e0-2c81-43d3-bad7-96e5a587409d",
+        "text": "التلفاز",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  }
+]

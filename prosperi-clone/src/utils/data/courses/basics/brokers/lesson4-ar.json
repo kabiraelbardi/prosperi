@@ -1,0 +1,582 @@
+[
+  {
+    "id": "17526388-d6c7-44a3-80f4-8f6de13955a5",
+    "text": "بعض الوسطاء يتقاضون <label>0</label> لكل معاملة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3e9f0e75-1403-4acf-b1af-d52824259e34",
+        "text": "جزاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cf5dd861-1820-4cd6-bb60-8fe496d498a0",
+        "text": "بطارية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e2fbfc4d-6afc-452f-8bfb-55d269c8b4af",
+        "text": "بطاقة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fc8c96cb-8126-47c7-8dc2-b4b994f7ab86",
+        "text": "مصاريف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4de90c0b-00ba-48eb-b9a1-5091048ec780",
+    "text": "يتقاضى بعض الوسطاء رسومًا لكل معاملة",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b355c5a-556c-48d2-a773-45c5297016da",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d076a287-b196-4d13-87f6-0d697003d0cf",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "649a4d0d-0834-4258-b6c2-c8af5ce731a9",
+    "text": "بعض <label>0</label> شحن <label>1</label> لكل <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0ca2267d-43c9-417f-bb46-39fb4f6ba415",
+        "text": "المستثمرون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9ea902e2-434a-41a1-82ba-cf8cfbd65853",
+        "text": "رسالة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bd558d94-46e4-40ef-9553-f9f36c09ce24",
+        "text": "جزاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4ab3e9e8-658f-4472-a2b1-9de36cee1c9b",
+        "text": "الوسطاء",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4a7db9ee-697c-474d-9aff-69ab3c0cc0f5",
+        "text": "مصاريف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "35dbbea8-b54a-487f-b9d6-d59052c7e695",
+        "text": "عملية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "855aacc1-3473-4a2d-9435-5e42ddd26c7c",
+    "text": "SEC تعني لجنة الأوراق المالية والبورصة الأمريكية",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8db1babc-6f49-4475-83e3-e1ba898a4cf5",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0694e29a-8cd2-416c-bfeb-13c15f825bcd",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9b771ead-9a3c-48e6-a8b5-49cf3478c18b",
+    "text": "الوسيط هو فرد أو شركة تنفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_20acd22f-64f9-4d84-b3e0-9d3f7704c144_9b771ead-9a3c-48e6-a8b5-49cf3478c18b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bd7464fc-ec77-43b9-a932-b0b76668f73f",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6b5a23a4-2ca0-4aa3-9277-4e64c5538c0e",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a698151a-5815-406f-9cee-582c5dcc00a3",
+    "text": "المستشارون robo هم ... منصات التداول والاستثمار.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7b81695-2c4c-45c7-83b6-9421c5fd2ba2",
+        "text": "افتراضي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6f5793ac-5843-486e-bd88-d766fe275e31",
+        "text": "يدوي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1b4215da-6f21-403f-b989-df15a01e229f",
+        "text": "رقمي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "849d383b-2f3b-42f7-9832-7b88c9699dc9",
+        "text": "تفاعلي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "74ef0394-ecac-4f36-9d58-545939db6edd",
+        "text": "الآلي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "b00e6d10-64ce-4104-a6b1-f6d5d0cecf56",
+    "text": "الوسطاء تحت تنظيم ثانية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_20acd22f-64f9-4d84-b3e0-9d3f7704c144_b00e6d10-64ce-4104-a6b1-f6d5d0cecf56.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e27ee4a1-dc93-4b57-b714-f88a3943e87c",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4fbf5ad2-d7d1-47e1-acd8-586e1be24d3b",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b5118305-095f-4af4-b10d-c3f7bdb6b025",
+    "text": "<label>0</label> هو فرد أو شركة تنفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2d4c98b7-5898-435c-8d35-46edddcc8849",
+        "text": "سائق",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e7c8efeb-f69d-4725-904c-569792533bfb",
+        "text": "طيار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "045d67a6-4396-4272-9d6e-c5696bdb0f98",
+        "text": "مطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e862a43d-0940-4b3e-a05c-cf5349743926",
+        "text": "وسيط",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c734fc88-09d2-442d-bda0-6581e6d25e4d",
+    "text": "بعض الوسطاء يتقاضون رسومًا لكل <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6913fbb2-6747-419c-bb8c-33a6d367b812",
+        "text": "يوم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b396ca5b-1239-495c-b003-d4e859999044",
+        "text": "درس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4fa69307-a4fa-4d43-9583-6007ee70330b",
+        "text": "رسالة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3fc69ba3-bdcd-4e64-953f-de213ab571f0",
+        "text": "عملية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cb7f137f-0de0-4123-8cce-c66fc72e0180",
+    "text": "<label>0</label> هي منصات التداول والاستثمار الآلي.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "17ebd55d-9876-47f2-943f-d9c0c96574f9",
+        "text": "الطيارين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e0b6f148-a665-4d2d-ad73-3f0ba0fa2cdd",
+        "text": "المدونون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5251a92-c226-43fa-a2b9-f579904a6a78",
+        "text": "المطورين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0ade02da-6d50-4467-b1a5-b0a2e62f50e8",
+        "text": "السائقين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6cb3817d-517e-47fc-994c-9aa215895404",
+        "text": "المستشارين robo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cdcd08a4-638f-4800-ba22-c6bf67fb008c",
+    "text": "الوسيط هو فرد أو ... ينفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8fcfde92-dcbb-49d4-a598-b9bf01ddbe0a",
+        "text": "هدف",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f74f9c78-7c7e-4d15-bba7-55cefb38391e",
+        "text": "حازم",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fdfc88b2-67c7-4d1b-bb0e-008f0068e773",
+        "text": "نبات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f0885fd6-b52b-456d-bc16-3efc13ce6c4f",
+        "text": "فردي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e123f67c-dfe9-4fbb-bbb5-b6c20884ec22",
+    "text": "الوسيط هو <label>0</label> أو <label>1</label> ينفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c9ca7304-1f4b-4912-a3f3-f9ab7df67bef",
+        "text": "هدف",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2361f838-8f10-452c-948a-3d416c8c8001",
+        "text": "نبات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0fdec88e-cebf-4361-9335-380b49f9d0dc",
+        "text": "وحش",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f4a9ed84-6cc2-4ffa-a1e5-d0a01a6c0d93",
+        "text": "فردي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0fd56d79-3cd8-4087-811e-5733afc43696",
+        "text": "حازم",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e5617143-f094-4b39-83ce-b37d3810c868",
+    "text": "... تحت تنظيم ثانية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_20acd22f-64f9-4d84-b3e0-9d3f7704c144_e5617143-f094-4b39-83ce-b37d3810c868.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1dffd7d-5bc7-4b58-925f-2be92a9ee3b3",
+        "text": "المطورين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "72091623-62b0-4000-8872-6d5f8c2109c7",
+        "text": "السائقين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9661d4ea-7aeb-48ff-9188-9a7e4bc05f0f",
+        "text": "الوسطاء",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "36820ab2-a3d1-4d22-9db6-61b4efd0ac40",
+        "text": "الطيارين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f10f9743-2195-4611-adf1-efcc10d8ac95",
+    "text": "Robo-Advisors هي منصات التداول والاستثمار الآلي.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_20acd22f-64f9-4d84-b3e0-9d3f7704c144_f10f9743-2195-4611-adf1-efcc10d8ac95.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "73f5ddfa-da93-47eb-9917-c0f15aea5dc0",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "832b9ac0-c969-467a-842e-183395f51554",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ff1385ff-d84d-428a-9b9d-a21176233500",
+    "text": "الوسطاء تحت تنظيم <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3d44c21-94b7-4bc2-a006-c8669bc828fa",
+        "text": "ناسا",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c3cbd84b-8233-484b-8221-053092a8d3df",
+        "text": "الأمم المتحدة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d87e06b6-7066-4ce2-8106-d5b9f3b9c74d",
+        "text": "الاتحاد الأوروبي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1fa33f41-719f-4f84-96dd-b0f17d6541d5",
+        "text": "ثانية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,499 @@
+[
+  {
+    "id": "03b13676-826c-49ae-8d2a-e740ac373d35",
+    "text": "الشركات ذات القيمة السوقية <label>0</label> غالبًا ما تكون استثمارات <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "19f5de4c-8dbb-49ac-a84b-381ceac0c57c",
+        "text": "أسوأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "40671804-ee7a-403f-8bf0-d268b4ef8676",
+        "text": "أكبر",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "48e18fea-bf6a-4fc8-a67e-17d322af8b0c",
+        "text": "أكثر أمانًا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "423ce1a9-75dc-407b-a3d3-78faa4710ff8",
+    "text": "قد تكون شركات <label>0</label> أصغر سناً و/أو قد تلبي احتياجات أسواق محددة وصناعات <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6b89538c-a786-44f5-9cf3-1e1c3b427828",
+        "text": "قديم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "42078a3a-2880-45bd-9eb3-1a5eba8ab818",
+        "text": "قبعة كبيرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9ce22b8f-af94-4a77-a72d-9669003cc765",
+        "text": "قبعة صغيرة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2652e7fb-762d-4e8e-b90e-cfbad20d25f1",
+        "text": "المستجدة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4564e776-8fe4-4f1d-9d6a-ea2625fe6642",
+    "text": "العثور على الأسهم التي هي حاليا <label>0</label> من قبل السوق هو <label>1</label> من مستثمر الأسهم.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "42afacb9-419b-4039-b570-364dda9e1ce8",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "63e653f2-de90-4f49-ac6a-b10e444bebf0",
+        "text": "مقومة بأقل من قيمتها",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9bc07a13-840d-4faf-b7e7-9993136790da",
+        "text": "هدف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "69f1f18a-7a8a-4b41-9ad8-ea0313b6de5a",
+    "text": "يشير سعر السهم إلى قيمته الحالية للمشترين والبائعين.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_69f1f18a-7a8a-4b41-9ad8-ea0313b6de5a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8a2f597b-7765-4f1e-b813-b0d0b1b55652",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "220d49f9-0383-4657-8b95-645337485150",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7e5467f8-0a3c-4f0c-bd56-7d2d0573ac7c",
+    "text": "تخيل سعر سهم شركة X هو 50 دولارًا.سعر سهم شركة Y هو 100 دولار.هذا يعني أن شركة Y هي ضعف حجم شركة X.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_7e5467f8-0a3c-4f0c-bd56-7d2d0573ac7c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bac95f61-9abb-488f-b4a5-a36c725faf8e",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "446fcf50-677f-410e-a994-4bd60433b260",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "88756e7c-d4c6-4f48-bab8-38837d47c220",
+    "text": "إن العثور على ___ الذي يتم تقديره حاليًا من قِبل السوق هو هدف مستثمر الأسهم.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "258c47a2-cee1-4f90-b149-1a767e11c0ae",
+        "text": "الأسهم",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2570a0b4-9ac0-46b9-85ad-6b19eca84158",
+        "text": "ملابس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "00e75539-5fa5-4ff9-9f86-d33ff5b09308",
+        "text": "السيارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "293653f1-bc70-44ae-a628-e0c9f8d799a1",
+        "text": "المنازل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "92e37058-ea5b-4463-9e1c-f7bde1a68d56",
+    "text": "ما هي هذه الصيغة لـ: سعر السهم الحالي * إجمالي عدد الأسهم المعلقة؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0245e3dd-9204-4d30-a1f9-29038447ccef",
+        "text": "سعر الفائدة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_92e37058-ea5b-4463-9e1c-f7bde1a68d56_0245e3dd-9204-4d30-a1f9-29038447ccef.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e543a003-038f-4fc0-8536-565ffd0f2119",
+        "text": "الحد الأقصى للسوق",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_92e37058-ea5b-4463-9e1c-f7bde1a68d56_e543a003-038f-4fc0-8536-565ffd0f2119.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7c65bd9a-eeff-4813-aa3b-065bf593ec02",
+        "text": "قوة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_92e37058-ea5b-4463-9e1c-f7bde1a68d56_7c65bd9a-eeff-4813-aa3b-065bf593ec02.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "eaf757af-8f0b-4d4b-a9e8-90be99d8d155",
+        "text": "طاقة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_92e37058-ea5b-4463-9e1c-f7bde1a68d56_eaf757af-8f0b-4d4b-a9e8-90be99d8d155.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9e6c3e5a-ac66-4c4c-a5ae-a37a2ff75fe6",
+    "text": "تم إنشاء الشركة ___ لأول مرة عبر عرض عام أولي (IPO).",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6792cde8-85d4-47ff-8f9a-66cff70d8e53",
+        "text": "الحد الأقصى للسوق",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "495f45c8-a18f-4cf9-a7e0-a2459b89c146",
+        "text": "اسم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ce45ea14-722a-4d2d-8c6f-c99e5465af0b",
+        "text": "شعار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e0c1f51a-bcb0-47e9-a735-179fe976c5bb",
+        "text": "ربح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b38b4481-32a2-4a54-86e0-478cf627f2e7",
+    "text": "الشركات ذات القيمة السوقية الأكبر غالبًا ما تكون استثمارات أكثر أمانًا.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_b38b4481-32a2-4a54-86e0-478cf627f2e7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a7915594-7fee-4f24-9b72-b67fb78629d3",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c20bc204-ba46-4961-8457-0acf203eb31c",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bd8f03b6-fea1-4f7c-887e-438a82d2ca4e",
+    "text": "تم إنشاء سقف السوق للشركة لأول مرة عبر ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "476d7e22-d12a-4387-a31c-ef98a2c8c7d3",
+        "text": "الاكتتاب العام",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_bd8f03b6-fea1-4f7c-887e-438a82d2ca4e_476d7e22-d12a-4387-a31c-ef98a2c8c7d3.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "baa3fa41-28d1-4588-91b1-a646e7e4fc92",
+        "text": "وضع خاص",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_bd8f03b6-fea1-4f7c-887e-438a82d2ca4e_baa3fa41-28d1-4588-91b1-a646e7e4fc92.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8d918f5c-93a8-45dd-b151-d4a982887cf0",
+        "text": "تداول الاسهم",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_bd8f03b6-fea1-4f7c-887e-438a82d2ca4e_8d918f5c-93a8-45dd-b151-d4a982887cf0.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d6fdb70d-4a6d-428d-b445-f86c4fb72e37",
+        "text": "سوق ثانوي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_bd8f03b6-fea1-4f7c-887e-438a82d2ca4e_d6fdb70d-4a6d-428d-b445-f86c4fb72e37.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d305db5d-adb4-4f29-b9b2-47a6ffc5ba98",
+    "text": "قد تكون الشركات الكبيرة الحجم أصغر سناً و/أو قد تلبي احتياجات أسواق محددة وصناعات ناشئة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_216fee9d-0bd3-4961-8560-11ff8d754fd3_d305db5d-adb4-4f29-b9b2-47a6ffc5ba98.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5a4c5ad7-d0ae-413e-9e7a-ab0f661405fb",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e546f174-4b4b-456c-b3d0-883531c35eef",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d35aafae-3754-4915-8897-1041c8bd13a7",
+    "text": "تخيل شركة × مع 20 مليون سهم يتم بيعها بسعر 100 دولار للسهم.شركة ثانية Y بسعر سهم قدره 1000 دولار ولكن فقط 10،000 سهم معلقة.ما هي الشركة التي لديها سقف سوق أكبر؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "02e47bfc-6811-4bc3-8006-feb2aa1082df",
+        "text": "ذ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "cc458651-9860-4a58-b695-adc243918cbf",
+        "text": "x",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ecc0146c-6e23-490c-9778-1d9a3dc855cf",
+    "text": "يشير <label>0</label> من الأسهم إلى <label>1</label> الحالي للمشترين والبائعين.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b9ed4a3e-bd84-4c7d-86b2-460a8a679dd7",
+        "text": "شعار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9d941d91-e157-47c9-9d5c-cf93ae90eb5a",
+        "text": "مقاس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "55693af2-7a65-4fb0-bbda-e8932953756a",
+        "text": "اسم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "59c813b6-4424-4fcf-92e2-ea92010e5b66",
+        "text": "سعر",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "91c8d133-5d38-496c-9357-9b483a26a0e4",
+        "text": "قيمة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f66ebb20-4ef4-4d8f-9818-c7b563641996",
+    "text": "الحد الأقصى للسوق = ___ * إجمالي عدد الأسهم المعلقة",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d9bccbd5-984c-4d81-9160-97bc93c93e71",
+        "text": "معدل النمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "60a1c178-500e-4c32-acd8-61db43132561",
+        "text": "سعر سهم في المستقبل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9e431f0f-9997-4ffb-9390-f13178ed1c05",
+        "text": "سعر الفائدة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7b5edc27-0cad-4297-9a22-d1d928095894",
+        "text": "سعر السهم الحالي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

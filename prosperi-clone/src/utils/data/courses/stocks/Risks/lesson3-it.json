@@ -1,0 +1,660 @@
+[
+  {
+    "id": "07bb7d85-a4b3-4423-b398-dec2622cee09",
+    "text": "<label>0</label> è quanto il prezzo di uno stock può cambiare per un periodo di tempo.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "25016b0a-88e5-4e2a-9ef2-0f69775086f4",
+        "text": "Diversificazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d5cb3db9-d07c-42da-bd15-fc782811e491",
+        "text": "Previsione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "defb411a-2024-4451-b96c-d848a2ef8f67",
+        "text": "Allocazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b698652f-c6f9-4dae-b218-8da2d51bf3af",
+        "text": "Volatilità",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "123c6080-d4a8-4186-8efe-bb17430dd885",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "678dcc04-cc35-4668-8296-64b427d58d24",
+        "text": "Tempo atmosferico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2d2ff630-3d23-46f4-ac5e-66365a538297",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_123c6080-d4a8-4186-8efe-bb17430dd885_678dcc04-cc35-4668-8296-64b427d58d24.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5e78872e-14e0-46d7-a194-ba859aba7f7e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_123c6080-d4a8-4186-8efe-bb17430dd885_99868401-1a8e-450d-98cb-295c89077262.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "99868401-1a8e-450d-98cb-295c89077262",
+        "text": "Mela",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d6d4edaf-8d97-4185-b744-c7dbef02155b",
+        "text": "Umore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ccbffca4-0516-47a0-956d-26ad3179e3b3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_123c6080-d4a8-4186-8efe-bb17430dd885_d6d4edaf-8d97-4185-b744-c7dbef02155b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0711840f-e6c6-401f-a8f8-5716748a00f2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_123c6080-d4a8-4186-8efe-bb17430dd885_30f9d549-5eca-4ad8-a11d-ed432044356f.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "30f9d549-5eca-4ad8-a11d-ed432044356f",
+        "text": "Rischio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1f7eab86-15eb-4ff9-b6ec-ab3036450cf9",
+    "text": "Se un prezzo delle azioni cambia in modo significativo, si chiama volatilità <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c49eae58-3967-40fb-8a45-5a4c653cb50f",
+        "text": "lieve",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c22b6ce-9e68-4260-877c-dce6c6777efd",
+        "text": "minore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6b2cfd6d-b2b9-402e-af4a-ebb3e45f4a53",
+        "text": "bassa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "385451ae-5e28-47b9-aef8-2fc69c2e2491",
+        "text": "stabile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a4a89433-c4f0-4c69-8fd1-97383e1f4fb0",
+        "text": "alta",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "29011828-896b-4435-9214-6aba01d24a7a",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8526fa78-002a-4579-b265-4dfeebc036b5",
+        "text": "Temperatura",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0409d899-5dc0-4d91-b67d-c16942b4681d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_29011828-896b-4435-9214-6aba01d24a7a_8526fa78-002a-4579-b265-4dfeebc036b5.png",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f9ecdb13-e5a6-4215-9616-6bcfcdd18006",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_29011828-896b-4435-9214-6aba01d24a7a_1714a88b-0719-4225-a44a-0f7fd7e1af74.png",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "1714a88b-0719-4225-a44a-0f7fd7e1af74",
+        "text": "Nvidia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "03de6068-a8b8-4f26-a06e-a9c05da8e35e",
+        "text": "Umore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "65333544-981a-4d94-a4f4-c5b4aabea57a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_29011828-896b-4435-9214-6aba01d24a7a_03de6068-a8b8-4f26-a06e-a9c05da8e35e.png",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0c683cf7-f513-4272-b9f0-76e2a1991b85",
+        "text": "Rischio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "17533b54-869e-44b9-87f1-c45243cfbbae",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_29011828-896b-4435-9214-6aba01d24a7a_0c683cf7-f513-4272-b9f0-76e2a1991b85.png",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "31b825d7-4229-4891-b541-5a9a5c2d9646",
+    "text": "Il rischio di mercato riguarda il fatto che gli eventi mondiali possono avere un impatto negativo sui prezzi delle azioni.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_31b825d7-4229-4891-b541-5a9a5c2d9646.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb88cf40-0659-4475-9a0e-3f9807663ffb",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e52e3de2-35c2-46de-8ea8-6562687b4288",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4cd48be1-7d2b-4a8f-9b5e-efecdbd4e48d",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f1ad3469-27ef-44f9-ae4d-bf1907f6c1a3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_4cd48be1-7d2b-4a8f-9b5e-efecdbd4e48d_ff3d0a08-80fd-4d0b-95d7-59b36f06523a.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ff3d0a08-80fd-4d0b-95d7-59b36f06523a",
+        "text": "Tempo atmosferico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d36ca600-b3cf-43e8-a719-622f77fe2962",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_4cd48be1-7d2b-4a8f-9b5e-efecdbd4e48d_17268623-f7e6-4d10-a937-eda84089e381.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "17268623-f7e6-4d10-a937-eda84089e381",
+        "text": "Tesla",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "508120ab-c66e-42db-b6e4-aaedd965b5ff",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_4cd48be1-7d2b-4a8f-9b5e-efecdbd4e48d_017c2d43-3d02-485f-8118-d31e2e926166.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "017c2d43-3d02-485f-8118-d31e2e926166",
+        "text": "Posizione del sole",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "86e45cca-dcf8-4c59-8a8a-966f37edb18f",
+        "text": "rischio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "1980ac27-7106-42bf-864f-ea1f3bc9734a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_4cd48be1-7d2b-4a8f-9b5e-efecdbd4e48d_86e45cca-dcf8-4c59-8a8a-966f37edb18f.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5a9fa1fa-ba2d-40cf-b993-2b32883860f7",
+    "text": "La volatilità è quanto la <label>0</label> di uno stock può cambiare per un periodo di tempo.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb2c02d1-3c31-4390-9df7-b32b9ce908f1",
+        "text": "nome",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e12b2fce-db9c-4e6a-9b6f-e6c61bebbff1",
+        "text": "profitto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9192f5ad-e5db-4060-b565-95708d901a22",
+        "text": "Ticker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7161c82a-3112-4840-a987-7b1b538b6383",
+        "text": "colore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "febb5ad5-76fb-464d-89be-5deac9ad832a",
+        "text": "prezzo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "65655b24-6e44-43d9-9277-83f9d8ece492",
+    "text": "<label>0</label> è quanto la <label>1</label> di uno stock può <label>2</label> per un periodo di tempo.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0f5b78ed-2572-4a27-b934-b5c7b73a8096",
+        "text": "Diversificazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba5283d3-57fb-4e2e-b110-499c30c97318",
+        "text": "nome",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4c00168a-1ddd-4854-adeb-7a876635a63d",
+        "text": "rimanere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7028d73a-2250-416b-879e-69373c490b12",
+        "text": "Volatilità",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "56bc4641-a6f0-437b-93c5-5d4e4b46cf7c",
+        "text": "prezzo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ef2ba599-f6b2-48e9-8a77-df2f14255e1d",
+        "text": "modifica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "6c09955a-00ce-4242-9450-a11ebb7915b6",
+    "text": "La volatilità è quanto il prezzo di uno stock può cambiare per un periodo di tempo.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_6c09955a-00ce-4242-9450-a11ebb7915b6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4d5e7686-632b-421c-9aa2-e5775533169d",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "106de0d4-150b-4211-a50b-2c645526514c",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "849c8d78-5043-4c49-a58e-2ab9c67d2913",
+    "text": "Il rischio <label>0</label> riguarda che gli eventi mondiali possono avere un impatto negativo sui prezzi delle azioni.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2366dbf4-cd3b-4ff5-8dd8-06a86eaadbd7",
+        "text": "Merce",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cabc3db2-8ec3-4032-8d36-e2cbf60fdf60",
+        "text": "Valuta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "39d730ff-85fd-4f64-ba58-c6c72780da3c",
+        "text": "Transazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d29e5f56-cbbd-40bb-b752-9b699fe2e0a4",
+        "text": "Commercio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c64dfbcd-0f51-49ce-a5d9-dc69150180b2",
+        "text": "Mercata",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c6bb9cd9-1ca9-40c4-b42a-cb0c4d21e5c8",
+    "text": "Se un prezzo delle azioni cambia in modo significativo, si chiama:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e333fff1-15b9-4364-aa60-ec1674925bc0",
+        "text": "aumento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5a42130a-d522-4880-9f0c-eb5c32416fe7",
+        "text": "bassa volatilità",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "df1845db-5152-4d82-9e11-8337ca84f800",
+        "text": "stabilità",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9bdb2f18-18fc-41c2-91f3-c8fedd312b30",
+        "text": "elevata volatilità",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c8c00625-d512-4963-96cd-83e14fa10545",
+    "text": "Se un prezzo delle azioni cambia <label>0</label>, si chiama elevata volatilità.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8d6fb3cb-5070-4547-85fb-63cf5dd3b385",
+        "text": "leggermente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7526bfbb-04e1-4ec3-9665-b0decbea80e0",
+        "text": "un po'",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05174908-2c57-430f-a990-ac5882df471f",
+        "text": "meno",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "017bd809-7da7-4d25-a46a-84b34cf01144",
+        "text": "piccola",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b36d7c4e-9244-450b-8459-8a3f324261fa",
+        "text": "in modo significativo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d1f62b0e-94aa-4fd4-b81d-dcbfe7f4efe8",
+    "text": "Il rischio associato agli eventi mondiali che possono avere un impatto negativo sui prezzi delle azioni:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3c5ed6d9-b313-4caf-848e-34c68fb43f38",
+        "text": "Rischio di transazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8f1ac697-7711-48d9-bd34-7c74b83cd8cd",
+        "text": "Rischio di valuta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0ec515c5-da3a-4232-ba31-e5ea0b917f8d",
+        "text": "Rischio di merci",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9c6315a6-4360-45c7-933c-bef18361ba69",
+        "text": "Rischio di mercato",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "edd8aac4-4fe6-48bd-a7e6-a91bf0b5fdae",
+    "text": "Se un prezzo delle azioni cambia in modo significativo, si chiama elevata volatilità.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_0f9eae8d-18a0-4baf-b0bc-e4998003af16_edd8aac4-4fe6-48bd-a7e6-a91bf0b5fdae.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0729c3c7-27f5-4123-9d8a-81eca80ebc67",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "85e91e45-1eb1-443f-99c9-51ecf6d231e1",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

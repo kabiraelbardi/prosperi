@@ -1,0 +1,492 @@
+[
+  {
+    "id": "0e7ac873-2f37-4d80-b0ff-0a204d38581f",
+    "text": "ETF wird wie eine reguläre Aktie gehandelt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_0e7ac873-2f37-4d80-b0ff-0a204d38581f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9a8f1857-9014-42a2-b355-7269612f5a34",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "95f561de-2c16-47c9-acf2-c212b9d1c1e3",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3d4a41dd-74e4-4f40-91d5-f3ed12028d85",
+    "text": "Der Kauf und Halten eines spezifischen, diversifizierten ETF ist ein gutes Beispiel für <label>0</label> -Investitionen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7e94182-dc55-4203-a414-76856d19e384",
+        "text": "Handel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "53f5610c-ecdd-4599-91a4-b1796dd0e4c6",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bcfac2f0-70b0-4a37-9359-f3a479539b17",
+        "text": "aktiv",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5717e40f-1f43-4f1b-bb0c-bfc8c2919def",
+        "text": "passiv",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3e7fcb8c-549d-44d9-add2-baf5d3ebfd7c",
+    "text": "ETFs sind tendenziell effektiver als Investmentfonds und kaufen einzelne Vermögenswerte.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "993c1940-93e6-41d5-af5b-74334d0cba47",
+        "text": "Preis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a855e09-b4d3-4ac2-8345-0650fe80e65f",
+        "text": "Anlage",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1c539b11-305f-40a7-9f76-c4d900ae5e1e",
+        "text": "Risiko",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "403fd6ec-4421-43a7-8390-8e57b755491a",
+        "text": "kosten",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "54bdeb15-9265-42d0-a4e4-37a25a8da162",
+    "text": "Bezahlt ein ETF -Dividenden?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ae8aafa0-c785-486f-8dfc-ad8c2e05a94e",
+        "text": "Ja, wenn es dividendenbezahlte Vermögenswerte besitzt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "63ac8b9b-5a0a-486f-93f4-402e68e918d4",
+        "text": "NEIN",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a4007490-f666-491b-ba9b-6474aa0cd00f",
+        "text": "Ja",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "69386f71-757a-4c82-a501-010ea63b5f69",
+    "text": "ETF Price <label>0</label> während des gesamten Handelstages.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2138b082-0cb0-4a31-940c-358071ea1340",
+        "text": "das gleiche",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c5dc195a-7cd1-44e7-83f3-c8ecec874455",
+        "text": "Wohnung",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8b6d9739-212d-429d-9bb6-92195159cc39",
+        "text": "erhebt sich",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5d15934-4bb4-4c1a-b050-6c40be82db0c",
+        "text": "Änderungen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6a1a12b8-ba2f-462d-a898-be26300dc263",
+    "text": "ETF ist wie ein Investmentfonds, aber in der Regel <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c9a5208a-9939-45e6-9149-660c69989128",
+        "text": "manuell",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "56157f19-fa50-4f19-94ce-8dc006dead34",
+        "text": "langsam",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "95efc1a5-f0cf-477f-97be-1bad22cf5648",
+        "text": "automatisch",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "936bcb7e-6cce-4d79-b335-6db3a111f002",
+    "text": "Wenn Sie eher einen ETF als einen Korb einzelner Aktien kaufen, sind Ihre Provisionskosten <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "35cfdc65-9290-46f4-a814-6a1ef02b7114",
+        "text": "das gleiche",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bd72e212-982d-4532-aada-c3d485cd9f8e",
+        "text": "höher",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a7e1e625-9f8b-45a2-9649-2f203194f426",
+        "text": "untere",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9a0e0b5d-5afd-4c69-ae83-f6290e34fb5c",
+    "text": "Welchen Index verfolgt ein SPDR S & P 500 ETF?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3bf10a2f-ff38-4efb-a9ea-92ca8858abb0",
+        "text": "FTSE 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "adaaed28-fe03-4df4-b3a7-db1a42591586",
+        "text": "DJI",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0169ecfd-0aeb-4405-b50b-1ea03e2e24b9",
+        "text": "Russell 3000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "32da3140-1ad6-485e-83d3-34566ef42331",
+        "text": "S & P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c0fb0a36-d9d9-4ef2-a7a4-dbb55cf0a022",
+    "text": "ETFs können nur eine begrenzte Menge an Vermögenswerten verfolgen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_c0fb0a36-d9d9-4ef2-a7a4-dbb55cf0a022.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4b2caf1d-9ccc-4f5a-9b8d-b96755c1bba1",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1d1133c3-7879-47ef-9bef-6cb7bdc4f9cf",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ca8ae704-2447-4962-9cf0-3fbaff99ba13",
+    "text": "Was ist der Unterschied zwischen Marktindex und ETF?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7abcb829-222d-4107-a79b-19cee97ba9a2",
+        "text": "Das gleiche",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "38701511-dbfe-488d-b6ca-86615f1ecbb7",
+        "text": "Index verfolgt ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "06e01885-5681-45b2-86b1-38a2e116adf3",
+        "text": "ETF verfolgt den Index",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "ce695a8c-11ea-4759-8fbd-99e19b03a3f7",
+    "text": "Wählen Sie einen ETF",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "67b0d22c-10a9-4fd3-bcd1-50021ee433e3",
+        "text": "Amazon Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7088b319-53d5-4e39-b916-9682012b3398",
+        "text": "Apfelbestand",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8f8a00f0-14a2-4f8b-b552-1f813dff639b",
+        "text": "BMW",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7ea59267-65c4-47d9-b55c-ab8690740a1d",
+        "text": "SPDR S & P500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "daabc7d8-e111-409d-adbd-a992b954c70b",
+    "text": "Ein Fonds wird in Austausch gehandelt und verfolgt den Russell 3000 -Index.Es ist ein …",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5dd63f9-7929-4a86-bf40-0de983624218",
+        "text": "Aktie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_daabc7d8-e111-409d-adbd-a992b954c70b_b5dd63f9-7929-4a86-bf40-0de983624218.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "37e52601-c83c-42c8-b705-790e1107d0d5",
+        "text": "Investmentfonds",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_daabc7d8-e111-409d-adbd-a992b954c70b_37e52601-c83c-42c8-b705-790e1107d0d5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e176da4e-2e12-4002-8821-ef8912765e5c",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_daabc7d8-e111-409d-adbd-a992b954c70b_e176da4e-2e12-4002-8821-ef8912765e5c.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0a246031-b071-40d2-a75d-c7df1f8e758c",
+        "text": "Möglichkeit",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_daabc7d8-e111-409d-adbd-a992b954c70b_0a246031-b071-40d2-a75d-c7df1f8e758c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e1d48fdb-471c-40c9-8c52-45dba73d0684",
+    "text": "ETFs können alle Arten von Investitionen enthalten, einschließlich Aktien, Rohstoffen oder Anleihen.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "71f1c965-7b0f-4c64-9221-673abafc7a57",
+        "text": "NEIN",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "897d012d-4895-4162-ac5e-ea0733389744",
+        "text": "Ja",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e5bffdb5-e471-4810-9478-621189910d06",
+    "text": "ETFs können sogar strukturiert sein, um bestimmte Anlagestrategien zu verfolgen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_38fef037-5e27-4d37-8679-1e19f4bb7720_e5bffdb5-e471-4810-9478-621189910d06.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "de82aa2a-9aeb-4afa-8ee5-12d8f0ce3aea",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f200880c-0ba9-4b8d-b913-2e87133d5873",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

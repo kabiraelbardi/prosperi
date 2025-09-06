@@ -1,0 +1,534 @@
+[
+  {
+    "id": "05ac891b-f089-4b7b-90be-0dcd54d8a660",
+    "text": "Een telefoon -app is voldoende om cryptocurrency te gebruiken.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_05ac891b-f089-4b7b-90be-0dcd54d8a660.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b6c53d3c-0316-41f1-b0c7-71b61ea5fcc2",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "858a0c1b-dfa6-42d5-aec9-d94df06b68c3",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1415b8c7-8466-461d-a69a-5f7e02650534",
+    "text": "Lll000 maakt crypto zeer veilig.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_1415b8c7-8466-461d-a69a-5f7e02650534.svg",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "18f65c87-7a77-47ba-a88a-8638e5d1996e",
+        "text": "Schild",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "685a17e7-b8d2-409c-a55c-26e6eadafd21",
+        "text": "Magie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc945d01-dac0-4bdb-a970-612110adfa3b",
+        "text": "Sloten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e4d643b6-c1ce-416b-ba39-571693897851",
+        "text": "Geavanceerde wiskunde",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "2013f33f-f3c5-4652-b1b6-4e97a894ae3c",
+    "text": "U kunt een grote verscheidenheid aan apps downloaden om te beginnen met het verzenden en ontvangen van crypto.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "da05ced8-3bfc-4fbf-abf7-82fac21a979b",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ca6d3075-f7c6-4915-af9b-87d6b4974bae",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4d5c9d37-5124-4612-b28e-a3205f26b6a6",
+    "text": "Welke lijkt meer op een crypto -grafiek?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b0f7a580-6c9e-4e12-bec7-f89c185e1d1a",
+        "text": "Naar beneden",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_4d5c9d37-5124-4612-b28e-a3205f26b6a6_b0f7a580-6c9e-4e12-bec7-f89c185e1d1a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5b4f6a28-ea30-4062-be55-f92189a1f638",
+        "text": "Vlak",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_4d5c9d37-5124-4612-b28e-a3205f26b6a6_5b4f6a28-ea30-4062-be55-f92189a1f638.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1e0dfcf0-cd98-4ce7-a89f-184a6d3108a7",
+        "text": "Vluchtig",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_4d5c9d37-5124-4612-b28e-a3205f26b6a6_1e0dfcf0-cd98-4ce7-a89f-184a6d3108a7.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "9194e264-ef9f-4317-b427-f12c6669751a",
+        "text": "Stal",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_4d5c9d37-5124-4612-b28e-a3205f26b6a6_9194e264-ef9f-4317-b427-f12c6669751a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5cfe88bc-73a7-4b2d-a668-8fe787245365",
+    "text": "Hoeveel tijd is er meestal nodig om crypto te verzenden en te ontvangen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "039e936b-3b09-43e3-86e1-b43688189421",
+        "text": "Weken",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_5cfe88bc-73a7-4b2d-a668-8fe787245365_039e936b-3b09-43e3-86e1-b43688189421.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f0156423-4467-448d-8e1d-76c5c0333903",
+        "text": "Uren",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_5cfe88bc-73a7-4b2d-a668-8fe787245365_f0156423-4467-448d-8e1d-76c5c0333903.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7619c811-0f39-4e06-9a06-da6992f4a1eb",
+        "text": "Dagen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_5cfe88bc-73a7-4b2d-a668-8fe787245365_7619c811-0f39-4e06-9a06-da6992f4a1eb.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4c52040b-5a7e-455d-8130-8b7b4f79513a",
+        "text": "Minuten",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_5cfe88bc-73a7-4b2d-a668-8fe787245365_4c52040b-5a7e-455d-8130-8b7b4f79513a.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "612f5140-b6e2-4b0c-adf1-c869dc460cab",
+    "text": "Crypto -mining is het proces waarbij een wereldwijd netwerk van computers ervoor zorgt dat elke transactie legitiem is en <label>0</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9d2263d2-8df0-4a1a-bf75-12c88300de9a",
+        "text": "Plezier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "02f798d3-c405-4b29-8287-f215cd28dbda",
+        "text": "Duur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "91965e19-3368-4825-b698-c8e7fe7c7732",
+        "text": "Vertraagd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "054cd736-46bd-4126-897f-ee729d63c1be",
+        "text": "Veilig",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6a140b21-333e-4fc3-aebc-fe6736ef3a86",
+    "text": "Als je crypto wilt kopen, waar zou je dan heen gaan?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d678d98d-ddd6-4ee3-818b-15eca88d0ada",
+        "text": "Beurs",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6a140b21-333e-4fc3-aebc-fe6736ef3a86_d678d98d-ddd6-4ee3-818b-15eca88d0ada.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bc556289-d9ba-4071-a9ec-021eae46c622",
+        "text": "Online winkel",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6a140b21-333e-4fc3-aebc-fe6736ef3a86_bc556289-d9ba-4071-a9ec-021eae46c622.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b1d02676-9233-448a-bc39-0e60da9ff9bd",
+        "text": "Crypto -uitwisseling",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6a140b21-333e-4fc3-aebc-fe6736ef3a86_b1d02676-9233-448a-bc39-0e60da9ff9bd.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e45248d6-e7c9-45a1-8b43-e97ef0f2e0b5",
+        "text": "Winkelcentrum",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6a140b21-333e-4fc3-aebc-fe6736ef3a86_e45248d6-e7c9-45a1-8b43-e97ef0f2e0b5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6dd94d9e-4ca8-431e-9e67-61811bf029e2",
+    "text": "Welke is de meest populaire crypto?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b2d54297-7636-4c10-9dc5-a9dce459bad4",
+        "text": "Vastgoed",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6dd94d9e-4ca8-431e-9e67-61811bf029e2_b2d54297-7636-4c10-9dc5-a9dce459bad4.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4abc468c-d6c7-4270-a025-b41865240911",
+        "text": "Contant geld",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6dd94d9e-4ca8-431e-9e67-61811bf029e2_4abc468c-d6c7-4270-a025-b41865240911.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a92e8525-7d19-4b0d-a59a-02c04259e4f6",
+        "text": "Bitcoin",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6dd94d9e-4ca8-431e-9e67-61811bf029e2_a92e8525-7d19-4b0d-a59a-02c04259e4f6.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6d736a88-17f6-462c-b128-9771a4d51597",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_6dd94d9e-4ca8-431e-9e67-61811bf029e2_6d736a88-17f6-462c-b128-9771a4d51597.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "87f2184e-d233-4805-8c77-013642214c4c",
+    "text": "Wie kan cryptocurrencies kopen en verkopen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "97638fb8-e171-492d-9313-5288661c5103",
+        "text": "Eenhoorns",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2c9caa36-f6b2-4fef-99d5-c57804a8d80b",
+        "text": "Alleen emittenten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9d0f590b-55b4-4aee-b4ef-0f2e32e0d961",
+        "text": "Alleen overheid",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "04237e13-b7b9-4d30-880a-81ac4a0ce4a2",
+        "text": "Iemand",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9956baf1-a398-4dc1-841d-71cdccfb8c3b",
+    "text": "Wie kan cryptocurrencies kopen en verkopen",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc8cbbc8-f818-4d47-9772-8fdc8d3e930b",
+        "text": "Iemand",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_9956baf1-a398-4dc1-841d-71cdccfb8c3b_bc8cbbc8-f818-4d47-9772-8fdc8d3e930b.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ee39dda0-c4a1-4e8a-a835-072ee311ac91",
+        "text": "Alleen emittenten",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_9956baf1-a398-4dc1-841d-71cdccfb8c3b_ee39dda0-c4a1-4e8a-a835-072ee311ac91.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "19f23c79-befa-4d9e-a48e-d39d88223fb2",
+        "text": "Alleen overheid",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_9956baf1-a398-4dc1-841d-71cdccfb8c3b_19f23c79-befa-4d9e-a48e-d39d88223fb2.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "25904237-1404-4179-b822-1f0dfbb24cd6",
+        "text": "Eenhoorns",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_9956baf1-a398-4dc1-841d-71cdccfb8c3b_25904237-1404-4179-b822-1f0dfbb24cd6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b095414b-b760-4252-8067-98cbba02b82f",
+    "text": "Crypto is een vorm van lll000 contant",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3467e452-e8f6-4946-8deb-3761e89a2fda",
+        "text": "Oud",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7344d2f3-5a36-4e58-ae7b-0e04c01f215c",
+        "text": "Buitenlands",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dec8a8a6-9d66-4674-b056-e884f58dcaa2",
+        "text": "Oud",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a2f9adda-2df1-40b7-8f58-25e692799cb1",
+        "text": "Digitaal",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bebde8b0-a039-4fbc-90df-71a2bd298fca",
+    "text": "Waar kunt u cryptocurrencies kopen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b1d66660-4be2-4e82-a296-49a85f97c2dd",
+        "text": "Beurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ab93f3bd-047f-4088-8f32-3bbae85f8aa9",
+        "text": "Sneakers store",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "dafd11df-c415-4b0a-9267-32df20c8860d",
+        "text": "Winkel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4870bcb4-3818-4ae8-83a7-e7b7623515fd",
+        "text": "Crypto -uitwisseling",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "efc9e29e-d0d9-4283-ab66-4e7ec400590b",
+    "text": "U kunt <label>0</label> verdienen door de verwerkingskracht van uw computer te lenen aan een mijnnetwerk.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9bbad964-28ed-401b-af8b-5c21b71ede5a",
+        "text": "Contant geld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cd44d69d-c540-4965-9de9-544dd8e704ca",
+        "text": "Tijd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "69be9d56-fab6-49fe-866b-295dfeda7ac9",
+        "text": "Goud",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f13baf8f-df8d-43b3-9974-4119bebc9dcc",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fbc134d7-efce-4c9e-93c8-1051d131aaa8",
+    "text": "Crypto -handelskosten zijn meestal hoger dan de andere activatypen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_979104c7-b31f-4998-9def-de0d0e5a4757_fbc134d7-efce-4c9e-93c8-1051d131aaa8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ceca82c7-67c1-456f-a2c3-af51c2f7f81b",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6c6cd3b5-491b-4adb-8b3e-e2ef7c8e5404",
+        "text": "Vals",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

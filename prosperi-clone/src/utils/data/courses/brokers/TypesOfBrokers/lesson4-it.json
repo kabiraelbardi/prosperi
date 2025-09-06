@@ -1,0 +1,590 @@
+[
+  {
+    "id": "103fd686-295d-4d0b-8c29-afaca9945092",
+    "text": "I broker <label>0</label> addebiteranno sempre meno dei broker <label>1</label>, ma forniscono molto meno in termini di <label>2</label> e ricerca.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "30d82690-ccd4-4291-a0a2-c0c09e2e0f62",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "14f92046-b2a0-420d-a5b1-659bb4594f23",
+        "text": "stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "406cd6d8-4c8e-4cd6-8f78-d4fbdeeb17b4",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "76269b61-fb39-4dab-85a5-a748d30e7717",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ee0fe30f-8864-416f-9f8d-9f5c56fd020e",
+        "text": "consiglio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "2bad7d55-f83f-4276-b31e-f1fcce42282e",
+    "text": "Che tipo di broker è più adatto per i principianti o i giovani investitori che non hanno molti soldi da investire?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bf751156-e043-4580-8730-1a73b2386604",
+        "text": "Immobiliare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_2bad7d55-f83f-4276-b31e-f1fcce42282e_bf751156-e043-4580-8730-1a73b2386604.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "442b1e83-a78c-4066-acea-fcbd87a37027",
+        "text": "Servizio completo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_2bad7d55-f83f-4276-b31e-f1fcce42282e_442b1e83-a78c-4066-acea-fcbd87a37027.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fe11b95e-cbe2-45f5-a80b-6d86f465102a",
+        "text": "Robo-advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_2bad7d55-f83f-4276-b31e-f1fcce42282e_fe11b95e-cbe2-45f5-a80b-6d86f465102a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ae020918-6f31-406a-96c9-8650ce1276a9",
+        "text": "Sconto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_2bad7d55-f83f-4276-b31e-f1fcce42282e_ae020918-6f31-406a-96c9-8650ce1276a9.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2bd62b88-c92f-49c1-b69e-378c9e3a1e92",
+    "text": "Che tipo di broker ha iniziato a offrire di recente il trading a commissione zero?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "67fcb815-2757-4891-8afc-3ce7e6623c3b",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e23ee115-4ef0-47b5-9af2-9bb6b6ff4f92",
+        "text": "Immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d6067bc4-f924-4047-bdb3-74f4948d7344",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ab37de53-ee2e-4216-8a88-985bd1282ffc",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "371d2b8f-cfa3-4217-878a-6ddff7825a29",
+    "text": "Se non vuoi condurre la tua ricerca finanziaria ma vuoi comunque essere coinvolto nella <label>0</label>, i broker <label>1</label> potrebbero essere una scelta saggia.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bd7b8f7c-9d7d-4bd4-8a4e-226cf933a51d",
+        "text": "immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "eeb63098-b771-4872-8753-b022c8674d9a",
+        "text": "sconto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5bb08712-700f-46bb-af54-aabbb7e2d5f1",
+        "text": "mercati",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ea70fc0-e985-4235-9204-162197edc594",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3728823b-5fb8-41da-abe7-b1486bad576b",
+    "text": "I broker di sconto in genere non forniscono consulenza per gli investimenti ma possono fornire accesso alle risorse per l'apprendimento.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_3728823b-5fb8-41da-abe7-b1486bad576b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb50c8a2-d076-4e2c-a54f-d0ce32aba394",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "87950ed8-cd3e-47cc-b6fa-24cd11069de4",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "42068626-6b4c-4fc1-b9ba-7e8cfcd745de",
+    "text": "Che tipo di aziende di brokeraggio come Charles Schwab, Vanguard e Fidelity offrono meno servizi in cambio di commissioni più basse?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2d35fcc7-2afa-486d-877d-22de9e32bab2",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0b32b760-db54-4032-b102-832d8f896874",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "33a20981-b69f-43b3-83eb-799cb7dbad5f",
+        "text": "Immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "aeecf038-d4ac-4a59-935b-f4bd1fa9ecdd",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "658b9150-d44b-4164-a8ba-813e69d17b8b",
+    "text": "Un robo-advisor automatizza gli investimenti e utilizza la tecnologia per gestire il tuo portafoglio.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_658b9150-d44b-4164-a8ba-813e69d17b8b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fe0c5bc5-6f74-4244-9cd3-c03e40358efa",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "80c579b4-928d-402a-854d-80d3be5d8af6",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "70c0faaf-50df-403d-8ae8-4e5c13069553",
+    "text": "Cosa usano i broker robo-advisor per gestire il tuo portafoglio e per automatizzare gli investimenti?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7fad0f87-4d79-4fea-93f1-48a99c7c5311",
+        "text": "Scienza",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c60fb875-d171-41b8-ad6f-46bee2f333b9",
+        "text": "Esperienza",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7fa120a6-d308-4dd2-8f9f-1f3cd14a823a",
+        "text": "Tecnologia",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "849a3b58-834c-4667-b2b2-8dc75cc1b3c7",
+        "text": "Predizioni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "74166d19-5d39-4770-998b-6bad9c21654a",
+    "text": "Quale dei seguenti non è un broker di sconto?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e2bf3ab3-b580-4880-b1c0-6c0821032fd6",
+        "text": "Avanguardia",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_74166d19-5d39-4770-998b-6bad9c21654a_e2bf3ab3-b580-4880-b1c0-6c0821032fd6.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1d9fcde7-a590-4bc2-96bc-7caae75f001f",
+        "text": "Fedeltà",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_74166d19-5d39-4770-998b-6bad9c21654a_1d9fcde7-a590-4bc2-96bc-7caae75f001f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b03ef4ec-3798-4a56-b6fe-d7d1ebc80231",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_74166d19-5d39-4770-998b-6bad9c21654a_b03ef4ec-3798-4a56-b6fe-d7d1ebc80231.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b66022a9-5175-43d9-8cb1-69fd881f5699",
+        "text": "Charles Schwab",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_74166d19-5d39-4770-998b-6bad9c21654a_b66022a9-5175-43d9-8cb1-69fd881f5699.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7a65d1d8-ac1f-4c4a-8a7e-3604d9a40025",
+    "text": "Merrill Lynch Wealth Management, Morgan Stanley ed Edward Jones sono tra i grandi nomi dei broker a servizio completo.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_7a65d1d8-ac1f-4c4a-8a7e-3604d9a40025.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b43fe51-592b-404e-8bd2-c24cae51edb5",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "94756a2c-82c0-4a83-bca3-963cc0431d2b",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c2c4fedc-5378-434c-be2d-2ad3f5738d29",
+    "text": "Quale tipo di broker addebita commissioni fisse per i loro servizi o commissioni sulle operazioni che eseguono a seconda delle dimensioni del conto?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "508957cc-3f3f-4cfa-8697-a181b4ec442d",
+        "text": "Robo-advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_c2c4fedc-5378-434c-be2d-2ad3f5738d29_508957cc-3f3f-4cfa-8697-a181b4ec442d.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2048addb-2fbc-4280-a6ad-5d4aaa77339a",
+        "text": "Servizio completo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_c2c4fedc-5378-434c-be2d-2ad3f5738d29_2048addb-2fbc-4280-a6ad-5d4aaa77339a.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c431b71a-5288-42f3-ac68-78a1f1085f67",
+        "text": "Sconto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_c2c4fedc-5378-434c-be2d-2ad3f5738d29_c431b71a-5288-42f3-ac68-78a1f1085f67.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b0fc1ef6-a054-4125-8638-33b82e802a94",
+        "text": "Immobiliare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_c2c4fedc-5378-434c-be2d-2ad3f5738d29_b0fc1ef6-a054-4125-8638-33b82e802a94.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "db5851fa-f420-4a58-966a-4bdd896ba246",
+    "text": "Quale dei seguenti non è un brokeraggio a servizio completo?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cbdfa913-a5a7-4337-a488-28fe15887c97",
+        "text": "Merrill Lynch Wealth Management",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_db5851fa-f420-4a58-966a-4bdd896ba246_cbdfa913-a5a7-4337-a488-28fe15887c97.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "74405114-81f9-4a7b-811a-06f5d07b80c4",
+        "text": "Edward Jones",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_db5851fa-f420-4a58-966a-4bdd896ba246_74405114-81f9-4a7b-811a-06f5d07b80c4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5c5cfddd-073d-4cc5-8be7-24e926efb776",
+        "text": "Nyse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_db5851fa-f420-4a58-966a-4bdd896ba246_5c5cfddd-073d-4cc5-8be7-24e926efb776.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f8f42164-9906-4a81-9669-4c3b03055dfe",
+        "text": "Morgan Stanley",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_db5851fa-f420-4a58-966a-4bdd896ba246_f8f42164-9906-4a81-9669-4c3b03055dfe.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e2c71648-ef22-4b8b-a5c5-c1c84901a6cf",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2e04f35b-131b-4844-826a-18bbf4cd64a1",
+        "text": "Morgan Stanley",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "da07fd3f-14a0-4d1b-a63a-43ff59931e91",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_e2c71648-ef22-4b8b-a5c5-c1c84901a6cf_2e04f35b-131b-4844-826a-18bbf4cd64a1.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f449f945-41b4-4115-b6eb-50544f43a5da",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_e2c71648-ef22-4b8b-a5c5-c1c84901a6cf_1923541c-ce3e-4210-9e0a-eaaa915c697d.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "1923541c-ce3e-4210-9e0a-eaaa915c697d",
+        "text": "Edward Jones",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6efa6d28-050e-486c-9129-69c1489750fc",
+        "text": "Charles Schwab",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1fdef02b-5c34-4ad1-a6c0-459900fc380e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_e2c71648-ef22-4b8b-a5c5-c1c84901a6cf_6efa6d28-050e-486c-9129-69c1489750fc.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "348dc3ac-e60a-4305-a060-071ec0cb5c16",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_e2c71648-ef22-4b8b-a5c5-c1c84901a6cf_ec80094b-90e7-4a3a-acf6-040971541b24.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "ec80094b-90e7-4a3a-acf6-040971541b24",
+        "text": "Avanguardia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "7b129340-11ba-4494-b0e8-4ea5546abc28",
+        "text": "Fedeltà",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "5c2e5598-6b50-46b5-8ee2-04903fd88d31",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_3aaeca7a-c523-4e5b-b9a9-e55ffaaf6b3f_e2c71648-ef22-4b8b-a5c5-c1c84901a6cf_7b129340-11ba-4494-b0e8-4ea5546abc28.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "efbb139d-9f8a-47c6-8948-d40868938b76",
+    "text": "<label>0</label>, la maggior parte dei broker di sconto ha iniziato a offrire il trading <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d7623be0-d6e7-4f76-ab29-51370b288dcc",
+        "text": "sconto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5b786824-5a95-4e38-9fb3-0125082877da",
+        "text": "prezzo pieno",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "47f24271-4cd4-43ee-b92d-e5b4f6b29ab6",
+        "text": "Tanto tempo fa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0d31cbcf-ffce-4cb6-b8b8-eacafafe4e36",
+        "text": "Recentemente",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "72d5732b-7cda-49d9-a79e-dab04f29676a",
+        "text": "commissione zero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

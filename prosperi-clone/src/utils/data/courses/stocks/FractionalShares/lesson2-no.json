@@ -1,0 +1,499 @@
+[
+  {
+    "id": "14cb5db1-260e-4863-bc58-c44814aa6204",
+    "text": "Med $ 20 kan du kjøpe en <label>0</label> -brøkdel av en aksje på $ 100 dollar.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6967f05f-cbfe-4db7-a661-730202c27a3a",
+        "text": "0.1",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f8de6804-4a41-402d-816c-eee1620168e8",
+        "text": "0,5",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "83011c9e-a685-462a-9c87-f0df578bd788",
+        "text": "1",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a34316ea-9221-4b45-85ac-44d65d27321e",
+        "text": "0.2",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1c1eb8a3-4b6d-4968-818d-e09ab95965a4",
+    "text": "Du kan kjøpe <label>0</label> av en $ 100 -aksje med $ 50.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_1c1eb8a3-4b6d-4968-818d-e09ab95965a4.svg",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "47e96556-1fe1-45d2-abdc-96eae83bf526",
+        "text": "1",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d39ac38f-97ff-4e4b-bec1-1c307b0d2420",
+        "text": "10",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "317e6c6d-72cd-4023-9133-a773845355bc",
+        "text": "250",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1e62b61b-ce1f-4cf2-87ff-31b6e1ac0de0",
+        "text": "0,5",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3b5ccd29-73da-4c5e-83fd-6df083359c36",
+    "text": "50 av Amazon Stock er en brøkdel.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4ea3ba5b-34e0-4762-be80-4ba3976c8174",
+        "text": "ekte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a8b3178b-9da7-453f-86cd-d3cab40c01d9",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "62a7ee42-5795-4691-b5d4-f2fde46b3e70",
+    "text": "Brøkandeler er mer <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "00589b6e-58b6-4052-a4a6-d05aa554705c",
+        "text": "liten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "44668304-7931-4962-9b1e-fadd9bc8e8b2",
+        "text": "dyrt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5911f6a6-9e9f-44ca-ae3a-6836255ced38",
+        "text": "rimelig",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "695bcdbf-0eea-4647-9f74-e7823e5cd48b",
+    "text": "Hvor mange av en aksje på $ 100 kan du kjøpe med $ 20?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "14f93875-e54b-4e54-8996-de2d462646ee",
+        "text": "50",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b6e1ed41-f27c-4613-827e-872dac23fd9d",
+        "text": "0.2",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "397fa5fc-b850-4720-a14a-293fa1ae11ca",
+        "text": "0,5",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0262358f-c904-41d2-99ad-7d297b3811d8",
+        "text": "20",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6eb7198f-90a0-43b9-940a-04db0f14e197",
+    "text": "0,5 Apple -lager er en brøkdel.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_6eb7198f-90a0-43b9-940a-04db0f14e197.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9852f93d-d010-4400-aa94-3c65a5c88f89",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "11ec86d8-7902-48f9-abbb-ac05137227f1",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8a56ccc3-ce64-49a5-b32d-6ba50b513081",
+    "text": "Velg en brøkdel",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_8a56ccc3-ce64-49a5-b32d-6ba50b513081.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d3f65932-b2a1-4eb5-a8b3-dc02046eaceb",
+        "text": "100 Apple Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "91eb98ea-7de5-4a50-b7f4-6d06ec785329",
+        "text": "0,5 Apple -lager",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "be6b3d75-9212-40cf-8087-82859527f43b",
+        "text": "$ 0,5 kontanter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3b9a8453-6f77-4396-b174-e325f7a098b9",
+        "text": "$ 10 kontanter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "af1a16be-fc45-4007-be65-162df9a14ede",
+    "text": "Velg en brøkdel",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "82d49d9e-c10d-4cdb-bc55-4cd545cf3f9c",
+        "text": "1000 av Nvidia",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_af1a16be-fc45-4007-be65-162df9a14ede_82d49d9e-c10d-4cdb-bc55-4cd545cf3f9c.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5f7e3b51-789a-4951-b2ba-dc10638242e6",
+        "text": "0.1 av Tesla",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_af1a16be-fc45-4007-be65-162df9a14ede_5f7e3b51-789a-4951-b2ba-dc10638242e6.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "493e605c-48c5-46b9-a38a-24173ddf0f05",
+        "text": "1 av Apple",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_af1a16be-fc45-4007-be65-162df9a14ede_493e605c-48c5-46b9-a38a-24173ddf0f05.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2dadc86e-d031-43ef-9aa5-f73334647298",
+        "text": "200 av Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_af1a16be-fc45-4007-be65-162df9a14ede_2dadc86e-d031-43ef-9aa5-f73334647298.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c4abcf22-b604-4e0d-867d-c252c257aee4",
+    "text": "Fraksjonelle aksjer for detaljhandelsinvestorer er et nylig investeringsinstrument.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d84d393e-944f-4e60-b8d1-b2d196c333e6",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0006a9f7-8a06-408f-a159-833dd400afa0",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c843b5f7-574b-4407-a9b5-41b9a11d5965",
+    "text": "Med brøkdeler er du kvalifisert for en <label>0</label> -utbetaling som er proporsjonal med prosentandelen av andelen du eier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "133f3302-5e8f-4195-9db0-48326a10ba6d",
+        "text": "penger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d4e89084-82f0-4e1e-b265-d73aa215c97e",
+        "text": "gull",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "875c3940-bc43-484c-a9eb-a046e57b2738",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9fc28bdc-80ac-41d3-8c1a-182b5a707601",
+        "text": "Utbytte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "da537c74-7b9c-4de9-8ea7-48c92c09f261",
+    "text": "Tilbyr hver megler brøkdeler som handler?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cc9324c5-9af7-495e-8faf-6e6116c8d7f8",
+        "text": "Nei",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e5cdc03a-6468-48c9-b9e8-6e38ab03280c",
+        "text": "Ja",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e15fc55d-1f2d-486d-b61e-dca3184af77e",
+    "text": "Med brøkdeler er det lettere å <label>0</label> portefølje, og dermed redusere den samlede risikoen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6ed6d10c-a659-4825-9d4c-ff899e66a247",
+        "text": "samle",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c02d38c1-dc1a-4eaf-ae4e-07e082834a9b",
+        "text": "selge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5d174025-ec3f-47ef-986c-1e0a93dba9f6",
+        "text": "kjøpe",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1bdf1acd-ebbf-4b1a-b51f-2f38ff0f0a57",
+        "text": "diversifisere",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ec1c3418-b8f5-4476-8287-37b40f5f5605",
+    "text": "Brøkhandel hjelper til med å diversifisere en portefølje.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_d46f3d32-b73b-468d-95ed-8de80b500271_ec1c3418-b8f5-4476-8287-37b40f5f5605.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cf8e8f4d-ed2c-4002-8400-f5daae0c9895",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "02467919-12e1-4cb1-bb75-b6f5d410f439",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fcf0dce3-1e04-4d09-a8ee-42bee0318e85",
+    "text": "Presis tildeling av kapital gjennom brøkhandel hjelper til med <label>0</label> portefølje.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0322aaa5-2e79-446f-9ce9-39a59a0e0438",
+        "text": "vokse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc3a67e6-e717-4bb9-83eb-46cb5beaedd1",
+        "text": "øke",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "25820039-62ea-4bf1-a74f-7e234f19a872",
+        "text": "utvide",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7b6cce00-2f99-4b7c-b40e-6bfeed000222",
+        "text": "diversifisere",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

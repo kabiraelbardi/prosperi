@@ -1,0 +1,562 @@
+[
+  {
+    "id": "2ba7a0d3-2a7f-4cf0-a0cd-432b523bdbb1",
+    "text": "<label>0</label> kalles noen ganger <label>1</label> fordi kjøpere og selgere bare er koblet sammen med <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a23c7c3e-3f70-4dd5-b908-d46f8a57e0ba",
+        "text": "verdipapirer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b7b67b33-19f7-4550-947e-a6eca5f2e9c1",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d8bb7a36-af16-4ab6-b49a-6928eef75dca",
+        "text": "skjermbasert",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d937e45c-5b2f-48f5-be69-f15ac3d84390",
+        "text": "datamaskiner",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "2ed3a0be-fd1d-4173-9059-6d75be5542ad",
+    "text": "NASDAQ kalles noen ganger skjermbasert fordi kjøpere og selgere bare er koblet sammen av datamaskiner.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_2ed3a0be-fd1d-4173-9059-6d75be5542ad.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5051b500-8a8c-4cc4-bbb4-0a3e04230959",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "602a797b-2561-4101-9f7f-1d4c3fa10585",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "310647f2-89f8-4b0e-ba84-a91a48232675",
+    "text": "Match ord med bilder",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fde59d1a-1f75-4f34-9718-99c0819c9fa1",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_310647f2-89f8-4b0e-ba84-a91a48232675_6ae4391c-2f37-4554-b4a4-668db6c3beb9.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6ae4391c-2f37-4554-b4a4-668db6c3beb9",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fec429f4-73ef-4c15-b1d8-fa70173ec70e",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b2642e64-dbc1-42d8-b3f1-808ccfaa1dc1",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_310647f2-89f8-4b0e-ba84-a91a48232675_fec429f4-73ef-4c15-b1d8-fa70173ec70e.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "251b19d9-4189-4a1f-b9cf-77154844ec7c",
+        "text": "Børs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "29ab4bd8-05e1-4b8b-baa5-f4323b29e9c3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_310647f2-89f8-4b0e-ba84-a91a48232675_251b19d9-4189-4a1f-b9cf-77154844ec7c.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6067228a-54f9-4ac2-87f0-a46a09ae4a4f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_310647f2-89f8-4b0e-ba84-a91a48232675_252b932a-b2ef-4107-8663-4431c1066215.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "252b932a-b2ef-4107-8663-4431c1066215",
+        "text": "høyteknologisk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "5df0d320-4076-4753-b4c4-c371efaabd09",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "142ec09b-e25c-4493-9323-5fb43265f29d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_310647f2-89f8-4b0e-ba84-a91a48232675_5df0d320-4076-4753-b4c4-c371efaabd09.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "43c16256-43f9-4830-b883-a9215ebc0cf4",
+    "text": "Mer enn 5 millioner handler utføres via NASDAQ på daglig basis i gjennomsnitt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_43c16256-43f9-4830-b883-a9215ebc0cf4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8581f5c3-0a07-4a26-8ad8-033c3e9a2445",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d4518e01-b28f-4828-9cc5-0827b4d3511c",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5a50dc6f-d13d-41f3-bb9d-20b6f0b60123",
+    "text": "For å handle verdipapirer på NASDAQ, trenger du en meglerkonto.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_5a50dc6f-d13d-41f3-bb9d-20b6f0b60123.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ffa5da9c-529a-4c9f-9c2b-2f34c10b2666",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f2738ba8-e668-4b4f-b1ca-254ab4389169",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5d32bc4e-46bf-4e3d-a420-8fc114a1f047",
+    "text": "Hva er et eksempel på et forhandlermarked?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3eea4a36-01da-4b5a-a5c9-ab763505d768",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_5d32bc4e-46bf-4e3d-a420-8fc114a1f047_3eea4a36-01da-4b5a-a5c9-ab763505d768.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6a2925c9-3814-45af-bc30-ed53b0b020ac",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_5d32bc4e-46bf-4e3d-a420-8fc114a1f047_6a2925c9-3814-45af-bc30-ed53b0b020ac.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "aeccec99-7102-4a94-810d-ee5285ae6ffb",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_5d32bc4e-46bf-4e3d-a420-8fc114a1f047_aeccec99-7102-4a94-810d-ee5285ae6ffb.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "7b014344-a6ea-4e65-a5fc-6b219adf8bbc",
+        "text": "London Stock Exchange (LSE)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_5d32bc4e-46bf-4e3d-a420-8fc114a1f047_7b014344-a6ea-4e65-a5fc-6b219adf8bbc.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "618f4020-b92e-41b1-ba07-ec0a960b362f",
+    "text": "NASDAQ er verdens <label>0</label>-største børs med total <label>1</label>-verdi.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6bd7c689-bab8-463e-8594-86aa70cd8e75",
+        "text": "krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e99c6692-df5e-4b0b-a737-a097989dde62",
+        "text": "tredje",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "01fad675-1eaa-4ee7-94e8-90da27431384",
+        "text": "fjerde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "802cccaa-b5cc-454a-947a-58cac593e111",
+        "text": "sekund",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d36f3bf7-d919-4fd1-bb73-2fd0c181155d",
+        "text": "verdipapirer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "67938a99-8634-45d5-8278-5c063105d8f0",
+    "text": "NASDAQ var opprinnelig et forkortelse for \"<label>0</label> Association of Securities Dealers Lll111 Quotations\".",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5403d3fc-e375-4807-854c-9b44f02c2e5a",
+        "text": "Lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3641caae-5b9f-4010-b04e-a6744fec0dee",
+        "text": "nasjonal",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4c816b78-672b-4677-8c6e-0bd856171b4e",
+        "text": "Automatisert",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "846c6afa-a532-4f27-8d7c-9de690bc8b07",
+    "text": "For å handle <label>0</label> på NASDAQ, trenger du en <label>1</label> -konto.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "45874822-6540-46ec-be07-8dc13b26f12f",
+        "text": "e -post",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b31461f5-f0d5-492b-a68b-788386de2f28",
+        "text": "biler",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3f8492d1-7e2b-4758-a9e8-2deebc7d1ce2",
+        "text": "verdipapirer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6a1443c6-d127-4a95-8d7e-d7e7c5480455",
+        "text": "Megling",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "99f50866-1688-4f02-8230-fa757cffb1e5",
+    "text": "Hvilke selskaper omsettes hovedsakelig på NASDAQ?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "72757106-3123-4c3c-b963-b994fbc30566",
+        "text": "film",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4715ba99-13c7-4e63-b66a-3d4221c213fb",
+        "text": "klær",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "68fa0083-75ba-4f74-8105-b9e8a4ee534f",
+        "text": "mat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "28294f9a-4c10-4902-8fea-5db05d783610",
+        "text": "høyteknologisk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "d06ccfd2-76da-42f1-86be-0111b3f565e0",
+    "text": "NASDAQ er en global <label>0</label> -markedsplass for å kjøpe og selge <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "01153125-2a7f-40c9-ac8e-7d62efdd69aa",
+        "text": "klær",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bb46fe5a-3b6d-47ea-87d8-af67e71b49bb",
+        "text": "biler",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2308aac5-8f13-4867-a900-bebe942d903c",
+        "text": "cryptocurrency",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ac466e4c-345e-4e59-aece-f52229e76e55",
+        "text": "elektronisk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "41d1aa0f-62a9-4801-9846-8f74c7b44c68",
+        "text": "verdipapirer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "eba09902-b0ff-4fc9-a936-9ff238f13df4",
+    "text": "NASDAQ kalles noen ganger skjermbasert fordi kjøpere og selgere bare er koblet sammen med ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e4a7cca-a0b7-46fd-91ba-f853baf1969d",
+        "text": "meglere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "38c8c069-1762-4b1d-9cdd-18bd1d9b31e5",
+        "text": "aksjer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "afa4f03f-ddd6-46d2-9f86-6e5364648c66",
+        "text": "datamaskiner",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "f295a702-99b0-4c09-9bb5-5d7fd7e5cb68",
+    "text": "Nasdaq er verdens første elektroniske utveksling.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_f295a702-99b0-4c09-9bb5-5d7fd7e5cb68.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "38d30688-ad8e-40f3-826e-e3bc6cc281b5",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "45c6166d-e412-4796-a902-e4502d335e4d",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fe595310-1fb3-4da9-8a89-428afb9e2394",
+    "text": "I hvilken utveksling de fleste teknologigiganter omsettes?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "05e3c8de-269b-44b3-8b09-791b9e4ebdc6",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_fe595310-1fb3-4da9-8a89-428afb9e2394_05e3c8de-269b-44b3-8b09-791b9e4ebdc6.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ef2b4f23-92ed-4a41-be43-833cdd5536e9",
+        "text": "Stort styre",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_fe595310-1fb3-4da9-8a89-428afb9e2394_ef2b4f23-92ed-4a41-be43-833cdd5536e9.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5424d3cf-b578-4fac-92cb-ee6a490da49e",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_fe595310-1fb3-4da9-8a89-428afb9e2394_5424d3cf-b578-4fac-92cb-ee6a490da49e.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e6d30bbc-a0dd-4093-8004-952d8c6cf5ca",
+        "text": "Forbes",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_c77a845a-d4ca-4240-9533-ed815a95f294_fe595310-1fb3-4da9-8a89-428afb9e2394_e6d30bbc-a0dd-4093-8004-952d8c6cf5ca.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

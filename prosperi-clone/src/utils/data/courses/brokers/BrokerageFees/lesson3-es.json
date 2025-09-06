@@ -1,0 +1,493 @@
+[
+  {
+    "id": "02b39846-a74f-40bc-bd7a-4184846517a7",
+    "text": "Para los pedidos de acciones regulares, los corredores de servicio completo pueden cobrar hasta $ 10 a $ 20 por operación.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_02b39846-a74f-40bc-bd7a-4184846517a7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d580d0e5-8b93-43be-b8a7-6c18305e84b0",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1d9729f2-2c33-46b4-a619-e0de25e90b9d",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1a5140b3-7d7f-4e98-aeca-ed6daa64a297",
+    "text": "¿Un número creciente de corredores de servicio completo se está convirtiendo a qué tipo de tarifa?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9589fa6b-68ea-4851-8fcb-b36d87f1659f",
+        "text": "Tarifa de mantenimiento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "df1798ad-ca9a-4e02-b3d2-5d612e7899f4",
+        "text": "Porcentaje de la transacción",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a67779aa-0e21-44ab-89fc-420cddf89885",
+        "text": "Tarifa anual única",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f8ff4150-f8df-46d4-bede-51e0df8a025b",
+        "text": "Libre de impuestos",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "559f9140-be87-4ff9-a020-727d45dc87c5",
+    "text": "¿Cuál es una tarifa o comisión que un corredor cobra a los clientes a ejecutar transacciones u ofrecer servicios especializados?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3d01d4da-9124-46e7-aee1-14765a30e229",
+        "text": "Tarifa de venta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ed03c7d9-1013-4aba-b5b0-bf54e8c8a5d2",
+        "text": "Tarifa de mantenimiento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "167a81ca-6401-4c48-96c8-d118d080f08b",
+        "text": "Comisión de corretaje",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "9f70eb72-579e-4834-9665-b7e2322008a0",
+        "text": "Libre de impuestos",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "66546097-0271-4997-a125-31f6cabf5e32",
+    "text": "Los corredores cobran tarifas por servicios como compras, venta, consultoría, negociación y entrega.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_66546097-0271-4997-a125-31f6cabf5e32.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "24c04b6b-9e61-4aab-832b-f2f069192920",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1ebbebdb-ae92-4f5b-a469-3c0e4b9f949a",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7fca0f6f-bdad-4f5f-a2ac-cdce62394d58",
+    "text": "Un número creciente de <label>0</label> de servicio completo se está convirtiendo a una tarifa envolvente, donde todos los servicios están cubiertos por una sola tarifa <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "10f9fa39-218c-417b-856f-91535033946d",
+        "text": "a diario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "56189dbb-81ea-4ae8-92cc-1d87d11c08f1",
+        "text": "inversoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba270f1b-8a9e-454e-8e2e-921fc7904473",
+        "text": "corredoras",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "269f546b-557d-4e4e-bac4-d655b1063ac7",
+        "text": "anual",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "83e83140-c3d2-47bb-bb7d-0a94fe0e1c6f",
+    "text": "La tarifa anual de un corredor de <label>0</label> varía del 1% al 3% del <label>1</label> bajo administración (AUM).",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5c379eca-5988-4416-8775-1e453ea81204",
+        "text": "bienes raíces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "eb4ddb85-5f82-4a6d-bf17-319125f90276",
+        "text": "mensual",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "64a18928-17ad-4283-9c81-b063835016e8",
+        "text": "servicio completo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4f8937b2-a543-411b-b3c8-7737794f3675",
+        "text": "activos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9d8c4f25-1f3b-4d33-98cc-7219e2f8d7a2",
+    "text": "Imagine que el corredor de servicio completo de Jim cobra al 1% de los activos bajo administración.Jim quiere comprar 100 acciones de X a $ 40 por acción.¿Cuál sería la tarifa del corredor de Jim?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "439dac92-bb7c-4d5a-af9d-59a05d5a3c7a",
+        "text": "$ 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5c50f4cd-6be2-4f21-ab3a-3a2d73ea7982",
+        "text": "$ 40",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "6ac25cc8-745b-40b3-be14-b900326e375f",
+        "text": "$ 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "83499b1c-eb5d-404d-b877-001b680b529d",
+        "text": "$ 200",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a36e783c-8b1a-45b4-98bc-ea7f7ae673d9",
+    "text": "Imagine que el corredor de servicio completo de Jim cobra al 1% de los activos bajo administración.Jim quiere comprar 100 acciones de X a $ 40 por acción.¿Cuánto gastaría Jim en total?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "228798d1-b1ba-4dce-a340-58b8554e032c",
+        "text": "$ 400",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ae2ee9a2-1232-46b1-a45a-0c74cbd0cd5c",
+        "text": "$ 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2f6b529d-f8d0-420e-b616-9da69fd2924e",
+        "text": "$ 2000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "67d97af8-2c0b-4b75-892b-7d151cd2cf6f",
+        "text": "$ 4040",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ac12b33e-d8f9-44f4-9ef3-07195f03582c",
+    "text": "Las tarifas de corretaje se basan en un <label>0</label> de la transacción, un cargo <label>1</label> o una combinación de los dos.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3c93c8e1-61dd-4f84-b14b-8542070ede83",
+        "text": "media",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8016f80d-9133-4c69-929c-6b04f633b45c",
+        "text": "parte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "14f53218-a99a-4c14-b606-49d46548b0ef",
+        "text": "porcentaje",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e77f6498-9299-4f87-9b30-d041f59db8f5",
+        "text": "fijado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c67caefd-472b-401d-babd-9c8f0b0e7a36",
+    "text": "¿Cuál es el valor de mercado total de las inversiones que un corredor administra en nombre de los clientes?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0839fe4e-6e6b-4a2b-9bc6-14be6ebe9462",
+        "text": "Activos bajo gestión (AUM)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_c67caefd-472b-401d-babd-9c8f0b0e7a36_0839fe4e-6e6b-4a2b-9bc6-14be6ebe9462.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "06b486e1-e204-4583-a2e4-ca6ecafdbc15",
+        "text": "Acciones preferidas",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_c67caefd-472b-401d-babd-9c8f0b0e7a36_06b486e1-e204-4583-a2e4-ca6ecafdbc15.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5a19a5df-1d20-43ab-ab6e-df9dbd6c1d7e",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_c67caefd-472b-401d-babd-9c8f0b0e7a36_5a19a5df-1d20-43ab-ab6e-df9dbd6c1d7e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "530e662e-7b2e-4850-8594-e343c2815093",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_c67caefd-472b-401d-babd-9c8f0b0e7a36_530e662e-7b2e-4850-8594-e343c2815093.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d1797ec6-15d8-4eae-91fd-e46a04594d53",
+    "text": "La tarifa anual de un corredor de servicio completo varía del 1% al 3% de los activos bajo administración (AUM).",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_d1797ec6-15d8-4eae-91fd-e46a04594d53.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ebfeb1c3-9888-4e24-aca8-ebc36b3c9ab7",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "daead595-f07d-4344-b3e3-8872bd77e2de",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "db3b6ea9-fbce-4f89-9f54-07490d54e237",
+    "text": "¿Qué tipo de corredor cobra una tarifa anual que varía del 1% al 3% de los activos bajo administración (AUM)?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5b55e0a-5fef-48d7-b6cf-a383140986c8",
+        "text": "Descuento",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_db3b6ea9-fbce-4f89-9f54-07490d54e237_b5b55e0a-5fef-48d7-b6cf-a383140986c8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d9f0d3f1-21a8-4906-8f0b-93bc3047a03d",
+        "text": "Avisador de robo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_db3b6ea9-fbce-4f89-9f54-07490d54e237_d9f0d3f1-21a8-4906-8f0b-93bc3047a03d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "37d6353b-5177-4f51-ad8a-b2b8b49f0fca",
+        "text": "Bienes raíces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_db3b6ea9-fbce-4f89-9f54-07490d54e237_37d6353b-5177-4f51-ad8a-b2b8b49f0fca.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c43f740c-ef7b-4b94-b309-255e761ee92c",
+        "text": "Servicio completo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_ae1c5b87-08d1-4575-97a0-02adccf85bd8_db3b6ea9-fbce-4f89-9f54-07490d54e237_c43f740c-ef7b-4b94-b309-255e761ee92c.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e01c00f9-1296-4ad0-8856-13f00f740fe6",
+    "text": "¿Qué tipo de corredores cobran hasta $ 10 a $ 20 por operación por pedidos de acciones regulares?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a067fb42-7588-4c07-87de-ffc4ab9383bb",
+        "text": "Servicio completo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d9d57d0f-ef82-4929-a02b-ad93efa61a8c",
+        "text": "Advisores robo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "40975b17-1bc9-4bfd-aa01-216cc0b5a34d",
+        "text": "Descuento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e82ce767-d85a-47e2-804b-bd53389a0b44",
+        "text": "Todo lo anterior",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

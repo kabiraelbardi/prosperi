@@ -1,0 +1,78 @@
+[{
+  "_id": {
+    "$oid": "64516932619cc8a983e69646"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "64516933619cc8a983e69647"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "64516dfa619cc8a983e69648"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "64516dff619cc8a983e69649"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "6451740a723384f3581012c4"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "6451740b723384f3581012c5"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+},{
+  "_id": {
+    "$oid": "6453bd3f48d285c3c0b936c2"
+  },
+  "channel": "organic",
+  "city": "Marrakesh",
+  "country": "Morocco",
+  "region": "Marrakesh-Safi",
+  "time_zone": "Africa/Casablanca",
+  "latitude": "31.6298",
+  "longitude": "-8.0101"
+}]

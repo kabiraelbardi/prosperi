@@ -1,0 +1,492 @@
+[
+  {
+    "id": "011638ab-190c-4295-a9cb-d61adbaac864",
+    "text": "Ci sono una vasta gamma di modi per fare soldi dalla criptovaluta.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_011638ab-190c-4295-a9cb-d61adbaac864.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "32659255-2132-433b-b17a-c1cfe68ae313",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d13b3ef2-d6ff-431a-b034-c4651b2ce3ed",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2ad54f7d-a526-4852-89ad-270f12074e4c",
+    "text": "Gli scambi crittografici funzionano",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4b33d151-0f46-4ae7-b643-b5cfb9e3c5ed",
+        "text": "Solo i fine settimana",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5ff82e17-7a69-47e3-b808-320f52e0d713",
+        "text": "Solo nei giorni feriali",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2573b3fc-56ce-43aa-8403-2ab48b4ac1e7",
+        "text": "24/7",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "2cc1453d-727c-42e2-823c-18f9e7d324b5",
+    "text": "Una volta acquistato Crypto, dove lo conserveresti?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e0aa8bd4-f031-46ae-81a1-178ca4f8222d",
+        "text": "Banca",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_2cc1453d-727c-42e2-823c-18f9e7d324b5_e0aa8bd4-f031-46ae-81a1-178ca4f8222d.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "185a6075-21b6-481f-8456-5205a4a5b848",
+        "text": "Materasso",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_2cc1453d-727c-42e2-823c-18f9e7d324b5_185a6075-21b6-481f-8456-5205a4a5b848.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cd3ea3d7-a7c6-484c-9196-a36c189f17ef",
+        "text": "Portafoglio crittografico",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_2cc1453d-727c-42e2-823c-18f9e7d324b5_cd3ea3d7-a7c6-484c-9196-a36c189f17ef.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "bd15ec09-b618-4df2-904f-7418e8972818",
+        "text": "Casa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_2cc1453d-727c-42e2-823c-18f9e7d324b5_bd15ec09-b618-4df2-904f-7418e8972818.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3d4e4c24-540e-47e6-97c2-bd9f4dcd32fc",
+    "text": "Gli utili e le perdite di criptovani tendono a verificarsi <label>0</label> rispetto ad altri tipi di attività.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3fd8cbe3-784f-49db-b17b-fc4a35c1297d",
+        "text": "Più lentamente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "100e33bb-98c7-4212-aa72-efe6bd93a9c9",
+        "text": "Più a lungo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b33ddfcd-9a4f-4010-b6da-f5633b7998a5",
+        "text": "Più veloce",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5b788399-da34-41b2-ac24-7fb0ee6c045b",
+    "text": "Una rete distribuita di <label>0</label> rende difficile hackerare o frodi transazioni di criptovalute.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "985df7e6-1b55-4b2f-a3c8-79e5324fca6f",
+        "text": "Automobili",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6400fbb2-0969-45c0-9957-0b34f0411e1f",
+        "text": "Tubi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "80bbdcba-880f-458e-a8b4-4b6344154751",
+        "text": "Telefoni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fbd745ec-c87b-41d3-85b1-503cf78e1224",
+        "text": "Computer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "8c97686f-5007-4602-aa1a-fe984c7fe520",
+    "text": "Qual è la criptovaluta più popolare e preziosa?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0ee158bf-45ba-4aad-b287-311b83f814f8",
+        "text": "Ondulazione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_8c97686f-5007-4602-aa1a-fe984c7fe520_0ee158bf-45ba-4aad-b287-311b83f814f8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "91afd46f-da4f-4cc5-b558-5ba35dd3a39f",
+        "text": "Ethereum",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_8c97686f-5007-4602-aa1a-fe984c7fe520_91afd46f-da4f-4cc5-b558-5ba35dd3a39f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bd36054b-7c6b-4634-9197-743a5719ba86",
+        "text": "Cardano",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_8c97686f-5007-4602-aa1a-fe984c7fe520_bd36054b-7c6b-4634-9197-743a5719ba86.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a713a3e2-5789-40e0-bbac-c0d342f18cc5",
+        "text": "Bitcoin",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_8c97686f-5007-4602-aa1a-fe984c7fe520_a713a3e2-5789-40e0-bbac-c0d342f18cc5.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "90cfa6bb-aa52-450e-97ca-968e34d54e54",
+    "text": "Le criptovalute non sono regolate da un'unica autorità.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_90cfa6bb-aa52-450e-97ca-968e34d54e54.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e028817b-37e2-4464-a673-d472bfab4f32",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "41b00dfc-d169-459c-a9d3-b32c392648df",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9f3b58b6-ca40-4511-a19a-58d528e0bef9",
+    "text": "<label>0</label> è la criptovaluta più popolare.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1cc5ac07-bf5b-4d84-8729-194d12970fe4",
+        "text": "Ethereum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c2b5f151-3996-4421-9164-71105f68efa4",
+        "text": "Ondulazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8048203a-1109-4994-a1e6-793b10bb7384",
+        "text": "Cardano",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af44d4ce-63fa-4984-bbca-822c75707899",
+        "text": "Bitcoin",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a8f434f2-606e-4c77-9dd8-f40106540a6b",
+    "text": "Se il tuo amico ti chiede dove acquistare Crypto, la tua risposta è",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a3464e09-ea3a-458c-a980-928457e18287",
+        "text": "Mercato azionario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0676bad7-ec1d-4683-98a0-3bd97fd22ca0",
+        "text": "Banca",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "023752c9-ccbb-42fd-895b-5a6f698026c2",
+        "text": "Centro commerciale",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2b0f93ae-bd56-4693-8823-89e845f595fb",
+        "text": "Scambio di criptovalute",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b7e22c57-d12a-4ae0-bc2a-09af0934290b",
+    "text": "Se hai un computer potente, puoi guadagnare cripto",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "44d821cf-0c42-4515-ae00-c0af2c630380",
+        "text": "Pesca",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_b7e22c57-d12a-4ae0-bc2a-09af0934290b_44d821cf-0c42-4515-ae00-c0af2c630380.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d507234c-b490-4f6e-a25f-e738327ad93b",
+        "text": "Estrazione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_b7e22c57-d12a-4ae0-bc2a-09af0934290b_d507234c-b490-4f6e-a25f-e738327ad93b.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9652a069-2313-4260-815d-589aa473e6c6",
+        "text": "Guardare programmi TV",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_b7e22c57-d12a-4ae0-bc2a-09af0934290b_9652a069-2313-4260-815d-589aa473e6c6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6140cc50-360f-4a13-a6a8-1ff1b445cad9",
+        "text": "Giocare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_b7e22c57-d12a-4ae0-bc2a-09af0934290b_6140cc50-360f-4a13-a6a8-1ff1b445cad9.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c1c5b46b-07b3-4ee7-982c-3735e47a38bc",
+    "text": "Attraverso il tuo portafoglio crittografico, puoi trasferire Crypto ovunque.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_c1c5b46b-07b3-4ee7-982c-3735e47a38bc.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "058df1eb-6f39-43a1-9e79-1eea5ca30f17",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a7d8863e-efba-40dd-82a0-90dc4da79398",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c6c0b6ac-caf4-4aba-828a-4d64c8f4713f",
+    "text": "Ci sono migliaia di criptovalute diverse.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_c6c0b6ac-caf4-4aba-828a-4d64c8f4713f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d17f44b9-3d3b-43da-bff9-a4e4811adc2e",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4731067d-4ae5-44ab-af65-f303ad336468",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f4b40973-2bb0-468e-b4a5-bb39204842ad",
+    "text": "Algoritmi di matematica avanzata dietro Crypto sono anche conosciuti come <label>0</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3484651b-280a-4772-a78e-763479cea133",
+        "text": "Statistiche",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "75a04921-d3f8-4c5a-b12e-d9437ea1a0a0",
+        "text": "Algebra",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d5b897df-edd3-4952-8c38-0c9bbf287993",
+        "text": "Geometria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "989c12c7-5ec1-4a1b-bc31-d718accb9abe",
+        "text": "Crittografia",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f9905fa4-72e2-4834-9e4b-e92bdb770aa1",
+    "text": "Hai bisogno di un grande capitale per iniziare a trading di criptovalute.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_89202858-1355-46c9-9802-54ff6f570495_f9905fa4-72e2-4834-9e4b-e92bdb770aa1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7fc5c334-6a0d-4a28-9f78-9d4610c8f5e7",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "61384a25-d6b5-406b-8026-6e39a90692b8",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

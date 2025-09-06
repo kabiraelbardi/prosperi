@@ -1,0 +1,653 @@
+[
+  {
+    "id": "09de0a19-1f95-46ce-a9ee-9380493a1771",
+    "text": "Las opciones pueden ayudar a aislar o el riesgo de cartera de <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "85ff2c3b-ff89-4d42-a2bd-140402f01d3e",
+        "text": "Retener",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "71f4c11c-a4d5-4193-a95e-823f4016e1ff",
+        "text": "Aumentar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2d6d2c2b-746d-4fb8-865d-efd335d33e60",
+        "text": "Descuido",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af1379a3-75ff-4367-994a-bbf30abe04da",
+        "text": "Reducir",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "18b237ae-4ba7-4c73-a0c0-7f62b9cbc701",
+    "text": "Seleccione una imagen de un contrato de opción",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "60dba373-329a-452c-8367-7f260a63191d",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "053a4030-bcf5-4a75-970f-fe70f338a4e3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_18b237ae-4ba7-4c73-a0c0-7f62b9cbc701_60dba373-329a-452c-8367-7f260a63191d.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "72a016e7-fa6b-4b65-b24e-1d6536b07947",
+        "text": "Bienes raíces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "134dba3a-1afe-490f-9d0b-070c0c0d4eca",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_18b237ae-4ba7-4c73-a0c0-7f62b9cbc701_72a016e7-fa6b-4b65-b24e-1d6536b07947.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "e3c16649-5575-40c1-9d26-6ff8961731a7",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_18b237ae-4ba7-4c73-a0c0-7f62b9cbc701_c554aaf4-b77f-406c-9067-4676ce2fd7ad.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c554aaf4-b77f-406c-9067-4676ce2fd7ad",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ea9df192-0a23-4809-8b53-2ae545f533e5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_18b237ae-4ba7-4c73-a0c0-7f62b9cbc701_3498faa3-a231-4854-b1f4-871259110b31.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "3498faa3-a231-4854-b1f4-871259110b31",
+        "text": "Opción",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "edfe4496-e401-415f-8f92-9fc59c5d7802",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_18b237ae-4ba7-4c73-a0c0-7f62b9cbc701_05a0b3cb-d7da-4e5b-8bb9-332dbf59ffdd.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "05a0b3cb-d7da-4e5b-8bb9-332dbf59ffdd",
+        "text": "Azúcar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "4dc4c651-dcca-4f98-97d2-86f7eaa15e8e",
+    "text": "<label>0</label> son negociables, pero a diferencia de las acciones, una opción es un <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1f6bf714-cae7-4cfe-8ec0-a5ae98096a69",
+        "text": "Cautiverio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "382bccf3-c037-4018-9240-019df7830e68",
+        "text": "Producto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "58ca5267-9314-4067-9e3d-3533a53a3d06",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "58e8fd75-3407-4f45-afd3-23bf9da7e2bf",
+        "text": "Opción",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "252b08d3-3868-4c9d-8f16-6d21885c6378",
+        "text": "Contrato",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "50546226-e15c-4509-8ae0-2b5692af34f8",
+    "text": "Las opciones pueden ayudar a aislar o ... Riesgo de cartera.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "89daf680-6394-4933-bdb7-06268d4ee11b",
+        "text": "Reducir",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "34eda2e1-417e-424e-afd7-ee9736a21ad6",
+        "text": "Descuido",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d16793a0-5410-4603-8053-41519af049e4",
+        "text": "Aumentar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "79ade90f-666d-41ff-8687-3d9981f1aca2",
+        "text": "Retener",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5b5663b7-37ad-455a-b3bf-1146934771e7",
+    "text": "Las opciones son negociables, pero a diferencia de las acciones, una opción es una ...",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1328bead-3290-4d64-bd07-cbf3415f2556",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "49363ae9-425e-4bbc-a572-00565b706e0e",
+        "text": "Responsabilidad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e49a54cb-25ec-4c1d-84cc-ae8de154b753",
+        "text": "Producto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9cea983e-0768-4f8e-95fe-2f4416d654cf",
+        "text": "Contrato",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "68d005c4-0838-4422-b331-e05e941cfe4d",
+    "text": "Las opciones son negociables, pero a diferencia de las acciones, una opción es un contrato.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_68d005c4-0838-4422-b331-e05e941cfe4d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06db0eec-f786-4885-8108-58ba2477c27c",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1a65772a-4130-4d7a-9443-4e5c597a906b",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "718844f3-0890-4839-8961-394b13823f4f",
+    "text": "Las opciones son negociables, pero a diferencia de las acciones, una opción es un <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1bf81d26-d536-49e0-b5b5-66740fe2e7a6",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b690684d-9037-4f32-8da8-c39d3812e847",
+        "text": "Producto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af3ae650-9592-4732-b8f4-5321b0bda74f",
+        "text": "Responsabilidad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd547b5f-4bfe-4a8e-9d4a-686014a8be6e",
+        "text": "Contrato",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7a80799d-7a33-458b-b31c-d92fdd27048c",
+    "text": "Los productos básicos pueden ser una forma esencial de diversificar las carteras más allá de los activos tradicionales.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_7a80799d-7a33-458b-b31c-d92fdd27048c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "48bf1ebb-424f-4153-a993-e16af64d8370",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8e1fbaa1-e218-4671-a6fb-22824d4912ec",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "97edaf7f-e89e-4e45-9d7f-c024b4d91670",
+    "text": "Las opciones pueden ayudar a maximizar o aumentar el riesgo de cartera.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_97edaf7f-e89e-4e45-9d7f-c024b4d91670.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e51e6fb2-378c-4a6a-84f2-2402dbd5766c",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0a662db0-023a-4f60-afda-bf4d095f47db",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "aa775fa5-4c30-449d-9b91-0bbe75d93789",
+    "text": "Los productos básicos pueden ser una forma esencial de ... carteras más allá de los activos tradicionales.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "465a19e0-1979-43e2-821f-8a151be238b0",
+        "text": "Diversificar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "06056e17-357f-40a6-96c2-c2709200dfa0",
+        "text": "Disminuir",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8952d28a-e666-41fd-9038-dc3649295194",
+        "text": "Perder",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ff20cee5-89f0-403b-a15b-e7d5b79b8f69",
+        "text": "Aclarar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "adbc9dbb-743b-45de-94a3-5e85c68c6e1c",
+    "text": "Seleccione una imagen de un contrato de opción",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "653e83fd-0f93-424d-ba9b-5b92a5901500",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_adbc9dbb-743b-45de-94a3-5e85c68c6e1c_40f18f7a-51bd-43b8-9f4d-51635abc5fea.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "40f18f7a-51bd-43b8-9f4d-51635abc5fea",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "15b7d7ca-d3d7-48a7-83b0-7065feed0634",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "407be276-21c9-49a1-93ac-64ad81501fde",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_adbc9dbb-743b-45de-94a3-5e85c68c6e1c_15b7d7ca-d3d7-48a7-83b0-7065feed0634.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7ddc8681-68f3-4637-9900-204acaee807f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_adbc9dbb-743b-45de-94a3-5e85c68c6e1c_b8c90530-5f9e-43dd-b1e8-b2bed721fe16.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b8c90530-5f9e-43dd-b1e8-b2bed721fe16",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a2eb2b28-2b40-4ba9-830b-c30643e817bf",
+        "text": "Opción",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "e11b4588-f97a-4d02-9827-b1d30f9369c2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_adbc9dbb-743b-45de-94a3-5e85c68c6e1c_a2eb2b28-2b40-4ba9-830b-c30643e817bf.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "455c95e0-ab47-4387-a3f3-c187a9c199bf",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_adbc9dbb-743b-45de-94a3-5e85c68c6e1c_d64c289b-6795-4c03-b5ce-6e0b5488df25.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "d64c289b-6795-4c03-b5ce-6e0b5488df25",
+        "text": "Aceite",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "f600094e-1721-4ffd-80a5-f713d6b4849e",
+    "text": "Seleccione una imagen de un contrato de opción",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "72a77435-aa80-42bb-b75f-49515020be02",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_f600094e-1721-4ffd-80a5-f713d6b4849e_456d0c4e-5ca6-4105-b5c1-bab5a9e7861b.png",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "456d0c4e-5ca6-4105-b5c1-bab5a9e7861b",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dfbab9d0-7acb-474c-8cfa-2d19f2ffbf4e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_f600094e-1721-4ffd-80a5-f713d6b4849e_f112cd2c-139f-4513-885d-a0d4ff4faadd.png",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "f112cd2c-139f-4513-885d-a0d4ff4faadd",
+        "text": "Vínculo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e33619e2-0637-4619-81d8-4728b32532aa",
+        "text": "Trigo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "43302f9e-a8f3-48be-ba79-3364bfb7723d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_f600094e-1721-4ffd-80a5-f713d6b4849e_e33619e2-0637-4619-81d8-4728b32532aa.png",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ed19dee0-3fd2-418d-a3b7-11283f6ab90d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_f600094e-1721-4ffd-80a5-f713d6b4849e_9c9c4f02-da75-45ad-84ef-4bbf9c8933f4.png",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "9c9c4f02-da75-45ad-84ef-4bbf9c8933f4",
+        "text": "Opción",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "1a8567ee-86f2-4bbf-a237-54e537cf72cd",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_f600094e-1721-4ffd-80a5-f713d6b4849e_240a1110-3f59-4a06-866c-cdfacc25acd1.png",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "240a1110-3f59-4a06-866c-cdfacc25acd1",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "f83aff3b-8ff6-43d5-9459-e2852c2f79d9",
+    "text": "Los productos básicos pueden ser una forma esencial de las carteras de <label>0</label> más allá de los activos tradicionales.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "30c8c5ff-8ec4-4971-b485-cbfe625a1e1e",
+        "text": "Disminuir",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "02e2dd99-1d8b-423b-becf-cde9542e02f7",
+        "text": "Aclarar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d9cd7848-fbd8-469b-b017-e020e8c72193",
+        "text": "Perder",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05e0c9d2-2e9c-4ac5-a4b4-6b09034533f3",
+        "text": "Diversificar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fc2f2afd-3840-48a3-b872-e228b03f42f5",
+    "text": "Las opciones pueden ayudar a aislar o reducir el riesgo de cartera.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_6e3e61d7-1344-44b5-b2ff-3c7b51098232_fc2f2afd-3840-48a3-b872-e228b03f42f5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cef7efca-cbe9-4494-85a8-90f7b0e6f5ce",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c01fd250-5036-472a-80a1-7773ffc9ecbf",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

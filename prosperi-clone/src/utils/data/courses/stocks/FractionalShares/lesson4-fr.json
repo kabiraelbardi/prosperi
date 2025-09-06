@@ -1,0 +1,410 @@
+[
+  {
+    "id": "011f5ebf-8d1e-46b6-ad57-c1e36ff3e414",
+    "text": "Comment pouvez-vous acheter une action avec un prix de 150 $ pour seulement 5 $?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e645a36-6325-47d6-a6f3-5398f7ec8646",
+        "text": "Immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b95435b2-f359-45f5-8039-0a976556d80e",
+        "text": "Actions fractionnées",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d1cd23f2-1d04-4893-b01a-b74a67aaea98",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a0149268-14e9-4b36-9d00-63ae912f4384",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2b3a7c35-253b-4424-9fdd-086192f824ce",
+    "text": "Si vous tenez une fraction d'une part, vous n'êtes pas éligible à un versement de dividendes.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_cc2df4f3-b8f9-4221-9825-1e3ad8d87f15_2b3a7c35-253b-4424-9fdd-086192f824ce.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b9abc5c-eb0c-435c-a555-7fbc7fddc075",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d7007986-47d1-4f33-9f2e-1956e48c0cec",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "332c79fd-6669-442c-b2de-272d648f2ae3",
+    "text": "Les actions fractionnées sont un bon outil pour investir un montant L<label>0</label> spécifique.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9d45e67c-8cfa-4403-be3a-d9b70dcf5340",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8fdbf3b9-9303-47ce-9821-c1be45ce1b19",
+        "text": "actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0e7d5c89-3c9b-4843-8f19-aef3e31998c2",
+        "text": "dollar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "58d842a0-41aa-4390-a98f-0bd7ebbe4130",
+    "text": "150 des actions Amazon sont une part L<label>0</label>.0.1 d'Apple Stock est une part <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "05e49d76-abd5-4dd3-83ad-9dd34d4e19e9",
+        "text": "préférée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "62fefde4-6818-473b-b9ca-27469d175065",
+        "text": "ordinaire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2a3e0de7-edd8-447f-a3a1-ad6ae19a0d98",
+        "text": "ensemble",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6d925345-c875-4012-ad50-c77bd9e16d34",
+        "text": "fractionnaire",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5a404481-859b-4514-a373-1e40cd05dc68",
+    "text": "Avec 20 $, vous pouvez acheter une ... fraction d'un stock de 100 $.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d7f628e1-af1d-403f-8a1a-d649fa99e14b",
+        "text": "1",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3bfd67d7-e351-453c-a180-6d1981ce9147",
+        "text": "0,2",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "0ff75063-3c3c-49d7-960d-3c537668459b",
+        "text": "0,5",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c1c0d850-7ad7-499d-80d8-c47dc19c2f54",
+        "text": "0.1",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "94e452e4-acd2-4f1e-bcf8-d9a93ce5250b",
+    "text": "Le trading d'actions fractionnel est une stratégie illégale et très risquée.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_cc2df4f3-b8f9-4221-9825-1e3ad8d87f15_94e452e4-acd2-4f1e-bcf8-d9a93ce5250b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e663fd6d-0ae1-4dd8-b8ba-d9da600b4952",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "66782ed8-9f91-4745-86a2-e2733690d956",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "98fe03b5-b56f-4eac-810e-30e0447c03a2",
+    "text": "Si vous n'avez que 50 dollars à investir, avec tout le reste égal, quel courtier sélectionnez-vous?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5725fb7f-08fd-4fb3-9d44-b6bca6afbcce",
+        "text": "Sans investissement fractionnaire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a92c2552-c5ca-45e4-87d3-a1654e7eb8c6",
+        "text": "N'importe qui",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9f2835e6-c2c4-45a5-9436-b4bab860d9ef",
+        "text": "Avec investissement fractionnaire",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "aa108344-f234-4b44-a20e-d3d069d2d0a8",
+    "text": "50 des actions d'Amazon sont une part fractionnée.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_cc2df4f3-b8f9-4221-9825-1e3ad8d87f15_aa108344-f234-4b44-a20e-d3d069d2d0a8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e75dbe1e-4f7a-46c0-89c9-6cfcf5df8b29",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "edd12eb3-b273-4425-beb7-4df1c1252ae1",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b3fd196d-f45d-47ee-85bd-26396fdd56e7",
+    "text": "Les actions fractionnaires pour les investisseurs de détail sont un instrument d'investissement <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f2ac23c1-cda0-4f73-9b04-9abc4689a78e",
+        "text": "vieille",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1cdb2b58-a8d7-4922-ad2b-124a424a7abd",
+        "text": "ancienne",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4229b9f7-101c-468d-8fcf-e936f0aeeb71",
+        "text": "risquée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "be7345f2-2792-4ccd-b5d1-bcccdcc5cb9f",
+        "text": "récente",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c4bedae6-5edb-480a-a31a-84dc8d9b3d5f",
+    "text": "101.6 du stock Microsoft a une part fractionnée.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_cc2df4f3-b8f9-4221-9825-1e3ad8d87f15_c4bedae6-5edb-480a-a31a-84dc8d9b3d5f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a919176b-4de2-4910-9c5f-7d1022bb7827",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "229d0ac6-d8b5-47fd-9b22-958a4136f942",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e1316cee-2fe4-4849-aa3a-1ad1fd4ba396",
+    "text": "L'investissement <label>0</label> aide à allouer avec précision les capitaux pour réduire vos risques de portefeuille.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c60430c-427f-4521-8493-11ee47ae8d32",
+        "text": "normale",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ce06769-acda-44ad-b9c3-4fa052fa38d1",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "019eefce-af1c-4510-8719-29c2a8e3d467",
+        "text": "dividende",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "663dc4e1-a2df-4070-bd05-24726a0dfbef",
+        "text": "fractionnaire",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ef6e0528-e604-4554-b281-149bacf59967",
+    "text": "0,8 du stock Coca-Cola est une part fractionnée.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_cc2df4f3-b8f9-4221-9825-1e3ad8d87f15_ef6e0528-e604-4554-b281-149bacf59967.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2868bbe7-e34a-4e30-b8ec-711aadefd04a",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "99403530-7b0f-46fc-8f1e-c15f1f66eaa8",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

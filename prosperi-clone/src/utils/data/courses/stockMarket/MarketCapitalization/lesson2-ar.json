@@ -1,0 +1,569 @@
+[
+  {
+    "id": "034834ab-2e2a-4583-b40d-bea0337763ac",
+    "text": "تطابق الكلمات مع الصور",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "03b6c53d-629d-4b2f-a90e-6d7dee51c6ae",
+        "text": "Eagle Materials Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a4837612-e0d3-4301-ac76-499e9f172773",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_034834ab-2e2a-4583-b40d-bea0337763ac_03b6c53d-629d-4b2f-a90e-6d7dee51c6ae.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "18debc7c-4522-4a3a-8e91-30751432bc82",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_034834ab-2e2a-4583-b40d-bea0337763ac_aa60fcf8-3953-4692-8f29-f72f76c5f7ea.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "aa60fcf8-3953-4692-8f29-f72f76c5f7ea",
+        "text": "Apple Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "996f3ad7-8411-4e05-aa23-883686aed0dd",
+        "text": "شركة Microsoft Corp.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "118344e6-8fdf-46d3-b99d-7e3a4dbb07c9",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_034834ab-2e2a-4583-b40d-bea0337763ac_996f3ad7-8411-4e05-aa23-883686aed0dd.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "593cd9d6-76b7-4cd3-a696-bbac26754ddf",
+        "text": "Amazon.com Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "62026c5a-0e03-4813-acfa-449c7893c658",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_034834ab-2e2a-4583-b40d-bea0337763ac_593cd9d6-76b7-4cd3-a696-bbac26754ddf.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "48d2e8f0-d427-4321-831c-069bd099210f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_034834ab-2e2a-4583-b40d-bea0337763ac_4468f352-fa71-4da9-a84d-ef70aca723f8.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "4468f352-fa71-4da9-a84d-ef70aca723f8",
+        "text": "Tesla Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "146d23f6-73bc-40c7-ad10-6a73d95559fb",
+    "text": "يتم تعريف القيمة السوقية على أنها القيمة السوقية الإجمالية لجميع الأسهم المعلقة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_146d23f6-73bc-40c7-ad10-6a73d95559fb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0bd795ed-4a8b-4b94-b061-52fc1f9fb77a",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0d21a0e5-8082-4b86-9abe-0126e92efbad",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "164bc0dc-c771-4c87-8c3e-4dcd850d1c22",
+    "text": "أداة قيمة للمستثمر لتقييم الاستثمارات المحتملة هي الحد الأقصى للسوق.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_164bc0dc-c771-4c87-8c3e-4dcd850d1c22.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dee1794f-aba4-4e6a-bfae-85b90121551b",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6a13b093-cbab-468b-bb92-e5aa2383bf04",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1abd3cc6-5c06-454a-976b-7039accba9cb",
+    "text": "حدد شركة صغيرة الحجم",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2a760e87-1294-4eb0-a0c4-e0a22f356b75",
+        "text": "GoHealth Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_1abd3cc6-5c06-454a-976b-7039accba9cb_2a760e87-1294-4eb0-a0c4-e0a22f356b75.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9aae9bbb-42e3-4c2a-a204-262136af247b",
+        "text": "شركة Microsoft Corp.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_1abd3cc6-5c06-454a-976b-7039accba9cb_9aae9bbb-42e3-4c2a-a204-262136af247b.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "59262f4b-2538-4a27-8bcc-69f6c96e9ec6",
+        "text": "Amazon.com Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_1abd3cc6-5c06-454a-976b-7039accba9cb_59262f4b-2538-4a27-8bcc-69f6c96e9ec6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6eb9ab28-47c0-4497-b6c6-447444eaeea5",
+        "text": "Tesla Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_1abd3cc6-5c06-454a-976b-7039accba9cb_6eb9ab28-47c0-4497-b6c6-447444eaeea5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1ceaef88-91be-4d43-8546-4950ebe3b7e1",
+    "text": "يستخدم مجتمع الاستثمار القيمة السوقية لتحديد <label>0</label> للشركة بدلاً من المبيعات أو إجمالي أرقام <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b81b00e6-601d-43c1-8d89-d87be0ad4bae",
+        "text": "اسم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d1f3fdfc-2e2a-47b8-9a5a-e9f2fefe9f9e",
+        "text": "ارتفاع",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1bd0c578-eb45-41b9-9557-6793ced8a53a",
+        "text": "رقم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "47db4269-dbf4-4e94-b922-89b56b0f5048",
+        "text": "مقاس",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "34b9d02c-0d37-492a-a0a9-f789777b4414",
+        "text": "أصل",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2d338049-97d9-4252-bbe7-93b6ff7818a4",
+    "text": "حدد شركة منتصف الساحة",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d51b4396-7ce9-47f6-9d19-9c03afd2b32f",
+        "text": "Eagle Materials Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_2d338049-97d9-4252-bbe7-93b6ff7818a4_d51b4396-7ce9-47f6-9d19-9c03afd2b32f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e0f92ac0-9bf8-4f99-92dc-817dfb42c500",
+        "text": "Amazon.com Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_2d338049-97d9-4252-bbe7-93b6ff7818a4_e0f92ac0-9bf8-4f99-92dc-817dfb42c500.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4903875f-fcd8-4408-acb3-964a421e4997",
+        "text": "شركة Microsoft Corp.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_2d338049-97d9-4252-bbe7-93b6ff7818a4_4903875f-fcd8-4408-acb3-964a421e4997.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "04da8921-1d2a-4c6f-9bab-2ccddbaf02d0",
+        "text": "Apple Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_2d338049-97d9-4252-bbe7-93b6ff7818a4_04da8921-1d2a-4c6f-9bab-2ccddbaf02d0.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6626f712-a182-492a-8258-cbd0396953aa",
+    "text": "تعتبر الشركات المتوسطة المحفوفة بالمخاطر أكثر من الشركات الكبيرة لأنها أقل رسوخًا ، لكن إمكانات نموها تجعلها جذابة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_6626f712-a182-492a-8258-cbd0396953aa.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "39646bd6-8bcb-42fe-a942-fa6548575207",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "df3e7e20-2303-43e5-868e-b1b59258e523",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "711697cb-4360-4d8a-9cbf-8522f262b284",
+    "text": "يستخدم المجتمع ___ القيمة السوقية لتحديد حجم الشركة.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5d51ef23-2035-4fa2-99e1-2097af53b111",
+        "text": "استثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_711697cb-4360-4d8a-9cbf-8522f262b284_5d51ef23-2035-4fa2-99e1-2097af53b111.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "60abefef-6264-4ed0-862b-8106d62121a3",
+        "text": "الخدمات المصرفية",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_711697cb-4360-4d8a-9cbf-8522f262b284_60abefef-6264-4ed0-862b-8106d62121a3.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "02abe52e-bd17-40c5-aedd-4481309d48fa",
+        "text": "رياضة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_711697cb-4360-4d8a-9cbf-8522f262b284_02abe52e-bd17-40c5-aedd-4481309d48fa.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7e85f175-6b1c-41f3-ad92-d50ae35dd93f",
+        "text": "الحدائق",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_711697cb-4360-4d8a-9cbf-8522f262b284_7e85f175-6b1c-41f3-ad92-d50ae35dd93f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b7a1e731-690d-4e2a-bfa2-618f402906a2",
+    "text": "تخيل شركة × مع 20 مليون سهم يتم بيعها بسعر 100 دولار للسهم.ماذا سيكون سقف سوق X؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f75c888b-686f-4677-b875-2cd10f380d90",
+        "text": "100 مليار دولار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "199c1c30-433f-4434-b6b1-4d5ecef96539",
+        "text": "1 مليار دولار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "b9bf4a0c-d9aa-415d-8b28-91a4318a494e",
+        "text": "2 مليار دولار",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "b89e3b1d-8d22-45da-9f3c-dff7eee216f4",
+    "text": "عادة ما تنقسم الشركات وفقًا للسوق ___: كبار كبير ، ومساعد متوسط ، و CAP الصغيرة.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0dc56bec-a4f8-4f1f-997d-71f0ce5cf6a5",
+        "text": "اسم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6aafdd80-93ed-4723-8a49-a8ad841f8559",
+        "text": "مبيعات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1a545b84-0fb5-4fea-97f6-34bdbdc3f4d1",
+        "text": "القيمة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "1d0eb38d-1a5f-4cf3-8b7b-474be7d5d1f7",
+        "text": "إجمالي الأصول",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "c836bd03-93b1-4c1a-a2c3-71a1846144fa",
+    "text": "حدد شركة كبيرة الحجم",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e5f6123e-e5e4-479c-8ef5-e59637bbc75f",
+        "text": "Mindtree Ltd",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_c836bd03-93b1-4c1a-a2c3-71a1846144fa_e5f6123e-e5e4-479c-8ef5-e59637bbc75f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b89130d0-7f1c-419d-a238-d7596fb1e48d",
+        "text": "Calix Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_c836bd03-93b1-4c1a-a2c3-71a1846144fa_b89130d0-7f1c-419d-a238-d7596fb1e48d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bd8b1268-61c4-439f-8062-3c92ddf449f0",
+        "text": "Apple Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_c836bd03-93b1-4c1a-a2c3-71a1846144fa_bd8b1268-61c4-439f-8062-3c92ddf449f0.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "a78bf0f5-e77e-427d-92ab-db895ba6a011",
+        "text": "Polaris Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_31bd9d26-fec0-46fa-8853-3f2bf8b116dc_c836bd03-93b1-4c1a-a2c3-71a1846144fa_a78bf0f5-e77e-427d-92ab-db895ba6a011.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d9ebca66-f68b-4e6f-bfaa-8883d99dd9ef",
+    "text": "عادة ما تنقسم الشركات وفقًا لمادة السوق: <label>0</label> و <label>1</label> و <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e36ef522-a077-4bc3-b679-ec50a21983bf",
+        "text": "ضخمة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4724f97d-a778-465a-88a4-408e5de01bc0",
+        "text": "قبعة كبيرة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d0276a19-4a3d-434d-aac3-60bf91209837",
+        "text": "غطاء منتصف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "3301cbe3-5df7-40c6-895c-e690fad69fad",
+        "text": "قبعة صغيرة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "ef0af78c-859f-4a8b-b98c-e75d19d2134c",
+    "text": "تعتبر الشركات المتوسطة المحفوفة بالمخاطر أكثر من شركات <label>0</label> لأنها أقل رسوخًا ، لكن إمكاناتها <label>1</label> تجعلها جذابة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "27b94192-7dca-473b-84cf-686e37048492",
+        "text": "انخفاض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "21e9efe9-677e-48ce-9fb8-472c80201166",
+        "text": "قبعة كبيرة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "516a0916-c0fd-4d29-9a53-9c1d5065a703",
+        "text": "نمو",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ef5ea29f-2357-4822-80fc-7df4f9b096cf",
+    "text": "أداة قيمة للمستثمر لتقييم الاستثمارات المحتملة هي CAP ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3852e9f0-fb24-4288-b73a-7f2b573d3ac4",
+        "text": "رأس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "febdb668-0be1-4359-be06-0559e9341d02",
+        "text": "سوق",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "845c8515-fe83-4ea0-aa97-2eed223ce639",
+        "text": "سعر",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "beab2c5d-4c50-49f8-b4e9-388d8e19165d",
+        "text": "جليد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

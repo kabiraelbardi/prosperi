@@ -1,0 +1,575 @@
+[
+  {
+    "id": "01dd02ab-ade1-4fae-b5ab-a4a89f22d133",
+    "text": "Gewone aandeelhouders kunnen de raad van bestuur van een bedrijf kiezen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_ddbb0af5-4451-421c-8a65-0112704b3f2b_01dd02ab-ade1-4fae-b5ab-a4a89f22d133.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3485b457-88e0-4b50-b547-425aaff704a5",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "04faad63-e78d-47f1-a46b-4a603cce0540",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0cfbe490-9a3f-4918-89dd-7d80a370fe16",
+    "text": "Gewone aandeelhouders kunnen de <label>0</label> van een bedrijf kiezen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "957b180b-d4bf-429d-9287-752a062a5dc9",
+        "text": "Aannemers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dafc2adc-8f7f-4e6d-b37a-633ef1923762",
+        "text": "ambassadeurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f9e51d09-4867-43d2-94bf-915222efe46a",
+        "text": "vrienden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3e788943-8d0a-4c39-b2eb-5b5072788b0e",
+        "text": "Raad van bestuur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1be7fb90-037e-4ba7-bb30-109d883d2b3c",
+    "text": "<label>0</label> -aandelen zijn het meest beschikbare type aandelen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2d46bb1d-c36d-40c3-95d3-11c35be486f6",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4342602f-39ab-48d2-b89a-c521c4ef808e",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f6c68dbe-8b74-436c-8db8-4125993ddc54",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "edc717c0-dec9-4143-a7c3-ef1c3ab4f59c",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3875af15-0b33-401f-86bb-9d70b4224104",
+    "text": "<label>0</label> aandeelhouders kunnen <label>1</label> van een bedrijf kiezen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d1da6d34-afe1-49ad-aade-65a054e11f4d",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "088fbb4b-8440-44c5-b3da-72006307e7b0",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "06431a00-8b07-4974-a4f5-cefdff180113",
+        "text": "vrienden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ac78e040-b55c-4f0f-9068-0efe672edcd3",
+        "text": "aannemers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a20e1883-2fbe-4e72-9b4e-548889adf985",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7edea5b6-39cd-466b-bd1a-f2af0e49047e",
+        "text": "Raad van bestuur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "477a2087-6b0a-4dc6-8b66-c71db768bc7d",
+    "text": "... aandeelhouders krijgen dividenden uit aan aandeelhouders.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0082cde3-1b88-427e-a7a4-045b8faf26fd",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "583a66d2-6cf6-47a7-9014-89a59ceaa9f8",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ba5728eb-2f90-4f73-a46e-3db8a55ddf9c",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "23799287-d1b3-46d5-9d87-523e427eec87",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "57231914-4ef9-4343-b5f4-307a4bb8e435",
+    "text": "Gewone aandeelhouders hebben het recht om te stemmen over het bedrijfsbeleid",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_ddbb0af5-4451-421c-8a65-0112704b3f2b_57231914-4ef9-4343-b5f4-307a4bb8e435.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b0aee596-aa0a-4787-ba15-8cf076bda98c",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ebbbd85a-58db-4625-a831-ac0e37137b9b",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "59aaaee7-521f-4ba1-a8d8-57a6de54d98e",
+    "text": "<label>0</label> aandeelhouders kunnen de raad van bestuur van een bedrijf kiezen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "47bd4f5b-8f80-4d93-b8c3-65053f5ca79c",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2e8fbc07-caef-4256-bb49-73706a9bf686",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6f1e1330-48fd-45cb-b1fc-b0f19bc1c034",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "54ea661e-43c0-47c6-b45d-c2856352062d",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "673820af-9d9f-440b-9126-6b2f4303ecc7",
+    "text": "Gemeenschappelijke aandeelhouders krijgen dividend na aandeelhouders van <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "70fae830-22fd-4ea7-a384-ddf16b7a7ca6",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b4f6a864-f280-42b8-b332-aed44838df23",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9c65a399-3922-4cc9-91b6-a9e32e0a8ce6",
+        "text": "gewoon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4bbd9042-a2b6-421c-9fe0-49e19442494a",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "725e05be-985d-4600-ac8c-4b018225e836",
+    "text": "Gewone aandelen zijn het meest Lll000 -type aandelen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c22a7526-10cc-4315-8bef-a85eb49063cd",
+        "text": "beheerd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "502e6276-ac9a-4c23-8a7b-d9bfce8d82b6",
+        "text": "beperkt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1343b8c8-07a8-4ce2-8edc-a3ee197d2a6f",
+        "text": "Beperkt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c57cde79-24c4-4dcc-bfe4-b6dc6723ed1a",
+        "text": "beschikbaar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "73cd7fe1-49bb-4800-8346-62459b09fe8e",
+    "text": "Gewone aandelen zijn het meest beschikbare type aandelen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_ddbb0af5-4451-421c-8a65-0112704b3f2b_73cd7fe1-49bb-4800-8346-62459b09fe8e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "115a0c46-f4d0-4558-89d0-687f90d4e52a",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "94797736-d5c5-4a65-a643-8a55bb804c9b",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b3bfa6c1-8be8-4986-a57e-3d12a78481cb",
+    "text": "... aandelen zijn het meest beschikbare type aandelen.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "911ae9a0-b4b9-436a-8e31-cf8c312d4497",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1fb4299b-a458-4348-9846-1077f0a848d2",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "77b7b27c-46a3-4a16-b63f-119a7df8fb23",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "208c1fb3-d64d-4349-88d2-d846f8d89006",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b5911156-9d85-4ac9-93e7-13bcfff4a4a5",
+    "text": "Gewone aandeelhouders hebben het recht op <label>0</label> over het bedrijfsbeleid.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c242e7f9-b958-48b6-af60-a2acdb5d02a6",
+        "text": "ontwikkelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "462b492b-312c-4649-ae66-124404c27f34",
+        "text": "Beperken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9c5b72a5-2fb6-461b-b51c-8dd3e5a962e3",
+        "text": "wijziging",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f812b2d8-0cc2-4f2d-9eb5-ad2d0da6eb2b",
+        "text": "stemmen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "b8b67d1c-dc38-4f0b-896b-4807489ba274",
+    "text": "Gemeenschappelijke aandeelhouders krijgen dividenden na preferente aandeelhouders betaald.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_ddbb0af5-4451-421c-8a65-0112704b3f2b_b8b67d1c-dc38-4f0b-896b-4807489ba274.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a67bd7ca-28c0-42dc-91e7-c7094aadc788",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6ebfa362-ccd3-47a6-8a7c-8781b898cccf",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e1fa35e7-b815-4bf2-bbf5-39ea3e350066",
+    "text": "<label>0</label> -aandeelhouders krijgen dividenden na preferente aandeelhouders betaald.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "66594011-5cd7-437d-b652-d29234dfdbd4",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "df655a08-16b5-44bf-b18b-62d29f10691d",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c74d47d1-a58f-4dac-9bf0-39ac20b6ef1f",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b0c8f51d-6122-438a-bf2b-5f8777fb5f38",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e264f25f-9e82-4da7-8a86-5435d6575c91",
+    "text": "Gewone aandeelhouders hebben het recht om ... op bedrijfsbeleid",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "658eeb0f-b903-4df6-9375-157bff1bcff7",
+        "text": "stemmen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c7e3e179-8a7c-42b5-b88a-c5a4f6d73349",
+        "text": "Beperken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "df8517fe-6015-4749-8f3f-99988c67ac99",
+        "text": "wijziging",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0db2ea0d-acd4-4408-9137-70803eff958b",
+        "text": "ontwikkelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

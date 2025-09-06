@@ -1,0 +1,23 @@
+[{
+  "_id": {
+    "$oid": "6402782c019e3c8ee9879fae"
+  },
+  "affiliate_link": "https://www.olymptrade2.com",
+  "name": "Olymp trade 2",
+  "countries": [
+    "US",
+    "RU",
+    "FR",
+    "GY"
+  ]
+},{
+  "_id": {
+    "$oid": "644daf7f995aeb827342f048"
+  },
+  "name": "Olymp trade 2",
+  "affiliate_link": "https://www.olymptrade2.com",
+  "countries": [
+    "GY",
+    "MA"
+  ]
+}]

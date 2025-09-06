@@ -1,0 +1,485 @@
+[
+  {
+    "id": "05893e3c-2a92-436f-bd02-466cc80ca6f9",
+    "text": "Du bør ha et ganske nøyaktig estimat av kostnadene før du bruker megling.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_05893e3c-2a92-436f-bd02-466cc80ca6f9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21b1425d-8a8c-454e-a007-a47a99430454",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c055d72f-5ecc-4121-874f-e2ee878d432b",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "111e3065-3b9a-4667-b02c-d3f972626099",
+    "text": "Hva bør du vite før du velger megling?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ccc8bbc0-8cfb-4c03-879d-27ad8defc396",
+        "text": "Meglerens adresse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d8a77473-7e4e-4a66-b805-b0e0d0adaa34",
+        "text": "Estimat av kostnadene",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "08f28a3e-a106-43a9-9cbc-85bd2fd11b49",
+        "text": "Meglers stjernetegn",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5796b96b-0eda-4369-81e9-48221d85e374",
+        "text": "Meglerens alder",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "291a97d8-14fc-4525-a852-0ce392cfec48",
+    "text": "Hvorfor trenger du å velge den mest passende megleren skreddersydd for dine interesser?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bced4bb2-914a-4309-ae82-393d74a1b213",
+        "text": "Å bli venner",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e0745775-99b8-4c10-9499-6ace1d43ce5e",
+        "text": "Å få mesteparten av pengene dine",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "1fda7e76-b179-4a13-8da6-acffd0115624",
+        "text": "Å gifte seg med ham/henne",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "48feb763-aa2c-44df-be25-4b4fa0bee64e",
+        "text": "Ingen av de ovennevnte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2d29c5ee-652b-42ed-98c0-2b707ed112d0",
+    "text": "Bestem om du vil være en aktiv eller passiv investor og hva slags verdipapirer du vil fokusere på.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_2d29c5ee-652b-42ed-98c0-2b707ed112d0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21cfde63-9016-4bb2-b004-f37cfd5892f3",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "20ff2942-8fb5-40ff-97af-fe4a078c97ec",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "317ffa35-d1a4-4e7e-9627-250f0769f4cd",
+    "text": "Meglere bør ha forsikring og garantier fra <label>0</label> for å beskytte deg i tilfelle selskapssvikt og svindel.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b8938544-3389-461e-b419-f4043a3b1226",
+        "text": "penger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "62fd781b-6d0a-46d9-960b-0ab0c69d93be",
+        "text": "suksess",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9262d2f2-34e3-44ad-8b8e-15fb1ddaf4b5",
+        "text": "beskyttelse",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5b8d8180-8fc1-4fdc-89c8-cb135e3aeae2",
+    "text": "For hva bør du sjekke for å bli beskyttet i tilfelle selskapssvikt og svindel?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6d7705bd-f825-40f1-82bc-d7f7c370048a",
+        "text": "Kontor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_5b8d8180-8fc1-4fdc-89c8-cb135e3aeae2_6d7705bd-f825-40f1-82bc-d7f7c370048a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0fa443ab-31d0-4e3f-ab89-ee1f9a898870",
+        "text": "Meglers utdanning",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_5b8d8180-8fc1-4fdc-89c8-cb135e3aeae2_0fa443ab-31d0-4e3f-ab89-ee1f9a898870.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5a101bd0-61a0-4860-8dee-28a582e404f4",
+        "text": "Ingenting",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_5b8d8180-8fc1-4fdc-89c8-cb135e3aeae2_5a101bd0-61a0-4860-8dee-28a582e404f4.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "056c73c6-aa17-4852-b4ef-e06816bb86e2",
+        "text": "Forsikring",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_5b8d8180-8fc1-4fdc-89c8-cb135e3aeae2_056c73c6-aa17-4852-b4ef-e06816bb86e2.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7028f556-95aa-44e8-b4da-f6274a59a127",
+    "text": "For å få mest mulig verdi for pengene, må du velge den mest passende megleren som er skreddersydd for dine interesser.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_7028f556-95aa-44e8-b4da-f6274a59a127.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "899c0771-862a-4d0f-a4b4-7511c6d3f0f4",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1d979f21-5677-4f89-ad1a-7cefc74c8b31",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a1c7edca-e646-4738-a4cf-9e43a9da9c02",
+    "text": "Hvilke av følgende spørsmål er ikke relevant å svare på før du velger megler?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd076c9f-0f66-4420-8f33-2266b92f0fbf",
+        "text": "hva er stjernetegnet ditt?",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dedd3698-565f-40a9-a1af-f50173533af9",
+        "text": "Vil du være en aktiv eller passiv investor?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c8d41a66-e59f-4cab-b724-efe2577a7475",
+        "text": "Hva slags verdipapirer vil du fokusere på?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a867eda4-388b-4ade-a82d-2653c7ea4f93",
+        "text": "Hva er investeringsmålene dine?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a54626c6-9073-43a1-8ce3-262904103289",
+    "text": "Det er viktig å forstå hvor godt en megling støtter informasjonssikkerheten din.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_a54626c6-9073-43a1-8ce3-262904103289.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4ae99b30-056d-457a-ab8a-cb03d6e40d0f",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1677f563-96c9-43ce-b139-5b8b94393216",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a7b27fc6-25a8-4644-b9c6-483d647b675b",
+    "text": "Hva er også kritisk å forstå når du velger megling?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ea34d63f-b835-4ee9-bcd0-950d9b051bf0",
+        "text": "Informasjonssikkerhet",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_a7b27fc6-25a8-4644-b9c6-483d647b675b_ea34d63f-b835-4ee9-bcd0-950d9b051bf0.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "52464c82-adad-4da9-82bb-85e085018b91",
+        "text": "Meglerkontor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_a7b27fc6-25a8-4644-b9c6-483d647b675b_52464c82-adad-4da9-82bb-85e085018b91.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "61d994a1-0778-4b34-83d7-a8fbbf1dcbec",
+        "text": "Meglerens alder",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_a7b27fc6-25a8-4644-b9c6-483d647b675b_61d994a1-0778-4b34-83d7-a8fbbf1dcbec.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "62a038e0-c7f6-44fd-8b96-35e0f3ed38cf",
+        "text": "Din stjernetegn",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_a7b27fc6-25a8-4644-b9c6-483d647b675b_62a038e0-c7f6-44fd-8b96-35e0f3ed38cf.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a9703704-d278-43fd-af47-11b305ffe611",
+    "text": "Sjekk alltid om <label>0</label> lar deg handle verdipapirer du vil handle.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5b2b90a0-a64d-49f1-a140-32695637e1ac",
+        "text": "eiendom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5862eeb5-05ff-44c4-a2b1-fe7562366368",
+        "text": "plassering",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d858ed8a-5add-4b42-9c09-b35854627b2c",
+        "text": "megler",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c4f12dff-1d18-4a93-8f5e-d8f7ee957c69",
+    "text": "Hva trenger du å vite for å velge megler?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dfef513c-022f-4a3e-9513-074d06f77242",
+        "text": "Dine livsmål",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_c4f12dff-1d18-4a93-8f5e-d8f7ee957c69_dfef513c-022f-4a3e-9513-074d06f77242.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3d310851-8492-4a41-841f-a871f434a5ee",
+        "text": "Investeringsmålene dine",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_c4f12dff-1d18-4a93-8f5e-d8f7ee957c69_3d310851-8492-4a41-841f-a871f434a5ee.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "f85e098f-7fa2-483b-b459-9a38f17fa660",
+        "text": "Adressen hans",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_c4f12dff-1d18-4a93-8f5e-d8f7ee957c69_f85e098f-7fa2-483b-b459-9a38f17fa660.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "dd2a5ec4-23cb-4b1c-ab64-632a744abcc8",
+        "text": "Navnet hans",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_c4f12dff-1d18-4a93-8f5e-d8f7ee957c69_dd2a5ec4-23cb-4b1c-ab64-632a744abcc8.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "de13e4dc-8939-4e62-b5ee-3f4aef069834",
+    "text": "Du må velge en passende megler basert på <label>0</label> og erfaring.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e501d7af-f1a6-4f3d-bea2-3b964e589f15",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "151c23b2-ea64-450e-91a7-7b97a04ebd71",
+        "text": "personlighet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d48e6370-477a-4ca3-bea5-f920a02752a1",
+        "text": "mål",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f99f1ef7-c387-433c-8cfb-5fe97c7447c4",
+    "text": "Sjekk alltid om megleren lar deg handle verdipapirer du vil handle.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_c975f9c0-b04e-411a-a69a-343ebdac2012_f99f1ef7-c387-433c-8cfb-5fe97c7447c4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6a7a7f99-bf9c-4cf5-a51a-3a9257c396d9",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "76f4c414-898a-46d5-949d-5d8d75db3203",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

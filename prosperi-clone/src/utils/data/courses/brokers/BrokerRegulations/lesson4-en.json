@@ -1,0 +1,548 @@
+[
+  {
+    "id": "1202e9f8-5f69-49ac-9b69-87f7a00ae34c",
+    "text": "The broker must attempt to acquire information about the customer's financial situation, tax situation, and investment goals to utilize for making a recommendation.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_1202e9f8-5f69-49ac-9b69-87f7a00ae34c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5e32bff1-febc-4954-8399-c0e5ffa3f742",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "271531f2-165d-46b8-806c-5ffd23832f51",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "17542103-7387-41f2-8b22-d70d7b4f1ed2",
+    "text": "Who are the financial advisors registered with the Securities and Exchange Commission (SEC)?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "933654a1-7cd6-421c-a10c-5a559e5617d7",
+        "text": "Registered investment advisors (RIAs)",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1b9fc227-413d-442d-8829-85526ca7894c",
+        "text": "All brokers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cd320d9a-ecdc-42e4-afce-b51f9dbc55e5",
+        "text": "Registered Representatives (RRs)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f572cd4d-6888-4fd8-8757-2a7e9400ee72",
+        "text": "Certified Financial Planner (CFP)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "225e4e15-5e53-4037-bcf0-9fa79683b758",
+    "text": "RIAs are held to a strict fiduciary standard, which requires them to always work in the best interests of the client while fully disclosing their fees.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_225e4e15-5e53-4037-bcf0-9fa79683b758.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ce7301fa-5c5c-4fa5-8668-f8a0ea65d710",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "45e953bd-a850-4030-b6fa-51a08ef2ebe7",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3a4585a1-063f-4be5-abb5-4436d9868a52",
+    "text": "RIAs are held to a strict fiduciary <label>0</label>, which requires them to always work in the best <label>1</label> of the client while fully disclosing their <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d182c70a-d185-4a30-8010-5d0bb0334787",
+        "text": "law",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f531951d-fcff-4105-af4b-b423c49d78a4",
+        "text": "papers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "08856f41-2c09-4991-9e8f-7ebac0da4344",
+        "text": "standard",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dc04fe7e-8ee3-40e5-9596-7652fabc093e",
+        "text": "interests",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ced0aecc-8b57-441c-a91f-ffb1cb1c18e6",
+        "text": "fees",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "4a45b87a-acab-48dc-8997-e2f7802a3905",
+    "text": "The standard of conduct greatly differs for financial advisors known as registered investment advisors (RIAs).",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_4a45b87a-acab-48dc-8997-e2f7802a3905.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d0d1fe6a-dabb-441b-b9f2-99f7d0b37345",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7af5b9cc-79b0-4829-9252-dd250c4d8c26",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "632c7c07-96c7-4671-80b7-46333fe8e6ae",
+    "text": "Registered <label>0</label> advisors (RIAs) are <label>1</label> advisors registered with the <label>2</label> and Exchange Commission (SEC).",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2d357947-fd1e-43b8-95f2-642311fe1370",
+        "text": "Stocks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd07ab1c-3a1c-45eb-a42b-0a6e77b75e3b",
+        "text": "individual",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ee6e7a51-d468-4a5c-b370-332e3acceae7",
+        "text": "investment",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d19877d8-e6e3-46ef-ad6c-7a9c06a81630",
+        "text": "financial",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "013f6c19-23dc-4ffa-9e06-a929207d12e2",
+        "text": "Securities",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "74992814-61db-4872-b2dd-4e152d8c784d",
+    "text": "What can FINRA do to brokers and brokerage firms that violate its rules?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1537ed37-c1f5-4c93-b168-51f290394369",
+        "text": "Kill them",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "570ae7e6-6400-418e-a9c3-56fd67acebe5",
+        "text": "Fine them",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "19f9cd7b-4411-45ad-ae03-11b43576ca3b",
+        "text": "Talk to them",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "cb47fd8e-e6ed-4bb6-a405-fd0a6233656c",
+        "text": "Nothing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "be309336-465d-42c6-ad92-95816d1afb68",
+    "text": "The broker must attempt to acquire information about the customer's <label>0</label> situation, tax situation, and investment <label>1</label> to utilize for making a <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8b28aece-d331-4e94-a30f-652088997771",
+        "text": "marital",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1e4f9c95-fd09-45fa-bd50-ab0ea5506917",
+        "text": "background",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "afae01b3-ae81-4a63-bdcb-fc05d191ca22",
+        "text": "financial",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "00cab06e-797c-4f10-9969-72079498bd04",
+        "text": "goals",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "dc73b522-59f6-4338-9858-f73385d1d868",
+        "text": "recommendation",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "ce6ef104-bae6-4f20-ade7-b644a90b8664",
+    "text": "Brokers must have reasonable grounds for <label>0</label> a specific product or <label>1</label> while serving their clients based on a standard of <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0c34d8db-87ce-402f-b7fa-1764891fac88",
+        "text": "showing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4db55720-3205-417f-84cc-835bed198fe2",
+        "text": "proof",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "baf3d2d8-6e67-4203-8186-0b305c0f826c",
+        "text": "recommending",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9705ad3d-1748-45c1-be24-4323cb7fb159",
+        "text": "investment",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fbbf2040-3591-4d4b-92a3-6b95c6c59626",
+        "text": "conduct",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "d7592906-1fac-4e42-b2b6-c6cb526b8d1f",
+    "text": "Who is held to a strict fiduciary standard, which requires them to always work in the best interests of the client?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "282c2f7e-8531-4725-a921-2c0343972146",
+        "text": "Investors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_d7592906-1fac-4e42-b2b6-c6cb526b8d1f_282c2f7e-8531-4725-a921-2c0343972146.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "249e7a2d-07e2-42b4-aad9-bf65d36d0d6e",
+        "text": "Government",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_d7592906-1fac-4e42-b2b6-c6cb526b8d1f_249e7a2d-07e2-42b4-aad9-bf65d36d0d6e.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "adc46e2f-283a-43c6-b67d-20b9032d5754",
+        "text": "Banks",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_d7592906-1fac-4e42-b2b6-c6cb526b8d1f_adc46e2f-283a-43c6-b67d-20b9032d5754.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "365b5458-550e-4181-810e-670b7da4ec2f",
+        "text": "Registered investment advisors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_d7592906-1fac-4e42-b2b6-c6cb526b8d1f_365b5458-550e-4181-810e-670b7da4ec2f.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dbff7a97-069f-44f9-8945-880de7435c8f",
+    "text": "U.S. Congress has authorized FINRA to defend the interests of investors.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_dbff7a97-069f-44f9-8945-880de7435c8f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "04ff1088-8f72-462b-bb52-2c5dea5098a8",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "14e879e4-30c0-4c2b-9204-ca0b6b3643c5",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e1e3424c-8993-4adc-a2e8-6c756a813b14",
+    "text": "For whom does the standard of conduct greatly differ?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "701d6514-c277-4092-a960-ac7493b76c7e",
+        "text": "Investors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_e1e3424c-8993-4adc-a2e8-6c756a813b14_701d6514-c277-4092-a960-ac7493b76c7e.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5edd43e3-e724-41ee-ad06-db6863718d07",
+        "text": "Banks",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_e1e3424c-8993-4adc-a2e8-6c756a813b14_5edd43e3-e724-41ee-ad06-db6863718d07.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "84d6a6b7-544f-46f8-ac23-b1dd5b31be23",
+        "text": "Registered investment advisors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_e1e3424c-8993-4adc-a2e8-6c756a813b14_84d6a6b7-544f-46f8-ac23-b1dd5b31be23.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "775f055a-dcd2-40c5-8626-9f0db61f9742",
+        "text": "Government",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_3e4d92ab-6660-429d-8b80-7dd48a465851_e1e3424c-8993-4adc-a2e8-6c756a813b14_775f055a-dcd2-40c5-8626-9f0db61f9742.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "eecd1b00-1be6-48e3-9e45-675ee8e6bf2b",
+    "text": "Why must the broker attempt to acquire information about the customer's financial situation, tax situation, and investment goals?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c889fcba-6040-482f-aff1-e094c5730daf",
+        "text": "Just to know",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "41d99aca-397a-4ddb-b2bc-f1920c21567a",
+        "text": "To make a recommendation",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7bb660c1-1fda-4c72-b837-610178a005af",
+        "text": "To report it",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "be987dbf-1fa5-40cd-a700-103308658d2f",
+        "text": "To steal it",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fad188d4-d12e-40a5-b1e3-e9a5aa19b85f",
+    "text": "What do brokers need to have before recommending a specific product or investment based on a standard of conduct?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "33a58f90-833f-4a00-8b41-56ef866e1441",
+        "text": "Funds",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3e65ec5f-a9c2-4461-9315-ab41ff6f18c0",
+        "text": "Nothing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5b63f93a-a66c-4394-b7e2-dd8a97c7cef9",
+        "text": "Reasonable grounds",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b388d35c-5bfc-4c5b-aa70-0756851a0820",
+        "text": "Good mood",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

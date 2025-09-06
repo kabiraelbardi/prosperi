@@ -1,0 +1,541 @@
+[
+  {
+    "id": "170e2bda-67bd-4b3a-b3b1-be6403038d59",
+    "text": "After the ___ is completed primary market closes.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "11c0299e-3d98-4bc5-b2cb-41b804dad390",
+        "text": "secondary market",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_11c0299e-3d98-4bc5-b2cb-41b804dad390.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9c83805f-a7c7-4b73-818d-097118c88d3a",
+        "text": "private placement",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_9c83805f-a7c7-4b73-818d-097118c88d3a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5a18e98f-a447-4dfa-bf78-6841ac5ea507",
+        "text": "stock exchange",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_5a18e98f-a447-4dfa-bf78-6841ac5ea507.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "855490da-318f-4799-a73d-bf91ab949eec",
+        "text": "initial public offering",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_855490da-318f-4799-a73d-bf91ab949eec.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "285d9669-e06a-41a5-bddd-aff7fe9609ea",
+    "text": "Initial public offering (IPO) is when a company issues <label>0</label> to the public for the <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3e7db12-eba3-4e27-9416-aeef140830bd",
+        "text": "stock exchange",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cb8ed9c3-4b39-4bcc-99f4-bccea48daf73",
+        "text": "second time",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "24a37729-dd1b-4fdc-8976-1c762e11d4ed",
+        "text": "shares of stock",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5285ad22-9586-4805-8070-ccffc4ccd8bc",
+        "text": "first time",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "31b08f08-e041-4f9b-8260-67fbc861d024",
+    "text": "Match words with pictures",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c3a6fc3-ecce-4450-83cf-7ccd5545bbb0",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_3e5e5972-4d40-4264-8315-6d1ecca94b51.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3e5e5972-4d40-4264-8315-6d1ecca94b51",
+        "text": "primary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bf30a73c-b96e-4ab2-8e16-c48e2eee28a2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_65ff657f-2427-4faf-b11a-5a0140a46421.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "65ff657f-2427-4faf-b11a-5a0140a46421",
+        "text": "secondary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "665be307-a44b-4bcd-8df7-0283d83316c7",
+        "text": "private placement",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3825087a-6137-43ae-93c8-bfef45eb99f8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_665be307-a44b-4bcd-8df7-0283d83316c7.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "712d4155-be52-4594-9caa-a51cd2026371",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_22471e69-4f71-4db4-9c74-2143e4ae0516.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "22471e69-4f71-4db4-9c74-2143e4ae0516",
+        "text": "IPO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "8b2fe602-9325-4925-9b4d-43f8fa634f49",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_f18edd02-338b-4058-934e-7590af43e327.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "f18edd02-338b-4058-934e-7590af43e327",
+        "text": "issuer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "41b20ab1-b54a-40a9-8c6e-185ebf085394",
+    "text": "Types of primary market issues include an initial public offering (IPO), a private placement, a rights issue, and a preferred allotment.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_41b20ab1-b54a-40a9-8c6e-185ebf085394.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "733ccc88-e4cb-4d7c-adb5-b70d6caa7ea8",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b10f55fb-43d5-4e14-8f11-10b79dde6a55",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "618f6205-42d6-45f1-ac32-ce2e51e97f33",
+    "text": "An IPO occurs when a private company sells shares of stock to the public for the first time, a process known as \"going public\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_618f6205-42d6-45f1-ac32-ce2e51e97f33.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8da14cc3-f2c9-4a35-8e1f-c86637664768",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d904deea-59c1-4451-9785-0470a2e92423",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "660a3ec1-ca89-4b97-acac-65fbe06ee8f3",
+    "text": "Initial public offering (IPO) is when a company issues shares of stock to the public for the first time.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_660a3ec1-ca89-4b97-acac-65fbe06ee8f3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7ffceeac-91c8-4518-94a7-a3d34486d18a",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "905882a0-8792-4849-b03e-0ebcd2174463",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6fde3a9b-cbfc-4c83-b8fb-252b47780853",
+    "text": "Investors typically pay less for securities on the primary market compared to the ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ef4574aa-6844-4b8c-ae57-ee0edfb2ff2a",
+        "text": "initial public offering (IPO)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_ef4574aa-6844-4b8c-ae57-ee0edfb2ff2a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "36d1acee-bd7f-4f2e-966d-f0af2e1000ba",
+        "text": "private placement",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_36d1acee-bd7f-4f2e-966d-f0af2e1000ba.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "15e65e37-1e87-453b-86e2-767bc380a0cb",
+        "text": "secondary market",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_15e65e37-1e87-453b-86e2-767bc380a0cb.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5d750884-bd3b-403e-b3a5-d5fba855d811",
+        "text": "stock exchange",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_5d750884-bd3b-403e-b3a5-d5fba855d811.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "728e845b-4cdb-490a-a710-cf733d7087b6",
+    "text": "In a primary market, investors are able to purchase securities directly from the ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b4be4e1-1f6e-45d9-9d5c-bbd0377d4048",
+        "text": "crypto exchange",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f8707a67-e9af-4a5c-b646-c262aaa6396a",
+        "text": "issuer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2e40ac69-5783-4a31-b4ef-b3bc6b55d1b1",
+        "text": "investors",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bcc73b45-1a99-4b9b-b8d6-9e3947ae6a4e",
+        "text": "shopping mall",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "745423ee-cd74-4b93-83f0-7fbf04b2c401",
+    "text": "Types of primary market issues include an <label>0</label>, a private placement, a <label>1</label>, and a preferred allotment.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f1481c13-35ed-446c-88e7-674ff2d8248f",
+        "text": " secondary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "80d822c7-4957-469c-8acf-4593a85834d6",
+        "text": "IPO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c9960f39-2612-42fa-87de-b28fe2299e95",
+        "text": "rights issue",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7729b5f3-56e1-490c-9ced-e80e1af3c417",
+    "text": "An IPO occurs when a private company sells shares of stock to the public for the first time, a process known as ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ed8eade9-2008-4ec5-bb2e-da60fa945051",
+        "text": "\"going private\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_7729b5f3-56e1-490c-9ced-e80e1af3c417_ed8eade9-2008-4ec5-bb2e-da60fa945051.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d7ccb33c-b12e-4af0-9c23-762f418a05f7",
+        "text": "\"going public\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_7729b5f3-56e1-490c-9ced-e80e1af3c417_d7ccb33c-b12e-4af0-9c23-762f418a05f7.svg",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "80de07ff-7946-4772-b787-ea9f096b5db7",
+    "text": "After the <label>0</label> is completed—that is, all the stock shares or bonds are sold— <label>1</label> closes.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bf6ebccd-06a1-49eb-ac47-05957800eeb7",
+        "text": "secondary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7eb9c090-c7a4-4133-89d6-a421ca356754",
+        "text": "initial public offering",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "83e52086-f761-483f-a4be-38261324d0c1",
+        "text": "primary market",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8c081622-66f7-4eba-b4c5-5938303de2ec",
+    "text": "Investors typically pay ___ for securities on the primary market compared to the secondary market.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3bdaff87-394b-4e73-9701-5ce58b56e2f1",
+        "text": "more",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "92f3852b-98a6-44be-baf9-03191a1ff98e",
+        "text": "nothing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c17eab24-2ecc-4bc7-8791-b136cb2b715e",
+        "text": "equally",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "025403e3-fb1e-4786-aa11-dfcb51be3723",
+        "text": "less",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c2e6ec74-5b57-4afc-a32d-9a8baf7f6481",
+    "text": "An initial public offering, or IPO, is an example of a security issued on a ___",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "386d608a-3ffe-43dd-bf30-f380b77a8625",
+        "text": "crypto exchange",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "83b75a4b-044a-4ca1-b9b2-c09bd43f918d",
+        "text": "primary market",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8c413a93-16ff-407f-be2e-1c5ebb8aff7f",
+        "text": "mining",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "49eb2e3c-6a2e-4edf-ab42-ca04d69791f1",
+        "text": "secondary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "e5adf26e-30e6-45fe-9202-28d71313e082",
+    "text": "Securities are sold for the first time on the <label>0</label> market and traded on the <label>1</label> market.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "097fa0e0-f3ff-4299-a32e-6bcb48fb51f3",
+        "text": "crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ec194b87-b7c2-4c1e-975d-cc3b2979f0ff",
+        "text": "primary",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "97dd22ad-07b5-4d1c-84a2-88da8f48d588",
+        "text": "secondary",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

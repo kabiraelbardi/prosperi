@@ -1,0 +1,555 @@
+[
+  {
+    "id": "194923e8-6058-41ec-b1bc-b5fb52ce5379",
+    "text": "Discount brokers typically don't provide investment advice but may provide access to resources for learning.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_194923e8-6058-41ec-b1bc-b5fb52ce5379.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f1cd0777-9ced-496b-9bd5-209152a5d574",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "15bd47da-087a-4ff4-8456-5166e8a8d96e",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "259a3597-0c2c-4d24-b28e-4862d1141e6f",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "190442b5-e3a0-4f9e-ab7b-220132802721",
+        "text": "Full-service broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a2093a49-79f3-4aeb-8e9b-1a8733ce623c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_259a3597-0c2c-4d24-b28e-4862d1141e6f_190442b5-e3a0-4f9e-ab7b-220132802721.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "87cb9427-ded5-4ca9-b3f5-c4f2f27ce7ea",
+        "text": "Discount broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "78ff3e13-8050-4c6f-b9f6-464d957f50e8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_259a3597-0c2c-4d24-b28e-4862d1141e6f_87cb9427-ded5-4ca9-b3f5-c4f2f27ce7ea.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4e2a0857-c772-4dc8-9eea-a4a005bf56d8",
+        "text": "Robo-Advisors",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0c0279e4-574e-4b3b-8981-ae4911081282",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_259a3597-0c2c-4d24-b28e-4862d1141e6f_4e2a0857-c772-4dc8-9eea-a4a005bf56d8.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "390369f5-c8be-4021-b070-3a6f1b1f0e8b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_259a3597-0c2c-4d24-b28e-4862d1141e6f_bad92ed8-51d3-4f0e-bfa2-9b7fffbd3020.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "bad92ed8-51d3-4f0e-bfa2-9b7fffbd3020",
+        "text": "Stock market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5982c8dc-cf59-4cb8-8eb6-9c88be6e0126",
+    "text": "The amount you pay for a broker is effected by the level of service you receive.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_5982c8dc-cf59-4cb8-8eb6-9c88be6e0126.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0771b948-cd5c-47d9-ba0f-ed69f0302398",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a5ec35c2-89ae-4733-9c91-49605c26bcce",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6e957478-4734-470c-a69f-7966fb61aab4",
+    "text": "Full-service brokers will always charge less than discount brokers, but they provide much less in terms of advice and research.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_6e957478-4734-470c-a69f-7966fb61aab4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9485e759-4332-4fd5-8f85-9b16bb3ff09a",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "374113fe-ddf7-444e-831f-9eab4dad53ab",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "71ac6bf9-e181-4d4e-8d3f-e40ef08b1ab0",
+    "text": "What type of brokers has higher commissions but a wide range of services?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b715eecf-9732-4ead-804f-f847199bae2a",
+        "text": "Full-service",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_71ac6bf9-e181-4d4e-8d3f-e40ef08b1ab0_b715eecf-9732-4ead-804f-f847199bae2a.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "df62b85e-e8f0-4fdf-b539-0aa9705b61af",
+        "text": "Brokers do not provide these services",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_71ac6bf9-e181-4d4e-8d3f-e40ef08b1ab0_df62b85e-e8f0-4fdf-b539-0aa9705b61af.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c3560553-b1b1-4dad-90c7-8ff8ba237c49",
+        "text": "Discount",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_71ac6bf9-e181-4d4e-8d3f-e40ef08b1ab0_c3560553-b1b1-4dad-90c7-8ff8ba237c49.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9a0a7ac9-cd81-4b03-a44d-bace55d97035",
+        "text": "Robo-Advisors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_71ac6bf9-e181-4d4e-8d3f-e40ef08b1ab0_9a0a7ac9-cd81-4b03-a44d-bace55d97035.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "76bd69f2-3aa3-4855-a7ec-537cca564276",
+    "text": "What does not affect on the amount you pay for a broker?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "45a304c8-1b95-41ce-bd7c-569851cf4b62",
+        "text": "Broker’s name",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b5441c58-6b9e-426e-8fb9-be93abdf0f6d",
+        "text": "Degree of personalization",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fd724d17-4098-4c3a-8498-67b0834cce6e",
+        "text": "Level of service you receive",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "15bff6c4-1c40-4c90-a3d9-6971502748c2",
+        "text": "Interaction directly with a human being",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7aa107a4-d0bc-4c8f-aa79-6e9e54f29c17",
+    "text": "Full-service, discount and robo-advisor are the main types of what?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "410bfe64-5215-4539-9b93-1e044b2a0549",
+        "text": "Banks",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_7aa107a4-d0bc-4c8f-aa79-6e9e54f29c17_410bfe64-5215-4539-9b93-1e044b2a0549.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1a0f3292-2b27-4fbd-925b-5747ce3ff4b3",
+        "text": "Investors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_7aa107a4-d0bc-4c8f-aa79-6e9e54f29c17_1a0f3292-2b27-4fbd-925b-5747ce3ff4b3.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fdc3867a-0aa2-4916-b22a-e54f4ca37d59",
+        "text": "Brokers",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_7aa107a4-d0bc-4c8f-aa79-6e9e54f29c17_fdc3867a-0aa2-4916-b22a-e54f4ca37d59.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c89ca2c5-9e70-4fa9-a086-293acef28cf0",
+        "text": "Stock market",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_7aa107a4-d0bc-4c8f-aa79-6e9e54f29c17_c89ca2c5-9e70-4fa9-a086-293acef28cf0.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a40f54e9-826b-461c-a38d-83a3c6564a46",
+    "text": "What type of brokers offers low commissions but a limited range of services?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5d81a052-e698-4c2e-8f2f-3540212c0ce9",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ad21a133-2c51-45e9-b178-5bb60cd34242",
+        "text": "Real estate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "99694bb6-1f46-4d8f-8719-ef7eb32db614",
+        "text": "Full-service",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "79eb1adf-1883-4c77-bbd6-01282be9b8e4",
+        "text": "Discount",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b941e338-2c68-4261-a064-294f50cbd3be",
+    "text": "If you don't want to conduct your own financial research but still want to be engaged in the <label>0</label>, <label>1</label> brokers may be a wise choice.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b8ef6478-20c9-4412-96e8-7b29f3cd23d6",
+        "text": "discount",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d2c7fddc-e527-4054-b315-dbd3b16147e5",
+        "text": "real estate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e2ffdfba-1ee0-4d10-b57e-3d65a54451a9",
+        "text": "markets",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "85b4c4a0-9470-49f9-9f0c-cef017895563",
+        "text": "full-service",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bf88121b-6674-40c0-8303-569d6021d7f7",
+    "text": "If you don't want to conduct your own financial research but still want to be engaged in the markets, full-service brokers may be a wise choice.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_7940da0e-af2b-40da-99be-990c18ced375_bf88121b-6674-40c0-8303-569d6021d7f7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "35d4b6ec-5245-48f7-81a7-b6d6642dee9d",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "baa67a28-42b7-4fc2-ac9f-80142da8f4b9",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c5a299f7-c7d6-40cb-851a-9f25999dfb4d",
+    "text": "What broker would you select to have low maintenance and full assistance?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6b31d180-5871-4772-95e1-8a200ffeb414",
+        "text": "Discount",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "de41134a-922d-4702-8789-0830a1b43d24",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e7d1d112-f121-4747-a27a-134bfae6e0e7",
+        "text": "Real estate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "af625c06-d02e-4d70-9155-2c4f226f4357",
+        "text": "Full-service",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e071522b-ec6d-4312-a7b3-a0290ad7edc7",
+    "text": "<label>0</label> brokers typically don't provide investment advice but may provide access to resources for learning and conducting research.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d0a90254-71f5-486f-8f8b-8e5c36487c2d",
+        "text": "answers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e57bdccb-4842-45de-b014-ffc0f7c42dd9",
+        "text": "Full-service",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b7907903-be51-4b18-a8ee-37dd7e6fa0c0",
+        "text": "Discount",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ef7cefb7-ec51-4f32-a6a4-9e894d556e13",
+    "text": "<label>0</label> brokers will always charge less than <label>1</label> brokers, but they provide much less in terms of <label>2</label> and research.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d0f665eb-218d-4d62-ab0e-c727c624fae2",
+        "text": "stocks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ddf7f553-a8f6-456f-9361-0b7121378c95",
+        "text": "robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "eb632dc3-6bdf-4b0a-9429-197ee57f1448",
+        "text": "Discount",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3200dbc1-24fe-4d03-9fab-181bbedf5c6f",
+        "text": "full-service",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "712de9bf-af1a-46a1-ab45-a9263d4da46c",
+        "text": "advice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "f862506a-4caa-4c06-994f-eaf90d784667",
+    "text": "The main types of <label>0</label> include full-service, <label>1</label> and robo-advisor brokers.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "766eae6c-ffb3-4944-a3e5-b4c58065f7e6",
+        "text": "secondary",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f31c38a1-d7a7-4144-b2bc-f636f70e034b",
+        "text": "investors",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "55e1fb61-dd93-4fd0-8002-5e3e8747498a",
+        "text": "primary",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bac8daad-8a5a-4069-ab11-7e8642d920bb",
+        "text": "brokers",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "45e6a232-88b1-452c-b1a9-b354af627a3e",
+        "text": "discount",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

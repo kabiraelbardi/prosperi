@@ -1,0 +1,506 @@
+[
+  {
+    "id": "001bb4d7-910b-4882-ac86-0824b3ad9aa8",
+    "text": "Welches Team sollten Sie sicherstellen, dass Sie schnell und einfach kontaktiert werden können?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "630660d9-76dd-4bb4-b557-cb52f12f7862",
+        "text": "Marketing",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_001bb4d7-910b-4882-ac86-0824b3ad9aa8_630660d9-76dd-4bb4-b557-cb52f12f7862.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "82f9bbcd-a18b-4051-aedd-b588367b5160",
+        "text": "Legal",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_001bb4d7-910b-4882-ac86-0824b3ad9aa8_82f9bbcd-a18b-4051-aedd-b588367b5160.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fc2feee9-273f-41e7-bb84-9fae15af8134",
+        "text": "Finanzen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_001bb4d7-910b-4882-ac86-0824b3ad9aa8_fc2feee9-273f-41e7-bb84-9fae15af8134.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a9ca26a2-8801-4172-a41d-f478f9107fa0",
+        "text": "Kundendienst",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_001bb4d7-910b-4882-ac86-0824b3ad9aa8_a9ca26a2-8801-4172-a41d-f478f9107fa0.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0b602747-97af-4494-82ad-912503a0fe5a",
+    "text": "Sie sollten einige Zeit damit verbringen, die Bildungsmaterialien des Brokers durchzusehen und das Suchwerkzeug zu verwenden.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_0b602747-97af-4494-82ad-912503a0fe5a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "48b55daa-46b1-4cb6-914b-a4edb1bff12e",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f2f1c443-0c31-4783-adf0-7d5b5f64883c",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0c8d4763-cd8d-4f98-87f2-6e726805fb9d",
+    "text": "Stellen Sie sicher, dass Sie das Kundendienstteam schnell und einfach kontaktieren können, wenn Sie ein neuer Investor sind.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_0c8d4763-cd8d-4f98-87f2-6e726805fb9d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c416873c-af9d-4c49-a21d-c5c5c70ef7b5",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f45975f3-a814-4b11-bf3f-09e00b86537e",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "29c5f34e-25b4-4844-8e2b-4e506515ec62",
+    "text": "Es ist wichtig, sich darüber im Klaren zu sein, wie einfach es für <label>0</label> -Fonds in Ihr <label>1</label> -Konto ist.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "367e78fa-05d5-40f3-88fa-16456cfc815e",
+        "text": "Ersparnisse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9ddd9483-38ce-4894-aa5e-f626e45094dd",
+        "text": "verstecken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9ba5862f-6e15-49d8-a911-a2163e3e0e9e",
+        "text": "überweisen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "47ae453c-75e1-4343-b8ef-9c3b21d5921b",
+        "text": "Broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2bde556d-7003-43b9-a8fb-727562ddfa59",
+    "text": "Was sollten Sie wissen, bevor Sie sich für einen Makler ausgewählt haben?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4999b92b-0fa0-461b-b6d1-869e48b7a80e",
+        "text": "Schätzung der Kosten",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "47cdd09a-d870-4abb-91f3-617df2739c6d",
+        "text": "Sternzeichen des Brokers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c3a16e56-58d5-4168-9844-bcc1be55f860",
+        "text": "Adresse des Brokerage",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7c49b2ad-aae8-4d2e-8b31-1e9e59ab3d99",
+        "text": "Makleralter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "37b759e3-8714-45c4-a9b0-c0198f13419f",
+    "text": "Welches Team sollten Sie sicherstellen, dass Sie schnell und einfach kontaktiert werden können?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4207a86a-476a-4e18-af75-78dcf73fec73",
+        "text": "Kundendienst",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4eec4469-725f-4094-8b5b-2d3798a8820d",
+        "text": "Finanzen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "572b6753-bd72-41e7-b399-3031c44d4d25",
+        "text": "Marketing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f606f64d-a626-432c-a72a-9ec5ff40bb70",
+        "text": "Legal",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "59c61ad4-992d-418a-95e4-8e3c175dcf6a",
+    "text": "Welche der folgenden Analyseressourcen, die das Brokerage bieten kann?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "72b6445e-a0c8-48af-a42e-bffd9dbcad92",
+        "text": "Echtzeit-Nachrichten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5e5e5c08-9717-4570-9107-1e8d16dc81ee",
+        "text": "Kundendienst",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "43eec62c-3edb-46f2-84d4-9a312353ba5d",
+        "text": "Analystenbewertungen aus verschiedenen Quellen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1658479c-db3b-48b2-891d-4bb23052688e",
+        "text": "Relevante Markt- und Branchendaten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "88303086-8063-4ad0-a968-741d21b441d3",
+    "text": "Was ist auch wichtig zu verstehen, wenn Sie sich für eine Maklerauswahl entscheiden?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "83919b44-db4a-40ca-81b3-f6461d2f5171",
+        "text": "Sie Tierkreiszeichen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_88303086-8063-4ad0-a968-741d21b441d3_83919b44-db4a-40ca-81b3-f6461d2f5171.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "039dfa29-da62-4dbb-bad0-ee0683cbf8a4",
+        "text": "Maklerbüro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_88303086-8063-4ad0-a968-741d21b441d3_039dfa29-da62-4dbb-bad0-ee0683cbf8a4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c532eb49-9b1c-442c-a8c3-0c5234692dd7",
+        "text": "Informationssicherheit",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_88303086-8063-4ad0-a968-741d21b441d3_c532eb49-9b1c-442c-a8c3-0c5234692dd7.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "64adc9bc-cebc-4aca-a423-e53c5bdcb27d",
+        "text": "Makleralter",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_88303086-8063-4ad0-a968-741d21b441d3_64adc9bc-cebc-4aca-a423-e53c5bdcb27d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9fac90cc-19ec-47c5-8124-fe256b183893",
+    "text": "Was ist wichtig über Ihren Broker zu wissen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "be25312c-d89c-42dc-b617-fc28c1528c68",
+        "text": "Ihr Tierkreiszeichen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "581a832e-e9a3-4059-b613-300d6ddc034c",
+        "text": "Relevante Markt- und Branchendaten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2a11fc08-f08f-4b26-b12a-8329a0f83462",
+        "text": "Wie einfach ist es, Mittel zu überweisen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "762cac63-cf55-4b2d-acf2-be65c3a2adf4",
+        "text": "Maklerausbildung",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b6fe8867-12e1-4d38-bb3f-39cd4625ba45",
+    "text": "Das Testen der Broker -Plattform, bevor ein echtes Konto eröffnet wird, beurteilen Sie am besten ihre <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c6ffc4f-2a6a-445b-a9fc-beef9d7e72cf",
+        "text": "Investorin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6295bf55-dad5-4740-9d48-97413696bcb0",
+        "text": "Geschichte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bbe58d4d-2307-4133-a04f-ee5519c19a59",
+        "text": "Qualität",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cddb40c9-c90c-49c0-8693-0baea47d93d9",
+    "text": "Das Testen der Broker -Plattform, bevor ein echtes Konto eröffnet wird, ist am besten, um ihre Qualität zu beurteilen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_cddb40c9-c90c-49c0-8693-0baea47d93d9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "75c6cee0-3521-436c-bb45-88e8e8f57f4f",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1172f05b-bdf3-4722-9145-fa1b98e9e723",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d5e303a5-d7e8-432c-9952-d0edddf349b9",
+    "text": "Sie sollten einige Zeit damit verbringen, die <label>0</label> -Materialien des Brokerage durchzusehen und das Suchwerkzeug zu verwenden.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "20782f72-f09d-40f1-930f-7e2abf00acad",
+        "text": "Daten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a9f9eeed-3f3c-4790-9387-4c0b1af14f35",
+        "text": "Anzeigen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8ce217c6-472a-4812-a41c-5acd6b570e82",
+        "text": "lehrreich",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "dfc5f424-56a1-4649-9aac-142776d2239e",
+    "text": "Es ist wichtig, sich darüber im Klaren zu sein, wie einfach es ist, Mittel in Ihr Maklerkonto zu übertragen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_1a5a4070-d167-4236-b75e-64be0329ac80_dfc5f424-56a1-4649-9aac-142776d2239e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5d1636d8-1f1e-4785-945a-2e62f7ee5b15",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1f2754ae-a8be-4d8c-b849-9aa60159f0ad",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e01d7bf6-f331-431d-a2ad-639aae69173b",
+    "text": "Die meisten Broker bieten <label>0</label>-Ressourcen an, z. B. Analystenbewertungen aus verschiedenen Quellen, Echtzeit-Nachrichten und relevanten <label>1</label>-Daten.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7f12d732-04bd-4023-8f88-9098ca24b9a8",
+        "text": "Kosten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "282e8a48-9104-4d66-bcef-8afbcce699fd",
+        "text": "bezahlt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "99b55637-bc7e-41c4-ad44-8b47761968b5",
+        "text": "analytisch",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c4726235-c5b0-4e78-99f9-a46d0b48e8da",
+        "text": "Markt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

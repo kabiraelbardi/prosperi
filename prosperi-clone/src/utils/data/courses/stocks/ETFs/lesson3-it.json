@@ -1,0 +1,506 @@
+[
+  {
+    "id": "0bce3f00-4c65-4061-97b5-f4b123393450",
+    "text": "Un ETF può essere facilmente acquistato e venduto durante gli scambi per tutto il giorno.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_0bce3f00-4c65-4061-97b5-f4b123393450.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9957a184-c1db-44b4-ad6c-82a6eedbcf69",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d1574f26-7ddc-480a-b388-f842dab022b2",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "196b2448-a5b6-4d3a-8954-1cb823867dc7",
+    "text": "Seleziona un ETF",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c10a388-dc87-4720-b3ce-a79ff96b66fa",
+        "text": "Stock di Amazon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1ee70db7-df4c-4cd8-be08-47d91fa1bf9d",
+        "text": "BMW",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ba966093-6acf-4895-8dc6-f1000f931225",
+        "text": "SPDR S & P500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "293a8146-4ab8-496d-8428-2a76af117cdb",
+        "text": "Borsa della società Apple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "21aa96ec-a0b4-498f-8d28-1db6b7cee013",
+    "text": "Un fondo traccia automaticamente l'indice Dow Jones e commercializzato su NYSE Exchange.È …",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f8fea540-9dec-4564-95c4-d687852b0729",
+        "text": "ETF",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e652cb2c-1e64-4896-8a28-de424bf92c43",
+        "text": "Fondo comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d22f90dc-cefe-4d0a-9cb0-946b35f9a80a",
+        "text": "Opzione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "edcaf82c-5e45-49cb-a8e2-8d57190273a3",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "34855f53-f959-438a-97ff-772ea977ce79",
+    "text": "Un ETF può essere strutturato a <label>0</label> qualsiasi cosa dal prezzo di una merce individuale a una grande e diversificata raccolta di titoli.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "233cc217-13a1-40a2-a598-804f01ad729f",
+        "text": "crescere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "965c528a-8529-4574-ad82-e19206ed36dd",
+        "text": "ridurre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "27ccb935-8bf0-4854-b7c7-3fb95d1692bc",
+        "text": "acquistare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0399d224-0a94-47d0-a87e-03e3e896cb4e",
+        "text": "traccia",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "48a7c5b8-2c35-4d83-92a9-d8a3b8d86211",
+    "text": "Un fondo negoziato in borsa (ETF) è un tipo di sicurezza degli investimenti aggregati che opera in modo molto simile a un fondo comune.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_48a7c5b8-2c35-4d83-92a9-d8a3b8d86211.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "66071d2a-8f9a-4a59-905a-76c6102fd897",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d75ad4fd-ef06-49e8-bb6d-674b3b8741f5",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4f2c9125-9e27-4eb9-8289-744ff7ca8a91",
+    "text": "Quale di solito ha rapporti e commissioni di spesa più bassi?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e915668d-19fc-4a0c-83c1-204e4103b7e1",
+        "text": "Fondo comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e4cb25c8-ba64-4d5c-b359-16f7c80f0aa1",
+        "text": "ETF",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "73a1feea-f057-42c5-a5a0-ba3b59ed6573",
+    "text": "Cos'è un SPDR S & P 500 (spia)?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "26edb79f-f1a6-47d2-ac72-a98880c8ca59",
+        "text": "Indice di mercato",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_73a1feea-f057-42c5-a5a0-ba3b59ed6573_26edb79f-f1a6-47d2-ac72-a98880c8ca59.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "feaa8531-2b62-400a-a46c-4fec567a6ceb",
+        "text": "Derivata",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_73a1feea-f057-42c5-a5a0-ba3b59ed6573_feaa8531-2b62-400a-a46c-4fec567a6ceb.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1535ff29-eb27-41c2-ab51-eb08ae594237",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_73a1feea-f057-42c5-a5a0-ba3b59ed6573_1535ff29-eb27-41c2-ab51-eb08ae594237.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ae3c2605-6322-4594-8f2a-7fc0a202e270",
+        "text": "Azione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_73a1feea-f057-42c5-a5a0-ba3b59ed6573_ae3c2605-6322-4594-8f2a-7fc0a202e270.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8c5f429d-b996-49ba-8e34-4b53b01464cd",
+    "text": "Poiché ci sono più risorse all'interno di un ETF, possono essere una scelta popolare per <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "71e44736-896c-46a8-9f11-83d94af7f8b3",
+        "text": "rischio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0af6715e-8539-40b1-8fbe-1ad33e3921ca",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f70da477-379d-4bed-a9e6-04a84ade6520",
+        "text": "risorse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "20ce3018-66c5-4421-b890-80ae419e2627",
+        "text": "diversificazione",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9687cfdb-b66b-42f3-8e96-90ab3fd81165",
+    "text": "Price ETF <label>0</label> durante il giorno di trading.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ad9328ae-4919-41c0-a950-54bbb150459a",
+        "text": "lo stesso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "22c8b1b7-31da-4ab9-bf76-c63ea5d70393",
+        "text": "sorge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4c5822f0-3740-4bed-920d-4debae1fa4cf",
+        "text": "piatta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5bd95b47-41aa-498b-ae3e-ad8881ff13f5",
+        "text": "i cambiamenti",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a85de3c9-ed52-49cf-afac-c7ecb017c8f2",
+    "text": "Un fondo gestito attivamente tiene traccia delle attività nel settore dei semiconduttori e non viene scambiato su uno scambio.È un …",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "17d4005f-bf9b-4bd5-9d61-e969b9358fa5",
+        "text": "Condividere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c177c4ab-d760-4a9b-8832-b8da5198651a",
+        "text": "ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "832d6634-2143-4bd6-8acf-629a1875f90d",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ccc0830e-0301-4991-ae9f-b4f7b74a1d68",
+        "text": "Fondo comune",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "cbff46b5-a429-4724-a3fb-e930a958a998",
+    "text": "Gli ETF possono anche essere strutturati per tenere traccia delle strategie <label>0</label> specifiche.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c0797b1e-b248-4a4f-8b27-917b799393b8",
+        "text": "gara",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "319b70d7-2100-4e74-9ca4-5f015e901d70",
+        "text": "risorsa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "71c6d230-6c37-410e-b689-be134c322cfb",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "52ae0de8-b747-449e-8430-10267e3816e6",
+        "text": "investimento",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d4ff06c8-c491-43d0-a195-d6c509653f0b",
+    "text": "Un fondo viene scambiato in cambio e traccia S&P 500. È un ...",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "73039b02-7765-43c9-9e51-4e1c62611f9c",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_d4ff06c8-c491-43d0-a195-d6c509653f0b_73039b02-7765-43c9-9e51-4e1c62611f9c.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9daa73d6-d9ab-440b-991a-ff0088a2d39d",
+        "text": "Fondo comune",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_d4ff06c8-c491-43d0-a195-d6c509653f0b_9daa73d6-d9ab-440b-991a-ff0088a2d39d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c5e99072-86c5-4916-8fae-51f9be336ed3",
+        "text": "Azione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_d4ff06c8-c491-43d0-a195-d6c509653f0b_c5e99072-86c5-4916-8fae-51f9be336ed3.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a42d7d38-8d96-460e-af19-c91b96865391",
+        "text": "Opzione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_d4ff06c8-c491-43d0-a195-d6c509653f0b_a42d7d38-8d96-460e-af19-c91b96865391.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f38b84b8-64df-4f46-a83a-589f359c1bf6",
+    "text": "Gli ETF possono tracciare solo una quantità limitata di attività.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_f38b84b8-64df-4f46-a83a-589f359c1bf6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9aeb091d-fd6d-4c32-9fd1-05604b8caa5a",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6c729965-72ad-4ce4-9d28-49471b5d7a55",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fb975571-2434-491a-b1b2-bcb1c1d41399",
+    "text": "L'indice di mercato e l'ETF sono le stesse cose.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_96d38bf3-f8f2-4dd1-803a-154c2c2fb969_fb975571-2434-491a-b1b2-bcb1c1d41399.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4b35e1b8-f08a-44b3-b495-471041bcc57d",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5c92a7d1-523e-4cdc-912c-2e1221a9c044",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

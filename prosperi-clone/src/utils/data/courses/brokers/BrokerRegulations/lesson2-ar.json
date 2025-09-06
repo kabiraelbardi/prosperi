@@ -1,0 +1,541 @@
+[
+  {
+    "id": "0a0b06ec-43fb-4f88-b630-eab99a225600",
+    "text": "ماذا يمكنك أن تجد في BrokerCheck؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2eac5aa6-1a29-44fe-918b-d1f7a0fa6cf7",
+        "text": "اسماء الوالدين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a76a04a5-a85d-491b-bb47-abbc2dbaf161",
+        "text": "صفحات وسائل التواصل الاجتماعي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c1ab7cf0-3d86-4fb8-96ff-2004ee8a7a31",
+        "text": "حيوانات أليفة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "96e9f78f-454e-40da-aa59-725b2f883e4b",
+        "text": "شهادات وسيط",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0c9675f9-dcd0-4f61-9e7f-7dd10d8fef94",
+    "text": "من الذي أذن FINRA بالدفاع عن مصالح المستثمرين؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "844d6edc-bf78-497c-82db-b23ff9482173",
+        "text": "الناس",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_0c9675f9-dcd0-4f61-9e7f-7dd10d8fef94_844d6edc-bf78-497c-82db-b23ff9482173.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "051bd43f-f8a1-49e9-b2e9-caf181735b45",
+        "text": "الكونجرس الأمريكي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_0c9675f9-dcd0-4f61-9e7f-7dd10d8fef94_051bd43f-f8a1-49e9-b2e9-caf181735b45.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "6bc4d2da-c675-4997-a8ed-9655c11e1711",
+        "text": "ناسداك",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_0c9675f9-dcd0-4f61-9e7f-7dd10d8fef94_6bc4d2da-c675-4997-a8ed-9655c11e1711.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b26e5361-2c16-4e43-88d3-78caf20cc17f",
+        "text": "ناسا",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_0c9675f9-dcd0-4f61-9e7f-7dd10d8fef94_b26e5361-2c16-4e43-88d3-78caf20cc17f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1535d807-e7b3-40d5-9e0f-0cd6c1c9aaec",
+    "text": "يدير <label>0</label> أيضًا تأهيل محترفي الأوراق المالية <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ff2896fb-8d9c-42ba-bc8a-05a4bcf932fa",
+        "text": "الوسطاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "31d92951-9f5e-42e9-b6d5-dd2a714c7bf9",
+        "text": "نيويورك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c533d5f-8dbd-4949-8e39-c0246a2ad20c",
+        "text": "عمل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cd057d2d-c747-4e67-b3c0-186b8e620ff2",
+        "text": "فيندرا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "12a1ff39-3a9a-41cf-936c-573b510363b4",
+        "text": "الاختبارات",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2271d9f7-1796-4405-a544-136ae4e0a45f",
+    "text": "تدير FINRA أيضًا اختبارات المهنيين في مجال الأوراق المالية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_2271d9f7-1796-4405-a544-136ae4e0a45f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "28547d59-0590-4488-a222-14eca40c73d3",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "df678014-72fb-4435-ba49-e8946c846ead",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "282f8347-5d13-4e39-a6cc-79d920a61298",
+    "text": "أذن الولايات المتحدة <label>0</label> FINRA بـ <label>1</label> مصالح المستثمرين.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "613c37da-f8c5-44e0-8115-e12e0e100363",
+        "text": "يتجاهل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af2cf9ff-1a61-4d06-b849-fcf2c46f9991",
+        "text": "تنص على",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b96f13b6-d8b8-477e-abd9-15125383a61e",
+        "text": "المواطنين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4d96e760-c32b-49b2-bd1e-9fa902d3defc",
+        "text": "الكونغرس",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9d3ae18e-efcb-4afb-9b95-dc6e0ab21b75",
+        "text": "الدفاع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5bec7dc6-8434-46fe-807e-a0010b0752e0",
+    "text": "ماذا يمكنك أن تجد في BrokerCheck؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "745ce532-155a-4cbd-bfa5-56964528f2d8",
+        "text": "اسماء الوالدين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_5bec7dc6-8434-46fe-807e-a0010b0752e0_745ce532-155a-4cbd-bfa5-56964528f2d8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a46f499f-aa56-4b8e-9769-6662040a2956",
+        "text": "حيوانات أليفة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_5bec7dc6-8434-46fe-807e-a0010b0752e0_a46f499f-aa56-4b8e-9769-6662040a2956.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5fc6a52b-80b5-48f0-8d4d-7e9c64603f69",
+        "text": "شهادات وسيط",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_5bec7dc6-8434-46fe-807e-a0010b0752e0_5fc6a52b-80b5-48f0-8d4d-7e9c64603f69.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "26e0e767-711d-46b1-86ce-c47a43cfb25e",
+        "text": "صفحات وسائل التواصل الاجتماعي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_5bec7dc6-8434-46fe-807e-a0010b0752e0_26e0e767-711d-46b1-86ce-c47a43cfb25e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "68a91284-2457-4d5b-8534-d5550a20ef68",
+    "text": "في أي سلطة تنظيمية ذاتية للوسطاء الذين يحتاج الوسطاء إلى التسجيل؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c46dbbf0-d9aa-4bec-85f0-80892b81dde9",
+        "text": "ناسداك",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_68a91284-2457-4d5b-8534-d5550a20ef68_c46dbbf0-d9aa-4bec-85f0-80892b81dde9.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "108f8b00-d2e2-4f70-b765-2dde1832914e",
+        "text": "فيندرا",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_68a91284-2457-4d5b-8534-d5550a20ef68_108f8b00-d2e2-4f70-b765-2dde1832914e.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "a24779d8-7270-4edc-9bf8-0e28c2111c41",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_68a91284-2457-4d5b-8534-d5550a20ef68_a24779d8-7270-4edc-9bf8-0e28c2111c41.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6ddb80ca-a924-4675-bff1-cf885c859cb9",
+        "text": "نيويورك",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_68a91284-2457-4d5b-8534-d5550a20ef68_6ddb80ca-a924-4675-bff1-cf885c859cb9.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7072b2e8-fab2-4d99-91ec-a2c720b49e00",
+    "text": "ما الذي يمكن أن تفعله FINRA للوسطاء وشركات الوساطة التي تنتهك قواعدها؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c62a9526-5a4d-4cac-9700-d9b51ea62426",
+        "text": "اقتلهم",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_7072b2e8-fab2-4d99-91ec-a2c720b49e00_c62a9526-5a4d-4cac-9700-d9b51ea62426.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "23a569d2-0aab-4e9b-80c8-d6edfac3fcca",
+        "text": "حظرهم",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_7072b2e8-fab2-4d99-91ec-a2c720b49e00_23a569d2-0aab-4e9b-80c8-d6edfac3fcca.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "5cc35218-5232-4ff5-b99b-5f9a6d5cd902",
+        "text": "لا شئ",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_7072b2e8-fab2-4d99-91ec-a2c720b49e00_5cc35218-5232-4ff5-b99b-5f9a6d5cd902.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9704915c-70cc-410c-8e9c-b04e43dc7b54",
+        "text": "تحدث معهم",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_7072b2e8-fab2-4d99-91ec-a2c720b49e00_9704915c-70cc-410c-8e9c-b04e43dc7b54.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8e13c7aa-c1ae-443f-8d0d-c60884ae9692",
+    "text": "أذن الكونغرس الأمريكي FINRA بالدفاع عن مصالح المستثمرين.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_8e13c7aa-c1ae-443f-8d0d-c60884ae9692.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "795a80b3-42d1-4f5b-bc2e-5d5169f9c3ca",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fe18f7a9-663f-4442-b306-e04ec6e143a7",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "aa4745b3-e3c1-4e97-9d29-875bc2ee688b",
+    "text": "ما الذي يمكن أن تفعله FINRA للوسطاء وشركات الوساطة التي تنتهك قواعدها؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "57c4d23d-287e-44f4-9bc3-e3ce1ccaf7a6",
+        "text": "لا شئ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "43a9f418-cf3c-4c26-a661-1b7ad85e1db5",
+        "text": "تحدث معهم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8927a2e4-5f80-44d5-bd30-dcee45d99503",
+        "text": "بخير",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "99bb3ac2-6090-4926-b421-941641cb3498",
+        "text": "اقتلهم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b6d8e0e5-51fd-466d-b1c5-3058f9813242",
+    "text": "لا تتمتع FINRA بسلطة الغرامة أو حظر الوسطاء وشركات الوساطة التي تنتهك قواعدها.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_b6d8e0e5-51fd-466d-b1c5-3058f9813242.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3d114c30-75ce-4eba-a79f-bf468ef25271",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "51f8c18b-6065-4b26-aafa-9fc2c2f25d87",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c23a5eef-5748-412b-ab40-42d3f9f1e7df",
+    "text": "مهمة <label>0</label> المعلنة هي \"حماية الجمهور المستثمر ضد ممارسات <label>1</label> و <label>2</label>.\"",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0a8f0cc0-03da-4e36-92b0-4dc867f02205",
+        "text": "سوق الأوراق المالية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "591eb281-23ac-4b9a-9d14-63b5e5150920",
+        "text": "جيد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b8152740-ca20-45f6-be1e-81d47fd9e2c6",
+        "text": "فيندرا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4d79a4e5-4d31-451a-8a34-c6aa4bb15bea",
+        "text": "احتيال",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "5b95ecea-1b70-4849-add7-49fd807517a5",
+        "text": "سيء",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "e9829c86-3cd9-47aa-98cd-962ba3068c62",
+    "text": "مهمته المعلنة هي \"حماية الجمهور المستثمر ضد الاحتيال والممارسات السيئة\".",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8afe0396-306b-43e0-b164-ac7bb2d1043f",
+        "text": "نيويورك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "199b353b-fe02-4ba9-8ce0-716606f86cba",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "048a58c3-7a89-4e51-af9f-a29d489abf52",
+        "text": "فيندرا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b5b7ce57-0c30-4bb2-97c8-98ca8f44e831",
+        "text": "ناسداك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f902bfa3-e5ae-4ebf-9e1b-84b72c2b6257",
+    "text": "يحتاج الوسطاء إلى التسجيل لدى هيئة تنظيم الصناعة المالية (FINRA) ، وهي السلطة التنظيمية الذاتية للوسطاء.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_7c6e7e2c-4f48-4849-9fad-df72dc59511c_f902bfa3-e5ae-4ebf-9e1b-84b72c2b6257.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5ef0acb-ebbb-4737-bce0-5eecfefa15fe",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a6c09281-6967-44ef-916f-7597120ac8eb",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

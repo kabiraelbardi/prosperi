@@ -1,0 +1,527 @@
+[
+  {
+    "id": "008430d2-98c3-468f-a7ca-a7ba7e2b7042",
+    "text": "La cui missione dichiarata è \"salvaguardare il pubblico di investimento contro frodi e cattive pratiche\".",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b6344648-2965-42bf-80ae-eaef54738800",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "99f59025-d653-4f2f-96e2-d9212844b345",
+        "text": "Nyse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bd3a623c-fe22-4467-992f-3efcb08adea1",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "86273dbc-7b3b-46e0-a282-2c793c5cd18e",
+        "text": "S & P 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "11a495f8-47fb-4809-88d8-3bc05ad32ea2",
+    "text": "FINRA fornisce uno strumento di brokerCheck online che consente di condurre un controllo in background su un <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06a88449-438d-447c-bcf9-bca451f148bc",
+        "text": "storia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cacf986c-44c0-4c61-ae4f-dd013d955e8b",
+        "text": "relazioni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e77ad0c2-f2ba-465d-956d-b3b89bbd9bd1",
+        "text": "broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1bf6d914-b835-43de-86ff-165e7da0d1f8",
+    "text": "Cosa amministra la FINRA per i professionisti dei titoli?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "90dcde54-aeec-41cc-bc6c-3945076c0dbc",
+        "text": "Farmaco",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d967c868-d16e-404b-9dee-342b1d84510e",
+        "text": "Fondi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cdcf0abc-5596-40d6-95a5-376e7fd02dff",
+        "text": "giustizia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9a95ec22-a213-4681-b11a-0f844440ef38",
+        "text": "Test di qualificazione",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "21bd15cd-0f3c-4283-9477-1fc92b840183",
+    "text": "In quale autorità di autoregolamentazione per i broker-dealer devono registrarsi?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c56e9fc-6661-4157-a98a-8c2bb2ecea80",
+        "text": "S & P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_21bd15cd-0f3c-4283-9477-1fc92b840183_1c56e9fc-6661-4157-a98a-8c2bb2ecea80.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ba84ac25-8ad8-4889-b985-85664936b4df",
+        "text": "Nyse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_21bd15cd-0f3c-4283-9477-1fc92b840183_ba84ac25-8ad8-4889-b985-85664936b4df.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9f4a5b17-939d-4cf7-8c6b-c6de306f676c",
+        "text": "Finra",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_21bd15cd-0f3c-4283-9477-1fc92b840183_9f4a5b17-939d-4cf7-8c6b-c6de306f676c.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "987621c1-2a90-4327-bdbe-f4e04866758c",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_21bd15cd-0f3c-4283-9477-1fc92b840183_987621c1-2a90-4327-bdbe-f4e04866758c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "299c4610-f127-44b9-b267-2984f9c6d13a",
+    "text": "FINRA gestisce anche i test di qualificazione dei professionisti dei titoli.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_299c4610-f127-44b9-b267-2984f9c6d13a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "11ceb831-089f-42aa-a0ae-ce5cd185cfc2",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "79a90eee-0f93-4f58-b1de-1c660d6c3414",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2d28aa67-3c29-493e-a521-753bb2624e95",
+    "text": "Qual è lo scopo della FINRA nel fornire risorse come BrokerCheck agli investitori?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9984ec59-3a71-4927-8a45-6c83997fe2eb",
+        "text": "Per caricarli",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d5108cb1-be49-4cd5-9a01-dbcff0ff53e9",
+        "text": "Per testarli",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4a4e4b3f-46e5-4cf7-9d3f-48fbacbf877f",
+        "text": "Per proteggerli",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "48489f56-953b-46b5-9726-455d07606dcc",
+        "text": "Per frodare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4f7e32fc-5a3f-4a5b-b48a-062a273505ea",
+    "text": "La missione dichiarata di <label>0</label> è \"salvaguardare il pubblico degli investimenti contro le pratiche <label>1</label> e <label>2</label>\".",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "26e6123d-0701-46fc-b9cb-2c0493b741b2",
+        "text": "Bene",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bee1a652-5946-4ba2-ab10-656f93b5f3f5",
+        "text": "Mercato azionario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "487c5f8a-b25c-4ea5-98b2-401ba2ab7b42",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "60889f9c-7086-4a6f-a65c-718e01953f3e",
+        "text": "frode",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7fd8a063-63fd-440f-b660-dcff986862a7",
+        "text": "cattiva",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "5b0e8950-434a-436a-b434-8f0d5a28db4c",
+    "text": "I broker devono registrarsi presso l'Autorità di regolamentazione del settore finanziario (FINRA), l'autorità di autoregolamentazione per i broker-dealer.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_5b0e8950-434a-436a-b434-8f0d5a28db4c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6c72e4a0-97f9-4042-9cd4-ad531633b79c",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "50cf9f97-8fb2-4d4f-b884-6ab898e082de",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "61137e6b-17c2-4e9e-afeb-2e67d6d40a54",
+    "text": "Cosa puoi trovare in BrokerCheck?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c42eaaf1-76dc-4c02-8dad-3030d7ec3fce",
+        "text": "Certificazioni del broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5c3f7365-cbd2-40ae-9d5e-8371644af975",
+        "text": "Pagine di social media",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "dd0b1631-ba13-4223-801f-44fb517846ae",
+        "text": "Animali domestici",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a5c5436d-1fa9-4966-8da0-1cb101c15e93",
+        "text": "Nomi dei genitori",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "613d5a04-3fda-41e4-8516-7d49d96933e7",
+    "text": "<label>0</label> amministra anche la qualificazione dei professionisti dei titoli <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "08351301-3abe-4c4e-8a31-c1b6958ec80e",
+        "text": "lavoro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b498dd82-1ba4-4bc3-97e7-dcd659c3eaa0",
+        "text": "Broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d9c8dd1e-ab04-4ef4-be14-8ed9ab552cab",
+        "text": "Nyse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f1d4194b-8143-4daa-b306-49bc49177d53",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "43104e92-1bc8-499a-ab70-0e113544e221",
+        "text": "Test",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "aed1ac35-1ac2-40eb-9117-9a6f2d3e1288",
+    "text": "La missione dichiarata della FINRA è \"salvaguardare il pubblico degli investimenti contro frodi e cattive pratiche\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_aed1ac35-1ac2-40eb-9117-9a6f2d3e1288.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80e2587c-e8fc-4abc-834a-cd5106686f40",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e5fb9619-be3e-441e-9f9b-71986482e0d3",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b7b53a34-43e4-4808-bf1c-cb522ef728bf",
+    "text": "FINRA fornisce risorse per proteggere gli investitori, come BrokerCheck.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_b7b53a34-43e4-4808-bf1c-cb522ef728bf.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b00c2531-e37e-4bd9-afa8-04e3aa7db1e2",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8f263ac2-b9b6-4969-acc7-15cc0453ec10",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c16813d7-3a2b-463d-9d37-c966db4a97aa",
+    "text": "Cosa puoi trovare in BrokerCheck?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bde56516-450b-4870-97e8-2257b9595f3a",
+        "text": "Certificazioni del broker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_c16813d7-3a2b-463d-9d37-c966db4a97aa_bde56516-450b-4870-97e8-2257b9595f3a.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "15cb8d2e-a670-4f92-97b1-351166fdb18e",
+        "text": "Nomi dei genitori",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_c16813d7-3a2b-463d-9d37-c966db4a97aa_15cb8d2e-a670-4f92-97b1-351166fdb18e.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6d443724-b36f-4acc-b914-a95d6baa58ac",
+        "text": "Animali domestici",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_c16813d7-3a2b-463d-9d37-c966db4a97aa_6d443724-b36f-4acc-b914-a95d6baa58ac.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b95ec682-c817-42ca-9433-96b9fd1b94a7",
+        "text": "Pagine di social media",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_b33ed838-3f94-4d20-ba4c-93e5951e7dec_c16813d7-3a2b-463d-9d37-c966db4a97aa_b95ec682-c817-42ca-9433-96b9fd1b94a7.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f64655bc-385f-4565-870e-9d9ce6c07b82",
+    "text": "I broker devono <label>0</label> con la regolamentazione del settore finanziario <label>1</label> (FINRA), l'autorità di autoregolamentazione per i broker-dealer.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aecfcd1a-da18-4a1c-be60-761e2647e544",
+        "text": "Incontrare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "85822790-b107-46f3-aa57-288cb66f1c10",
+        "text": "Organizzazioni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "97f6a53f-8978-4a94-8fbf-52508735c645",
+        "text": "Registrati",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "74511e10-8ee0-454b-86a0-884b89b8296c",
+        "text": "Autorità",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

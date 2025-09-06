@@ -1,0 +1,548 @@
+[
+  {
+    "id": "0586a9b5-912b-4708-b0db-00c221e5a77d",
+    "text": "Selecteer een voorraadtype",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1df351cf-93b0-4aec-86b1-2b49dcc3e09a",
+        "text": "contant geld",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_0586a9b5-912b-4708-b0db-00c221e5a77d_1df351cf-93b0-4aec-86b1-2b49dcc3e09a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "54f131ae-9700-4633-b286-fac14ca4db7c",
+        "text": "Stock/Share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_0586a9b5-912b-4708-b0db-00c221e5a77d_54f131ae-9700-4633-b286-fac14ca4db7c.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "0d9af9c8-1346-43e6-bc95-89b2b6c61149",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_0586a9b5-912b-4708-b0db-00c221e5a77d_0d9af9c8-1346-43e6-bc95-89b2b6c61149.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8e548350-5634-44ed-a211-84ea9b1fc861",
+        "text": "crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_0586a9b5-912b-4708-b0db-00c221e5a77d_8e548350-5634-44ed-a211-84ea9b1fc861.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "08e7e28c-f8c2-4702-b6cb-029e4029872b",
+    "text": "Preferred Stock heeft meestal weinig aan ... stemrechten",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7e33d202-2ae8-49d4-b56b-ce093ac845b9",
+        "text": "Geheel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7837390f-ec3d-4c06-b430-cd337c734597",
+        "text": "oneindig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d41fb344-12b2-4e0b-8310-92841fa47a48",
+        "text": "onbeperkt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7c45c778-a4d6-4d16-94f9-343d45f5a14b",
+        "text": "Nee",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2ade51d2-5e15-4721-aac7-554daa3c19f6",
+    "text": "Er zijn twee hoofdtypen voorraad: gemeenschappelijk en voorkeur.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_2ade51d2-5e15-4721-aac7-554daa3c19f6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "02e6793b-1b71-4138-b3b7-dd5f99647406",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a7f69628-ba64-4436-bf3b-74e58208bd65",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4021056d-6daa-4f0e-82db-68f5d8b98a16",
+    "text": "Selecteer een voorraadtype",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "58407257-fad8-46b6-99e9-7b8faba0d387",
+        "text": "crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_4021056d-6daa-4f0e-82db-68f5d8b98a16_58407257-fad8-46b6-99e9-7b8faba0d387.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fedd249c-244e-4586-bc32-9a4f9eb0c959",
+        "text": "vastgoed",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_4021056d-6daa-4f0e-82db-68f5d8b98a16_fedd249c-244e-4586-bc32-9a4f9eb0c959.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d048edf6-6e5e-406f-ae5f-96ba3c0a8c34",
+        "text": "Stock/Share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_4021056d-6daa-4f0e-82db-68f5d8b98a16_d048edf6-6e5e-406f-ae5f-96ba3c0a8c34.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3fc06a90-e1e9-4721-95e3-8ee13c0b9814",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_4021056d-6daa-4f0e-82db-68f5d8b98a16_3fc06a90-e1e9-4721-95e3-8ee13c0b9814.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4beca9a0-ab92-41b2-8b5c-53d35298e703",
+    "text": "<label>0</label> -aandelen worden ook preferente aandelen genoemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0bd9cfdb-62d9-4c86-b586-37834e72cc28",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e6ef5880-3bf7-47b5-9a96-69c4f9a89f9c",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7588fd3e-d3ca-4043-8b1a-0847ec2394ee",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b976d3b8-3c04-4729-b339-e9798a9c2dbb",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5ace5c96-7766-4f68-b12b-d5a0beefa28a",
+    "text": "Preferred Stock heeft meestal weinig tot geen stemrechten",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_5ace5c96-7766-4f68-b12b-d5a0beefa28a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0783cda1-0dae-417a-8abd-9c0ce69f380b",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e61a22a4-3804-4488-a4bc-af6502af6aff",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5f4b61c0-eca1-4338-94f4-e1dd65ace443",
+    "text": "Selecteer een voorraadtype",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c756fa3d-a773-4d97-abfb-356bf5adf70b",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_5f4b61c0-eca1-4338-94f4-e1dd65ace443_c756fa3d-a773-4d97-abfb-356bf5adf70b.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "88ec2c95-575a-4839-88a7-8b74b90b4892",
+        "text": "olie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_5f4b61c0-eca1-4338-94f4-e1dd65ace443_88ec2c95-575a-4839-88a7-8b74b90b4892.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "92cad5c2-90c4-43b5-b69f-12b8ccc74377",
+        "text": "contant geld",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_5f4b61c0-eca1-4338-94f4-e1dd65ace443_92cad5c2-90c4-43b5-b69f-12b8ccc74377.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7d621272-07fa-4acd-ad92-75ee7c7e1897",
+        "text": "Stock/Share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_5f4b61c0-eca1-4338-94f4-e1dd65ace443_7d621272-07fa-4acd-ad92-75ee7c7e1897.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "94b3c9c9-87d6-4094-b866-d5fd99b0fe60",
+    "text": "Voorkeursaandelen worden ook preferente aandelen genoemd.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_e605a402-4dbb-4f27-a1fb-9cf55e3b88f9_94b3c9c9-87d6-4094-b866-d5fd99b0fe60.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "28d2ec73-21c9-4cd5-805e-706455a4a060",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2262c9b2-cde5-4247-8fb8-4067b1d24337",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "97e86288-393e-4857-bad2-0a7ca8532041",
+    "text": "Er zijn twee hoofdtypen voorraad: <label>0</label> en voorkeur.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5b065b2-a8ed-45b7-a645-64e96a1d23ac",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ee58b65c-c78f-4590-b0fb-e994522ae4fa",
+        "text": "voorkeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "71ef5cf9-c08b-4242-b03a-f7fb900c0b34",
+        "text": "geavanceerd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "969c734e-4d4b-42d2-b350-52d12cd2a6b1",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c2a8292e-9e08-4ee1-92e8-ac58ac56f2c7",
+    "text": "Voorkeursaandelen worden ook Lll000 -aandelen genoemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "121eee24-0cbb-4c46-8f3b-29a454dffd31",
+        "text": "waarde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d17cc5ab-f2b7-4981-b017-2b0e34ecdbf7",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa979067-1f67-4221-b406-c222b85d5994",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b0a16d18-9681-4d41-b81a-c6e8325d64b7",
+        "text": "voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ccf8e26c-2316-44bd-a3c4-dece33b41e1e",
+    "text": "<label>0</label> -aandelen worden ook voorkeur <label>1</label> genoemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fc21a914-15af-4a8f-a031-693bbf718cba",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "493ba388-794b-4c4b-b353-7e59d7f1b1f5",
+        "text": "waarde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "da8bc362-3710-4ff4-8476-58b9eb6b3799",
+        "text": "normaal",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e3b2517c-e837-4859-be9f-fb1f88c3d9c0",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7a73a78a-f142-4bf4-884e-dfc02127c309",
+        "text": "aandelen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d357f1ae-3abd-424a-ae7b-417a4d1a6cc3",
+    "text": "Er zijn twee hoofdtypen voorraad: Common en <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "902d1ede-e918-41d2-8374-4555d9d58f66",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "93de0473-89fb-422d-9575-16ebdc314bad",
+        "text": "geavanceerd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8e433047-4e4c-43fe-acea-8b430a1db649",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "434ff760-f223-4751-8e0a-75ceb612f814",
+        "text": "voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f8ed67e3-ece6-44d9-a231-7bc303f1a35e",
+    "text": "<label>0</label> -aandelen worden meestal geleverd met weinig tot geen stemrechten",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92aa5e02-1c07-4411-82d4-410452ef7e4f",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f0fd82c8-2f32-4503-9931-2349054ff001",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4e03f3eb-f88e-41ce-8939-e6fbaa648dc5",
+        "text": "Gewoon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "16470e99-90f2-4d63-a369-0870d5ac0cc9",
+        "text": "Voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fb19ccf5-ca44-4bc4-ba1f-1629264e0b56",
+    "text": "Er zijn twee hoofdtypen voorraad: <label>0</label> en <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "069b4385-7362-4677-8d6a-cee7fbdaaf55",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bd04eaf3-0d4b-4f63-beda-cb45ebc28559",
+        "text": "eenvoudig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5b774725-f785-4448-999a-c9acfcedb33e",
+        "text": "Geavanceerd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2ef38eaa-2965-42b8-9959-6f7128421096",
+        "text": "gewoon",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "421c0501-056f-4f55-9de0-221ffac21966",
+        "text": "voorkeur",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

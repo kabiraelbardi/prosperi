@@ -1,0 +1,583 @@
+[
+  {
+    "id": "0c403b30-8910-49d5-af58-133ce8884db7",
+    "text": "Investorer bruker indekser for å vurdere ytelsen til et gitt marked.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_0c403b30-8910-49d5-af58-133ce8884db7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6e16183-c8f2-410b-b4bb-d4bcd80c8eb8",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "56882cbb-a271-4927-b988-22c0eda1ee1d",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "116a0806-5d8a-41ef-a4cc-37fd173a1289",
+    "text": "En markedsindeks kan spore ytelsen til enkeltindustri, region eller markedet som helhet.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_116a0806-5d8a-41ef-a4cc-37fd173a1289.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "379bd207-28dd-464e-9daf-6c6ea4d574aa",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bf31bfcc-bf91-4096-a234-e21cb5325426",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "16e29bb2-9514-495b-8dd8-068d9548fa10",
+    "text": "Investorer bruker <label>0</label> for å vurdere resultatene til et gitt marked.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1de81b20-feb3-4a21-8270-a80044a1b94e",
+        "text": "kaffe",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "82e2b7c2-aa31-4a7f-b49e-7cbb93d1f776",
+        "text": "vær",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ed8f12d4-c913-4647-803e-57a3f20f08fd",
+        "text": "kort",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ccaf8ae1-5bd2-4268-82f4-56f7b06073d8",
+        "text": "flaks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "88d56623-014a-443d-ad9a-ddb6b4038cce",
+        "text": "indekser",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1ee2ff69-40cf-4797-b7ac-dfe3b767571d",
+    "text": "Investorer bruker indekser for å vurdere <label>0</label> i et gitt marked.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "615bc52c-2a88-4fa2-b667-4c9ffa5ac334",
+        "text": "opprinnelse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1ff22212-0a0c-4e02-9fca-a7626d4c5d05",
+        "text": "humør",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "252d2dff-a026-459e-84d0-e9948cee8d3a",
+        "text": "farge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a8d633d9-232d-4681-b04d-a6e0119ab5b0",
+        "text": "Navn",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0decac3a-ae4d-4f7e-baa6-dfaaadaa2250",
+        "text": "opptreden",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "217b04ea-a234-49ea-999c-51f4936fd2a8",
+    "text": "Velg en markedsindeks",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d4b53447-d701-4c4f-8276-875a538d2a53",
+        "text": "olje",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_217b04ea-a234-49ea-999c-51f4936fd2a8_d4b53447-d701-4c4f-8276-875a538d2a53.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "693561e3-ee6f-4d44-89c6-29f3839ecdcc",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_217b04ea-a234-49ea-999c-51f4936fd2a8_693561e3-ee6f-4d44-89c6-29f3839ecdcc.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d3a6e54e-c70d-424e-b005-454a516243a5",
+        "text": "eiendom",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_217b04ea-a234-49ea-999c-51f4936fd2a8_d3a6e54e-c70d-424e-b005-454a516243a5.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "21a60b51-d5e3-472b-a0dd-16adffcc8378",
+        "text": "gull",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_217b04ea-a234-49ea-999c-51f4936fd2a8_21a60b51-d5e3-472b-a0dd-16adffcc8378.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2ee5a05e-8907-4ea6-867a-09950e2acedd",
+    "text": "En markedsindeks er en gruppe aksjer, obligasjoner eller andre investeringer.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_2ee5a05e-8907-4ea6-867a-09950e2acedd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "786e9ecb-9ba3-43bd-bfe6-f744344eb9c4",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "649b6e56-6010-4685-9ec8-ad1b22a0bbe8",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2f8b5b83-1691-4aa7-8cab-f2f49875f63c",
+    "text": "Investorer bruker <label>0</label> for å vurdere <label>1</label> i et gitt marked.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "82b72ef3-2ed0-44de-9120-0f0fd3c6a8e1",
+        "text": "opprinnelse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5d433822-8493-42ed-beef-bed8495548fa",
+        "text": "kort",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f95a4a4c-5f4d-4632-a5aa-4a2c361ecb8c",
+        "text": "flaks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cbb751bd-60a1-4898-9417-7ce1de6419c7",
+        "text": "humør",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1f22b3d0-44df-4b5f-8117-022b3520f058",
+        "text": "indekser",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ed9e6017-2359-459b-a90e-fad424d5aa43",
+        "text": "opptreden",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4167266e-0422-4101-bc6d-229b2f1dc95b",
+    "text": "Hva kan spore ytelsen til en enkelt industri, region eller marked som helhet?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d19d475e-e83b-4e7a-804f-a58ac76a2c19",
+        "text": "Markedsindeks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "766b9fe6-06ce-4753-82b7-fa0d6e17fc3a",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "308701e8-10af-4f66-b9c3-1acf494b196b",
+        "text": "termometer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4a7cd81f-c53b-4c31-9463-10505ec5ae77",
+        "text": "kort",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4613f75e-e099-4c1c-9f69-e7c46c558577",
+    "text": "A Market <label>0</label> er en gruppeaksjer, obligasjoner eller andre investeringer.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cc659aed-30ae-4688-af60-f14e8610d832",
+        "text": "knytte bånd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8f58ccf3-9321-4e21-9bf1-9b6f3422382f",
+        "text": "klima",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3f1056bd-dc2a-4d7d-ba01-799188cf6f47",
+        "text": "humør",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "67d9a296-55a4-4aeb-b359-f3eced6f2f94",
+        "text": "strategi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "94990ff6-98c7-433f-8a5e-e1802801e7bd",
+        "text": "indeks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5822576a-74c6-4279-b7db-b65f3415548d",
+    "text": "En markedsindeks er en <label>0</label> av aksjer, obligasjoner eller andre investeringer.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "20e839d0-8771-4a0a-899f-fc3b794eb933",
+        "text": "pris",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aaa572ac-bc5c-4eee-811f-022567a2e3be",
+        "text": "prognoser",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7652de50-9b26-40e8-aaae-b709400384e0",
+        "text": "navn",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd064b74-80ba-4559-82f9-b8737992040c",
+        "text": "opptreden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1ace56f8-fcfa-4114-a9af-70eb7463d650",
+        "text": "gruppe",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9b79b655-0f6d-4ac8-acff-f3c3b9f43eeb",
+    "text": "Velg en markedsindeks",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c32c5422-34f9-46f8-9d81-a2810a74d25d",
+        "text": "gull",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_9b79b655-0f6d-4ac8-acff-f3c3b9f43eeb_c32c5422-34f9-46f8-9d81-a2810a74d25d.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c114d276-9685-4ac1-a75b-0a2fdc71930a",
+        "text": "olje",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_9b79b655-0f6d-4ac8-acff-f3c3b9f43eeb_c114d276-9685-4ac1-a75b-0a2fdc71930a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6af8ce6e-60dd-4787-b412-e3a2f6f59c50",
+        "text": "krypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_9b79b655-0f6d-4ac8-acff-f3c3b9f43eeb_6af8ce6e-60dd-4787-b412-e3a2f6f59c50.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "944ea260-b9c1-4223-9716-abe8d336aac1",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_9b79b655-0f6d-4ac8-acff-f3c3b9f43eeb_944ea260-b9c1-4223-9716-abe8d336aac1.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a8047477-a5b8-4c13-a2f3-af58d171dafa",
+    "text": "Velg en markedsindeks",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1d5986e8-92f0-4b5e-81c8-efe435f59dcc",
+        "text": "gull",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_a8047477-a5b8-4c13-a2f3-af58d171dafa_1d5986e8-92f0-4b5e-81c8-efe435f59dcc.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "edb70aa2-3b28-4fa4-8efe-1c953a92410e",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_a8047477-a5b8-4c13-a2f3-af58d171dafa_edb70aa2-3b28-4fa4-8efe-1c953a92410e.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2cf7300a-433a-4e86-a0da-1fa87ef32d71",
+        "text": "eiendom",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_a8047477-a5b8-4c13-a2f3-af58d171dafa_2cf7300a-433a-4e86-a0da-1fa87ef32d71.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8129fbb6-0d1a-462a-b8b5-74cb29175b5a",
+        "text": "sukker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b8c728e8-5003-45a3-b525-6415084d4433_a8047477-a5b8-4c13-a2f3-af58d171dafa_8129fbb6-0d1a-462a-b8b5-74cb29175b5a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "af504535-24ac-4f0b-ad84-b184193878c3",
+    "text": "En <label>0</label> kan spore ytelse av enkeltindustri, region eller markedet som helhet.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f9e4be52-a2ab-4f5b-855f-3c729e892b49",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "25e84937-d349-4a1d-88d6-54c22a942455",
+        "text": "kort",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "845f209d-e8ad-465d-b7d9-8e81589b48d5",
+        "text": "penger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1c28d6cd-be7d-4667-a61b-0128496cee4c",
+        "text": "termometer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0b114878-6db8-4a51-8463-d023ff7c1a2a",
+        "text": "Markedsindeks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e9be86de-d14e-46ab-b5c2-93bd97747a1d",
+    "text": "Hva er betegnelsen for en gruppe aksjer, obligasjoner eller andre investeringer?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e6d537e3-838c-408e-82d4-d71340af5b49",
+        "text": "Markedsindeks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ddc7ff0f-29d1-4803-96ee-3b05f8d03380",
+        "text": "penger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fd91f886-199d-400c-88bd-bed595404fe6",
+        "text": "lager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e7404c56-77c4-4acc-a461-f63172bb89e5",
+        "text": "gull",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,507 @@
+[
+  {
+    "id": "0f65d825-fd42-4910-b418-49ec243625d0",
+    "text": "What do you need to consider before opening a brokerage account?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a74b5e6e-c6f1-48ad-a152-b83b9d3d4ff6",
+        "text": "Your experience",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9dd18a1f-c41d-447f-a6ba-6d27ef182270",
+        "text": "Your family",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8da304ca-2849-4e3a-818a-56a94d367050",
+        "text": "Your investment style and goals",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "cf465dde-58c4-4bf0-a530-154d6f849081",
+        "text": "Your education",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "11786a22-ab61-4a28-8eb9-a4a3266c0821",
+    "text": "What do you have to do after you to borrow money from the broker in order to purchase securities in margin accounts?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4443284b-7378-4c44-81e9-7daacddf3aea",
+        "text": "Block him",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_11786a22-ab61-4a28-8eb9-a4a3266c0821_4443284b-7378-4c44-81e9-7daacddf3aea.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "25d030e7-1c0e-414f-b15b-416e021e9c4f",
+        "text": "Pay interest",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_11786a22-ab61-4a28-8eb9-a4a3266c0821_25d030e7-1c0e-414f-b15b-416e021e9c4f.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "1fc50da3-0fbf-4ce5-89c1-b10b4a3855f0",
+        "text": "Run away",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_11786a22-ab61-4a28-8eb9-a4a3266c0821_1fc50da3-0fbf-4ce5-89c1-b10b4a3855f0.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c0d445d0-1cb7-480c-a372-1a67c88fb04a",
+        "text": "Pray for him",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_11786a22-ab61-4a28-8eb9-a4a3266c0821_c0d445d0-1cb7-480c-a372-1a67c88fb04a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "60daec50-2519-416f-957d-113a3cd7059b",
+    "text": "Cash accounts are funded with cash transferred to the brokerage.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_60daec50-2519-416f-957d-113a3cd7059b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4cd1b5f3-d86c-4c4c-9640-c9d7a096e27c",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9d50eda5-cd41-4ba8-b5d0-24e9ad84a9a2",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "697bd5b5-ce21-4fb7-bcef-5a3a71aa8546",
+    "text": "What type of account is best to stick with at first if you are new to investing?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6a74687-2c03-47dd-a307-667614572170",
+        "text": "Margin account",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_697bd5b5-ce21-4fb7-bcef-5a3a71aa8546_a6a74687-2c03-47dd-a307-667614572170.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "46344fc7-6765-45f3-bad0-38359d61df39",
+        "text": "Cash account",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_697bd5b5-ce21-4fb7-bcef-5a3a71aa8546_46344fc7-6765-45f3-bad0-38359d61df39.svg",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a666be19-2ba2-4755-803c-4971c5a3811d",
+    "text": "If you are new to investing, it's best to stick with a <label>0</label> account at first.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d50f362d-8615-4aca-b6d7-f68859332d00",
+        "text": "used",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "76566bbc-3346-4b85-9592-77fb4e082312",
+        "text": "margin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c151d5e-e5ff-498a-a4af-d45790cf0937",
+        "text": "cash",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bf3d8c31-d938-47db-826c-a7d34654d1e5",
+    "text": "There is no limit to the <label>0</label> of non-retirement <label>1</label> accounts you are allowed to have.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3ef2177c-855c-498a-9c8e-87df139cc0c8",
+        "text": "bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "37ade542-1d96-4ce6-88c7-7782dc431814",
+        "text": "pricing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8dea4756-1c74-453e-a380-114382d34b8a",
+        "text": "savings",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1b34041d-4643-4134-96af-ef471a7ff3d3",
+        "text": "number",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "230adbfb-d369-41df-9e87-bf047955ce13",
+        "text": "brokerage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c2f4b7ea-f2d9-41aa-a446-81e193283eb4",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4567c1e1-526c-4735-b849-543328b070c5",
+        "text": "Margin account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7e7f9e12-551d-4a6e-b58a-c2921227b012",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_c2f4b7ea-f2d9-41aa-a446-81e193283eb4_4567c1e1-526c-4735-b849-543328b070c5.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d1252cec-e68e-4111-b14d-13adaf9c9aa7",
+        "text": "Cash account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "39c7936b-115f-4f3f-b654-ac9f11d2830a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_c2f4b7ea-f2d9-41aa-a446-81e193283eb4_d1252cec-e68e-4111-b14d-13adaf9c9aa7.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "e37f3f8a-70f6-4c1b-829e-762336fc319c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_c2f4b7ea-f2d9-41aa-a446-81e193283eb4_71e8668f-0353-4cb1-bcd5-c74b283dd400.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "71e8668f-0353-4cb1-bcd5-c74b283dd400",
+        "text": "Broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5d7c1baf-9eca-47f0-ad1d-118c81b56d61",
+        "text": "Bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "be0fae99-2397-4da4-83c2-a45230718885",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_c2f4b7ea-f2d9-41aa-a446-81e193283eb4_2d446c42-38ef-473a-8823-5615f1247c1a.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "2d446c42-38ef-473a-8823-5615f1247c1a",
+        "text": "Paying interest",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "9892064b-cc89-42c0-8987-9931335755f4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_c2f4b7ea-f2d9-41aa-a446-81e193283eb4_5d7c1baf-9eca-47f0-ad1d-118c81b56d61.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "d68407c5-1a6d-41a8-af62-a192bf4de11c",
+    "text": "You need to consider your <label>0</label> style and goals before opening a <label>1</label> account.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "69f6978e-15be-4d09-a263-948d32300466",
+        "text": "savings",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2607fc7b-9664-4f48-a825-8a0d14f02e7f",
+        "text": "life",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a978b2f2-3091-44ab-94b0-82f0ade384ee",
+        "text": "investment",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ae4beddc-6514-49c0-9efd-346e84823ba2",
+        "text": "brokerage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d6a1667d-6830-4604-a089-e8d2f0169874",
+    "text": "There is no limit to the number of non-retirement brokerage accounts you are allowed to have.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_d6a1667d-6830-4604-a089-e8d2f0169874.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aa53cca9-4965-48a3-9ef9-ff816767c271",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0b337608-2ae6-44e4-9618-c0151604c6c6",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "dab79ba2-4ebc-447c-b826-bab62e6bb60a",
+    "text": "What is usually a quick and easy process that will only take a few minutes?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2ea6e9e8-47d2-4ee2-bcd0-aabe4aee89fc",
+        "text": "Learning how to drive",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7c18a00a-7ea9-4b95-9d8b-d5b849892035",
+        "text": "Opening a brokerage account",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "31892aa0-fcd4-4de0-b4b0-41abc567ffa8",
+        "text": "Getting a degree",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e072ceaa-275d-4426-84c0-7c14481bcecd",
+        "text": "Birthing a child",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ebe4d5de-3aac-4f34-80b1-10f7d8e4620d",
+    "text": "What type of brokerage account allows investors to do things like selling short and buying on margin?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "11323b76-e960-4865-a439-eb00b6fff438",
+        "text": "Bank account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "97ca6b42-8cd2-44bd-8c04-5948b32bcadc",
+        "text": "Margin account",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "42e289a9-359f-4a69-803b-9d3f580363f6",
+        "text": "Cash account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e91d3e49-37cd-457c-a55f-d98070a339d6",
+        "text": "Savings account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f3b1a191-77a8-4e57-a34a-d3ad116d5df6",
+    "text": "Opening a brokerage account is usually a quick and easy process that will only take a few minutes.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_f3b1a191-77a8-4e57-a34a-d3ad116d5df6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9ed42d9f-bfcf-4c61-aea7-3d9f168649b4",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3fe9753b-5f19-4135-aa37-5ce0531f09a5",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fdf443d5-7dd9-4771-a702-c7e25d613fe3",
+    "text": "In a cash account, the broker takes on the role of a lender, and the borrowed money enables more complex trades.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_96132f83-7dde-42ec-bb54-47b8865e06fc_fdf443d5-7dd9-4771-a702-c7e25d613fe3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "108ab7d6-61d9-4908-beb2-cc3194f0b73a",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "73fe1ebb-61f3-439f-bc97-90d72abd335c",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

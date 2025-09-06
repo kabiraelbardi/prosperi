@@ -1,0 +1,445 @@
+[
+  {
+    "id": "07eeacaf-b7b3-4cda-aa28-3819d70fb796",
+    "text": "Kauf von Unternehmen, die einen Teil ihres Gewinns an den Aktionär zahlen, investieren <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f14e011f-7e7c-4d82-be4e-94d5c0a0ecc5",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "804a4ca5-e265-458c-a382-445f7c0403d7",
+        "text": "Handel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "84c39a69-a7c5-4588-b48a-85d9b714a5e5",
+        "text": "Wert",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9b9918d6-f9a3-4bd2-b9c4-fb0969e948fb",
+        "text": "Dividende",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1480c4b6-a375-451c-9b95-68cd5bc1b174",
+    "text": "Active Investing beinhaltet ein erhöhtes Risikoniveau?",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_1480c4b6-a375-451c-9b95-68cd5bc1b174.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c94dceb6-930d-4db1-b52b-358da945f9e4",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6083cfa1-51f3-442d-95fa-95225731137f",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1d562da7-f055-42d6-9990-cf411cebc514",
+    "text": "Welche Strategie werden Sie anwenden, wenn Sie kleine Preisbewegungen nutzen möchten?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f83cb842-5245-4542-9a61-c30b609c73b1",
+        "text": "Investieren",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_1d562da7-f055-42d6-9990-cf411cebc514_f83cb842-5245-4542-9a61-c30b609c73b1.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2c25e07c-d417-47d0-b962-780003bb95db",
+        "text": "Wert",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_1d562da7-f055-42d6-9990-cf411cebc514_2c25e07c-d417-47d0-b962-780003bb95db.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a0e1722c-85ea-49f0-8ba9-1028c043500e",
+        "text": "Handel",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_1d562da7-f055-42d6-9990-cf411cebc514_a0e1722c-85ea-49f0-8ba9-1028c043500e.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c5c9f395-fdc5-43f8-b395-5585cdc80022",
+        "text": "Wachstum",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_1d562da7-f055-42d6-9990-cf411cebc514_c5c9f395-fdc5-43f8-b395-5585cdc80022.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "32d4b080-26cb-4da3-9cc5-46c305377206",
+    "text": "Wenn Sie eine Aktie suchen, von der Sie glauben, dass sie unterbewertet ist.Sie sind ein <label>0</label> -Investor.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e2d17624-0894-4008-9df6-e4f26179a87f",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "30dc475e-22d3-42b7-8e99-38962413ed1a",
+        "text": "Aktiv",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a3c75f3a-25ab-47ab-b85c-ab3a1dd923f0",
+        "text": "Wert",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "354e5b8d-d998-45fd-80e1-8443482d1905",
+    "text": "Kauf von Unternehmen mit <label>0</label> -Wachstumspotenzial ist <label>1</label> -Investition.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5508389f-23cf-41df-8f87-d8c5f8f8225f",
+        "text": "Niedrig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5454b447-4bd1-401b-b778-f88b5370b775",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "94e4cfcd-4a31-47c9-b3eb-2d960f1f5176",
+        "text": "Begrenzt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c470e73f-b787-4303-b582-6da8603548f8",
+        "text": "Hoch",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "13c61977-af1a-485f-8257-318d6376a220",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "42ddc6b0-1d8d-4665-a7e2-6bdb4ee8fd98",
+    "text": "Sie suchen nach Aktien, die ein starkes Aufwärtspotenzial haben.Ihre Strategie ist <label>0</label> Investing.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a595fb0d-4a63-4893-9e0c-f7ee8b2d000c",
+        "text": "Wert",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5dd3a71b-1609-441d-8590-15b1da2a41fc",
+        "text": "Aktiv",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f3e5bd88-702f-4db2-bd3c-555a1669b83c",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4362ee5c-2a5d-4781-9fc3-790af6006538",
+    "text": "Wert Investoren halten ihre Vermögenswerte in der Regel langfristig.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_081b4939-4830-44cc-a0ab-29b75b25366b_4362ee5c-2a5d-4781-9fc3-790af6006538.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8d3b4ec6-8cf5-41e6-a332-ab5ccbf2f6c5",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2093c00f-29a0-4b50-911b-44ec2ad00b94",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "60d71b86-a6b6-4cea-9beb-75fdd6b1a473",
+    "text": "Die <label>0</label>-Investitionsstrategie erfordert kein tägliches Portfoliomanagement.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a81cda16-e4b7-4f8a-a118-24cfa89717ec",
+        "text": "Handel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "add535a5-881a-4877-8f9b-8a896b5395bc",
+        "text": "Aktiv",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "19f99117-563f-4d69-ab74-3a2ebf1111a3",
+        "text": "Passiv",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "798fdc53-1020-4528-816d-860a5af288ea",
+    "text": "Das Ziel von <label>0</label> ist es, <label>1</label> -Schwankungen voll auszunutzen, um den Markt zu übertreffen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "54136cf0-14ee-4f2f-b1d6-c6587a0f28a1",
+        "text": "Markt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6fcbd480-3d42-4b14-8219-443d51448f4b",
+        "text": "Investieren",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b99e9643-f436-4069-a64a-c6bc9b6b3aad",
+        "text": "Handel",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e43fd3ea-f6a7-4360-b80a-9cb66d68454d",
+        "text": "Preis",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7c1513c7-2821-4b60-99c9-be478d79b833",
+    "text": "Ein Anleger sollte ein geeignetes <label>0</label> aus der Toleranz und Einkommenserwartungen von <label>1</label> auswählen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "39b2fa52-3727-49a3-8b84-2747ca7a377a",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aa27faca-b018-4b9c-8bb2-7e7c97242f34",
+        "text": "Preis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "791e37e4-ed9b-4c4d-96da-97b0c6b6e105",
+        "text": "Strategie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "cf0b22a9-c7e5-4751-a491-24b733529c05",
+        "text": "Risiko",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c82d51be-1d7f-4b5f-ba53-dea41a29cbfd",
+    "text": "<label>0</label> -Investitionen erfordert eine geringere Portfolio -Wartung als die <label>1</label> -Investition.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8931c535-74f4-4838-90b2-10a6008cc538",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4a9924f9-856c-4ce5-8671-a0847ae9ffbe",
+        "text": "Strategie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3e52b8e3-7a04-4e8b-99de-d93b129e050a",
+        "text": "Passiv",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6f48ef29-ff67-4ac1-9c2d-1673fc449897",
+        "text": "Aktiv",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ee230dcb-e384-4bf8-b6cb-4368dcb39aed",
+    "text": "Ein Einkommenspotential umfasst im Allgemeinen mehr <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "46136a19-6c8a-4056-8f89-6280bd6fe491",
+        "text": "Investition",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "31971a86-cf0c-4108-abce-a91cb3f2e477",
+        "text": "Geld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "be4fa7b3-b36e-4227-9a3f-1291c23fa7bd",
+        "text": "Risiko",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

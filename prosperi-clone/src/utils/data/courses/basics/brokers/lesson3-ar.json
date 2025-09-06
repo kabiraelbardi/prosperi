@@ -1,0 +1,582 @@
+[
+  {
+    "id": "034593e5-84d5-4173-81dd-2f2f3f30b6a4",
+    "text": "<label>0</label> هي المنظمة التي <label>1</label> الصناعة المالية على <label>2</label> نيابة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "729f3100-f06f-42e4-bd0f-e5b46e42f39d",
+        "text": "يشهد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "270b8e00-dd35-4a64-89eb-3d11c8c4d9df",
+        "text": "الشركة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd522648-4944-47be-a2c1-dbe03ee83d50",
+        "text": "الأمم المتحدة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "83f41b33-610c-4a63-86d4-d45bc48a0b63",
+        "text": "فيندرا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9adba70f-4a2e-43dc-823d-adbe54f3e682",
+        "text": "يشرف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "a420b4f8-67e0-4bb7-8939-924111409f13",
+        "text": "الحكومات",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "1b7ef337-bb4c-42b3-93ee-e0be14ec23d7",
+    "text": "الوسيط هو فرد أو شركة تنفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_374a17ac-fefa-40be-9ed5-3a1b8d5f52ce_1b7ef337-bb4c-42b3-93ee-e0be14ec23d7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "02fce0c7-e674-4de7-95f6-025aecfefb99",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6a9bcb3c-cdd3-424e-8a6c-01960855ed9b",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2bebe531-4c17-404e-9236-1ef12888d080",
+    "text": "<label>0</label> هو فرد أو شركة تنفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ecfa5097-45fd-4999-8161-a68d157f00c2",
+        "text": "سائق",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5e50ac7a-863e-4e12-93b2-acff3c24f17e",
+        "text": "مطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "48f7251a-dee8-41ac-a0a9-90813a09b05d",
+        "text": "طيار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1cea010b-eeb1-4a29-92e2-595cc60b424b",
+        "text": "وسيط",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6713ec8f-f34e-4a7f-8a78-0e9759f2ed2f",
+    "text": "الوسطاء تحت تنظيم ثانية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_374a17ac-fefa-40be-9ed5-3a1b8d5f52ce_6713ec8f-f34e-4a7f-8a78-0e9759f2ed2f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "19db26b8-6f1e-4d3e-81e1-94af1c7dc5a9",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "678017f4-3f8b-4b28-9852-da4c3f5b8064",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6a1c3014-24e8-4128-a8e3-97a9d9f33a0f",
+    "text": "الوسيط هو فرد أو ... ينفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "38b5c616-90fe-4741-ada5-1091c31cf631",
+        "text": "نبات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8819f2da-9cab-4cd5-8755-16a51f31cc74",
+        "text": "هدف",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1f05002d-3078-4771-b45c-eed517ad6b5c",
+        "text": "فردي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fe5816df-8157-434f-b7c9-682873b2b015",
+        "text": "حازم",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "72980b7e-1bb0-42d9-8b44-27f6327dce8a",
+    "text": "الوسطاء تحت تنظيم <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd9d21be-bbd8-42cd-b7e2-6c87078993f6",
+        "text": "الاتحاد الأوروبي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f7ab1a47-2527-4e84-b9a2-81797351fc56",
+        "text": "الأمم المتحدة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1689e2ad-2fcf-4e0a-85cb-d954bb0a1d30",
+        "text": "ناسا",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "919f8d13-76ab-41df-9694-26379c5de7bf",
+        "text": "ثانية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "74ab1457-8ac0-4df9-be40-102624797a3d",
+    "text": "SEC تعني لجنة الأوراق المالية والبورصة الأمريكية.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3aac67e7-f08e-4cc2-9fd9-7fd9c8b905e2",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3f18b23a-f8eb-497b-99c1-9dbfaa214d5e",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b332fae3-6e56-4120-903e-2746faf041f2",
+    "text": "يتقاضى بعض الوسطاء رسومًا لكل معاملة",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_374a17ac-fefa-40be-9ed5-3a1b8d5f52ce_b332fae3-6e56-4120-903e-2746faf041f2.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4a1421b0-5dc9-41a1-8920-c48737a667c8",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5fc659e8-6951-4a62-9e9d-b6995367946b",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b6ee5297-7229-42a8-b221-b91c9e142e38",
+    "text": "الوسيط هو <label>0</label> أو <label>1</label> ينفذ أوامر \"شراء\" و \"بيع\" للمستثمر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ee185e00-72d5-43cc-b3d7-bb1ca97a77b9",
+        "text": "نبات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f023cce9-cbbc-41c5-b767-2d061db5f0ca",
+        "text": "وحش",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a291d6c6-485c-45cb-8008-95975b073bd9",
+        "text": "هدف",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a8b67d71-a6bb-4b8d-840c-a4fe1d0f095a",
+        "text": "فردي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f0f28d1b-0060-419a-83b5-d361660b737a",
+        "text": "حازم",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cdbea5be-67f4-4a8f-82ca-ea5f6b64c762",
+    "text": "بعض الوسطاء يتقاضون رسومًا لكل <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ed1a7bef-3f14-48ab-8b01-795120ef5398",
+        "text": "درس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ef69cb8-2755-4908-b50d-4f49b12264e2",
+        "text": "يوم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f4c415d5-3fe4-4da3-a5f4-706cb2a4c19e",
+        "text": "رسالة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5fa720f-8894-45e8-82ce-e8675e65197f",
+        "text": "عملية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cf19f236-3517-49ad-a41d-53b2c4cc66a8",
+    "text": "بعض <label>0</label> شحن <label>1</label> لكل <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "72aba04e-6756-41d4-be4c-ad36b5657bd9",
+        "text": "رسالة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "17ee16ac-bf27-4955-82e5-c5ac8ed4d82f",
+        "text": "المستثمرون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9b2f5a5c-d11c-41db-9270-0260dba10133",
+        "text": "جزاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6cd3c6f1-70d7-4230-a50c-0bbba2724e4d",
+        "text": "الوسطاء",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5ac4fa27-e5ee-4293-a5b2-9fdf58684616",
+        "text": "مصاريف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "bcb125ef-9e6a-4944-b1ba-bfaa0d61af86",
+        "text": "عملية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "daa37076-f3cb-4c0d-8ee2-b9f9d3291cf4",
+    "text": "بعض الوسطاء يتقاضون <label>0</label> لكل معاملة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8fd11260-1ebf-4d96-9aa7-93d70360f50e",
+        "text": "بطارية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e1ae2591-e606-4abe-99dd-34ef8cbf6d20",
+        "text": "جزاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "113ed23f-d7d0-42cb-b94d-177a60a76aae",
+        "text": "بطاقة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8a84672f-4e7e-468c-bdca-b60b44443d5f",
+        "text": "مصاريف",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e43e155f-0257-436e-aaba-20455f0c9018",
+    "text": "FINRA هي المنظمة التي تشرف على الصناعة المالية نيابة عن الحكومة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_374a17ac-fefa-40be-9ed5-3a1b8d5f52ce_e43e155f-0257-436e-aaba-20455f0c9018.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "291d342e-2a9e-4f13-b843-a05f2cebc6c7",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7f9604eb-91c2-4369-869b-b0c91add334b",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f444b9a8-13ec-4dd8-9c8b-e9da4384a03d",
+    "text": "<label>0</label> هي المنظمة التي تشرف على الصناعة المالية نيابة عن الحكومة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8e7e37bf-3428-43be-baf0-8eb1c4d23122",
+        "text": "الأمم المتحدة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9735e24c-6c97-466f-9314-364bde929bfe",
+        "text": "ناسا",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "400c8bf7-94a4-4d1a-9be5-1296d3ef325a",
+        "text": "الاتحاد الأوروبي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c0516565-f646-4f5f-a1dc-902b2d5483c7",
+        "text": "فيندرا",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fcf1ab46-1d46-4e77-933d-69bb49ff0455",
+    "text": "... تحت تنظيم ثانية.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b9a68c90-db7e-4c0d-8e28-de9008438594",
+        "text": "المطورين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8f8d629c-f10e-41d0-9550-9f98a56e4cf8",
+        "text": "الوسطاء",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "75652c35-c075-4a02-940f-b39d1d72c1da",
+        "text": "الطيارين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bd750fc6-b63d-4742-a007-2ae385afe8a1",
+        "text": "السائقين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,465 @@
+[
+  {
+    "id": "02aef778-c899-44b4-b3de-3db582170f93",
+    "text": "شراء الشركات التي لديها إمكانات نمو عالية",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5678d5cc-f8a1-4d3e-a4e5-c9a108584627",
+        "text": "الاستثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_02aef778-c899-44b4-b3de-3db582170f93_5678d5cc-f8a1-4d3e-a4e5-c9a108584627.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6f1d76fb-1318-429f-96dd-617ac7ec2e19",
+        "text": "استثمار النمو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_02aef778-c899-44b4-b3de-3db582170f93_6f1d76fb-1318-429f-96dd-617ac7ec2e19.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "01f299b2-db88-4730-b4ff-0bf98799ee13",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_02aef778-c899-44b4-b3de-3db582170f93_01f299b2-db88-4730-b4ff-0bf98799ee13.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "591cff67-ed06-461d-92fb-b7237bf8af64",
+        "text": "توزيعات الأرباح",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_02aef778-c899-44b4-b3de-3db582170f93_591cff67-ed06-461d-92fb-b7237bf8af64.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0ac9f04a-3df7-4f3f-93ca-329dfc0cd002",
+    "text": "تميل أسهم النمو إلى عوائد أعلى.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_0ac9f04a-3df7-4f3f-93ca-329dfc0cd002.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2c7faa3a-acf4-4470-b141-ad575c83bdbe",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "03465128-b5ce-42ff-a49f-52bd5da9cd3f",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "258a9547-cf28-4d29-b8db-1c630d907c71",
+    "text": "الاستفادة من حركات الأسعار قصيرة الأجل",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6dc05ac3-83fd-4fb6-b7e6-3ec8c3f143ed",
+        "text": "يبيع",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_258a9547-cf28-4d29-b8db-1c630d907c71_6dc05ac3-83fd-4fb6-b7e6-3ec8c3f143ed.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7906f862-0254-489a-904b-9ac44670c64a",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_258a9547-cf28-4d29-b8db-1c630d907c71_7906f862-0254-489a-904b-9ac44670c64a.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fb2d0b1e-5f88-4a4a-b39f-75c1ab768412",
+        "text": "يشتري",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_258a9547-cf28-4d29-b8db-1c630d907c71_fb2d0b1e-5f88-4a4a-b39f-75c1ab768412.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2b73ee85-8509-4b16-acc5-b1ae52e5755c",
+        "text": "الاستثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_258a9547-cf28-4d29-b8db-1c630d907c71_2b73ee85-8509-4b16-acc5-b1ae52e5755c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2dfe1407-7fde-4078-88a4-7ff0045439b0",
+    "text": "الاستثمار السلبي عادة ما يتطلب صيانة منخفضة.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "694edb26-1b16-4ad1-a46b-40b13a234eda",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "030d2caf-e645-4483-82b5-8df5bcb2ad52",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3a194c98-cf3c-49b9-9257-ec8fbc8857fe",
+    "text": "ما هي استراتيجية الاستثمار التي تنطوي على مخاطر أقل",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "24df4137-df2d-4f02-a6ad-9e531cd4f13b",
+        "text": "قيمة الاستثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_3a194c98-cf3c-49b9-9257-ec8fbc8857fe_24df4137-df2d-4f02-a6ad-9e531cd4f13b.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a6f1c971-4923-4ec2-a383-f77cd01ddcf1",
+        "text": "تاجر روبو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_3a194c98-cf3c-49b9-9257-ec8fbc8857fe_a6f1c971-4923-4ec2-a383-f77cd01ddcf1.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2abbbb9e-bc3b-41bd-8f88-ae2e6f4dabbc",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_3a194c98-cf3c-49b9-9257-ec8fbc8857fe_2abbbb9e-bc3b-41bd-8f88-ae2e6f4dabbc.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d0379814-e692-4b47-8a03-180bbc1ab85d",
+        "text": "استثمار النمو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_3a194c98-cf3c-49b9-9257-ec8fbc8857fe_d0379814-e692-4b47-8a03-180bbc1ab85d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "456a062e-87f5-419b-b741-e8565c7f75d1",
+    "text": "حركات أسعار أسهم النمو أقل تقلبًا.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_456a062e-87f5-419b-b741-e8565c7f75d1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2942e339-7ebf-46f7-bc82-27b1175c3552",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2a4c8dcb-6038-4c62-ab06-5a2a08f507db",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4e439233-7498-4010-ac58-79e2f439848a",
+    "text": "يعتبر شراء أصل أقل من سعره العادل",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc4010f5-6289-4f85-9aec-88a291535a2c",
+        "text": "استثمار النمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4fb590a4-b698-4697-8918-506d3c6c3af7",
+        "text": "الاستثمار النشط",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7b5015b8-8a14-4f37-b52d-4d6599acc1ad",
+        "text": "توزيعات الأرباح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d1b821eb-0db3-40ef-8ebd-4aa2682dec4b",
+        "text": "قيمة الاستثمار",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "666e55f2-2e38-4d93-8bbb-1a04cd791bdf",
+    "text": "ما هي استراتيجية الاستثمار لديها مخاطر أعلى؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ad098d85-f270-4881-a15c-24f74cbe969e",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_666e55f2-2e38-4d93-8bbb-1a04cd791bdf_ad098d85-f270-4881-a15c-24f74cbe969e.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4d32e4ba-d574-44d6-9621-f8a8b266d99f",
+        "text": "قيمة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_666e55f2-2e38-4d93-8bbb-1a04cd791bdf_4d32e4ba-d574-44d6-9621-f8a8b266d99f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0b4e34ba-079a-4bad-b4b2-47169bddf6e1",
+        "text": "اشتر وعقد",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_666e55f2-2e38-4d93-8bbb-1a04cd791bdf_0b4e34ba-079a-4bad-b4b2-47169bddf6e1.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a6aaa6f4-c9d8-4be8-95fa-c16fab1e9987",
+        "text": "الاستثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_666e55f2-2e38-4d93-8bbb-1a04cd791bdf_a6aaa6f4-c9d8-4be8-95fa-c16fab1e9987.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7096a892-b9f0-4b91-a14d-437629fc6baa",
+    "text": "تعتبر أسهم النمو أكثر خطورة من شركات الرقاقة الزرقاء.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_7096a892-b9f0-4b91-a14d-437629fc6baa.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "486f38ea-bd7a-4781-906d-8371e7d01f52",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5c88f191-cc18-403e-9bc8-37f669183226",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7f0f8a78-924e-46c4-bb3c-dd8557b4213d",
+    "text": "ما الذي توصي به إذا سأل صديقك ما هو أسلوب الاستثمار الذي يجب أن يختاروه؟",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3ccf9599-27f0-4088-899a-1fa044549bd6",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a8d17af1-bd42-4349-8a9e-cc9c36e07827",
+        "text": "قيمة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4d58ec32-8b67-4012-a278-60b57ed1c07d",
+        "text": "نشيط",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "cc70839b-5d75-4064-baa5-e6a6c5a306a4",
+        "text": "يعتمد على تحمل المخاطر",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "875a9907-7d55-4e93-ac33-42b58769f409",
+    "text": "من حيث الأسلوب ، تشير استراتيجية الشراء والاحتفاظ",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4a9bc72a-8f34-4583-9ae6-10611c983874",
+        "text": "الاستثمار",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_875a9907-7d55-4e93-ac33-42b58769f409_4a9bc72a-8f34-4583-9ae6-10611c983874.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b1f5d8df-b452-4f17-ab73-a645ecbe25d0",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_875a9907-7d55-4e93-ac33-42b58769f409_b1f5d8df-b452-4f17-ab73-a645ecbe25d0.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "dde2a8e0-95c4-4525-b8ff-fd500d720249",
+        "text": "يبيع",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_875a9907-7d55-4e93-ac33-42b58769f409_dde2a8e0-95c4-4525-b8ff-fd500d720249.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "54a5d739-890b-45d6-95d3-7d14aeb42520",
+        "text": "يشتري",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_875a9907-7d55-4e93-ac33-42b58769f409_54a5d739-890b-45d6-95d3-7d14aeb42520.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "bbf5e590-217b-4c15-8a5a-74b545fec1b9",
+    "text": "هناك العديد من استراتيجيات الاستثمار المختلفة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_bbf5e590-217b-4c15-8a5a-74b545fec1b9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f870c3f0-a8c0-434f-ad57-cf9d4668aba0",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "76d39aa7-4895-4a88-b0fd-8632f8df0538",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d69a09c9-044c-4387-99b2-986ac388e321",
+    "text": "شراء الشركات التي تدفع أرباح الأسهم",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "295c196e-bd85-4e28-b8f6-18f366757e25",
+        "text": "تجارة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_d69a09c9-044c-4387-99b2-986ac388e321_295c196e-bd85-4e28-b8f6-18f366757e25.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3f8335a8-610c-421c-9ceb-f0c54a3bc196",
+        "text": "تاجر روبو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_d69a09c9-044c-4387-99b2-986ac388e321_3f8335a8-610c-421c-9ceb-f0c54a3bc196.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d266339a-4945-43a2-82a0-18cabcb34d0f",
+        "text": "توزيعات الأرباح",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_d69a09c9-044c-4387-99b2-986ac388e321_d266339a-4945-43a2-82a0-18cabcb34d0f.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "2a69af2a-92b7-442d-949d-c0c44c65afb0",
+        "text": "استثمار النمو",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_4d6642e2-4937-4092-8724-bcab25e1367a_d69a09c9-044c-4387-99b2-986ac388e321_2a69af2a-92b7-442d-949d-c0c44c65afb0.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

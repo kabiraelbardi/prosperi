@@ -1,0 +1,370 @@
+[
+  {
+    "id": "1f84a50c-417c-436e-9fba-2b1c2d1f4c67",
+    "text": "Du kan kjøpe krypto fra en annen person.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_1f84a50c-417c-436e-9fba-2b1c2d1f4c67.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06d7e03e-3dc0-4a42-878e-1b97b134d79f",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4eac2dd1-7ab2-4899-a6ad-4fcdacee18ec",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "24edb4cb-bafe-46db-a86c-7c1fb2ae4b2f",
+    "text": "Hvem kan kjøpe og selge cryptocurrencies?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e2c217fc-0cbf-4be4-ab30-059a2b82e43a",
+        "text": "Bare regjering",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dbac38b5-a119-4d09-8515-8410ebde9b37",
+        "text": "Bare utstedere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "55c9acb3-826d-4a05-9062-f4fa0c388e23",
+        "text": "Enhjørninger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d0e118b9-8795-4a02-962c-63d7524950bc",
+        "text": "Enhver",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "33bf253f-bbe1-4648-a263-d18340001edc",
+    "text": "Når du vil overføre penger raskt og billig, kan du bruke",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3821e28-0cd7-4215-a244-e9dc2d5f128f",
+        "text": "Nettsteder",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_33bf253f-bbe1-4648-a263-d18340001edc_f3821e28-0cd7-4215-a244-e9dc2d5f128f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b22eea1e-e9ad-405e-8f07-4f9f6f5bfdd1",
+        "text": "Krypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_33bf253f-bbe1-4648-a263-d18340001edc_b22eea1e-e9ad-405e-8f07-4f9f6f5bfdd1.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "82814a3b-98c8-4f89-927d-8b20b81ab97e",
+        "text": "Last",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_33bf253f-bbe1-4648-a263-d18340001edc_82814a3b-98c8-4f89-927d-8b20b81ab97e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "afc60da9-a293-45d3-8b1f-5ea3986e81a7",
+        "text": "Spill",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_33bf253f-bbe1-4648-a263-d18340001edc_afc60da9-a293-45d3-8b1f-5ea3986e81a7.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6790ccfa-13c1-436f-a455-e852516c9cbe",
+    "text": "Å holde krypto er lovlig.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_6790ccfa-13c1-436f-a455-e852516c9cbe.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4414b48d-e9bc-49f9-9651-00c8be4c58b9",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3a0cdce1-34b5-409c-9b92-fc5d18264944",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "88ea1870-7240-49a3-902a-d9d28ee869b4",
+    "text": "Hvilken er en av de mest populære kryptoutvekslingene?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3ed96989-af72-4248-8b4f-c880b6647f7e",
+        "text": "Binance",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_88ea1870-7240-49a3-902a-d9d28ee869b4_3ed96989-af72-4248-8b4f-c880b6647f7e.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8fafc456-03aa-46b7-a228-6e1e19877a00",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_88ea1870-7240-49a3-902a-d9d28ee869b4_8fafc456-03aa-46b7-a228-6e1e19877a00.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0c2bd9b6-a89b-49d2-b671-4c8f1b6d6f2f",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_88ea1870-7240-49a3-902a-d9d28ee869b4_0c2bd9b6-a89b-49d2-b671-4c8f1b6d6f2f.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "93dadba3-854c-4a88-963e-271efabc7698",
+        "text": "Lse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_88ea1870-7240-49a3-902a-d9d28ee869b4_93dadba3-854c-4a88-963e-271efabc7698.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8ef17966-1a14-47a1-9f2e-88e38a2ac750",
+    "text": "Hva trenger du for å holde krypto -eiendelene dine sikkert?",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_8ef17966-1a14-47a1-9f2e-88e38a2ac750.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2beb5d33-dd74-489a-b8a6-fc9c78c441b9",
+        "text": "bankkonto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f91f54c0-0186-4414-9035-b57e75f7e98b",
+        "text": "Meglerkonto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b0a3b29a-0d9b-4ed1-bd3c-56fbc7c398e0",
+        "text": "Sikker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "54c8fa0b-2f2b-456c-9713-298784cb14b3",
+        "text": "Crypto Wallet",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9e910aad-6354-4551-b278-84775615e0ea",
+    "text": "<label>0</label> gjør krypto trygg og sikker",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5081469c-24cb-4c0e-b38a-9d914bb74de2",
+        "text": "Statistikk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "98dbe282-8d8b-4cd3-b93f-18f26a4fb5aa",
+        "text": "Geometri",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "37829c80-65e4-4dad-8be6-b6f985d41d8d",
+        "text": "Algebra",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "40be4fe2-4564-4abe-b1ef-8ef4da0a6dd5",
+        "text": "Kryptografi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a47b701b-672c-44b8-8faf-0f1c2be53959",
+    "text": "Ingen myndigheter kontrollerer cryptocurrencies.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_a47b701b-672c-44b8-8faf-0f1c2be53959.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21f2c951-2829-482d-8f8b-6170a67a9d77",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4667b7b4-8f28-47ef-b2b9-66a43616d38c",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cba45abc-1362-4f63-a278-e68a0fe33ac1",
+    "text": "Den mest omsatte kryptoen er",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dea0b171-795d-4468-a2c6-9ed15ba23505",
+        "text": "Ripple",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_cba45abc-1362-4f63-a278-e68a0fe33ac1_dea0b171-795d-4468-a2c6-9ed15ba23505.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b04cb19c-78e7-4dbe-85a4-e4b5f14096a4",
+        "text": "Bitcoin",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_cba45abc-1362-4f63-a278-e68a0fe33ac1_b04cb19c-78e7-4dbe-85a4-e4b5f14096a4.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "dc61028d-42db-4386-b31c-9663b49dbd09",
+        "text": "Tesla",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_cba45abc-1362-4f63-a278-e68a0fe33ac1_dc61028d-42db-4386-b31c-9663b49dbd09.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8a362bb0-6f5b-4f00-8c96-bcdaacfe517a",
+        "text": "Ethereum",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1b42df0a-af39-440d-8bef-92b1784a8688_25362158-273d-4e62-9267-eedc4362c304_cba45abc-1362-4f63-a278-e68a0fe33ac1_8a362bb0-6f5b-4f00-8c96-bcdaacfe517a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fbd933f0-9ba5-4b58-a591-5d75953a5878",
+    "text": "<label>0</label> -teknologi sørger for at medlemmer av nettverket verifiserer hver transaksjon.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d373ab05-b83a-4a3c-903d-659fb75a3b50",
+        "text": "Wifi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "69d3bff4-c8b0-453e-ba19-ad38196110fe",
+        "text": "Spak",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "00a5738e-4da4-4f7a-ae74-21b932ec7566",
+        "text": "Android",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2796ada3-909c-4c17-9fde-9a323ad185ca",
+        "text": "Blockchain",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

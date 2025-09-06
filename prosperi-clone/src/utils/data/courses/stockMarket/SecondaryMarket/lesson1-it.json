@@ -1,0 +1,513 @@
+[
+  {
+    "id": "4ead9683-1fa9-4380-b940-51ac25db869d",
+    "text": "Il mercato secondario è come acquistare ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e6d85c58-f195-47a7-82f1-5a374650e541",
+        "text": "un gattino",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_4ead9683-1fa9-4380-b940-51ac25db869d_e6d85c58-f195-47a7-82f1-5a374650e541.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3270e8cb-7844-4955-9e4c-e77c288864bb",
+        "text": "un nuovo computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_4ead9683-1fa9-4380-b940-51ac25db869d_3270e8cb-7844-4955-9e4c-e77c288864bb.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3c43604e-8a24-4e68-a622-2a61b3a41d96",
+        "text": "drogheria",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_4ead9683-1fa9-4380-b940-51ac25db869d_3c43604e-8a24-4e68-a622-2a61b3a41d96.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "cd0bb21c-e135-421c-a9a6-4e80a9d0456e",
+        "text": "vestiti di seconda mano",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_4ead9683-1fa9-4380-b940-51ac25db869d_cd0bb21c-e135-421c-a9a6-4e80a9d0456e.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "842c9973-755a-4f04-998c-62c3b2d5d279",
+    "text": "Il mercato <label>0</label> è come l'acquisto di vestiti <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b435385e-69b5-44fd-9f48-76c85fdcd51b",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "926c749e-39a6-4d25-82dc-85085631735c",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2d371d0e-24b6-416c-a531-085ec570be96",
+        "text": "seconda mano",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8bfe6808-d826-44f6-a307-f86c6e5b2162",
+    "text": "Il mercato secondario è quello comunemente indicato come \"___\".",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8f086ed7-c025-4fe8-940d-610d7bfac29d",
+        "text": "mercato dei futures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "df3d414c-b0d0-439c-98f1-d7a6cd02b627",
+        "text": "mercato azionario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "35bf075f-1ad4-4714-8584-9627d2520055",
+        "text": "Mercato delle criptovalute",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "20c295f4-8728-4156-83b9-9562cd02cf05",
+        "text": "drogheria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "91882d86-a0cb-46a9-bd70-5e4d7a29e6ed",
+    "text": "___ Scambiare tra loro anziché con gli emittenti nei mercati secondari.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0d802b54-d950-45e6-9b8c-4c1b63adc40f",
+        "text": "aziende",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_91882d86-a0cb-46a9-bd70-5e4d7a29e6ed_0d802b54-d950-45e6-9b8c-4c1b63adc40f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "13311404-f96b-418f-a5a8-99338f1435d3",
+        "text": "broker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_91882d86-a0cb-46a9-bd70-5e4d7a29e6ed_13311404-f96b-418f-a5a8-99338f1435d3.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bf6d747c-7e9e-402b-8762-a7ae2c1579e0",
+        "text": "banchieri",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_91882d86-a0cb-46a9-bd70-5e4d7a29e6ed_bf6d747c-7e9e-402b-8762-a7ae2c1579e0.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bc714aef-20cb-4503-9b7e-dac6dcc134b6",
+        "text": "Investitrici",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_91882d86-a0cb-46a9-bd70-5e4d7a29e6ed_bc714aef-20cb-4503-9b7e-dac6dcc134b6.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "952fcd9f-cb2e-4084-8daa-19c6e22ded32",
+    "text": "Lo scambio di investitori con <label>0</label> anziché con gli emittenti nei mercati <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8e0ed531-cfc2-4c72-aeaa-b03500e6f1d3",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5d9ac89b-9244-4fc7-a97d-2164e14e3ac9",
+        "text": "nessuno",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1aee909f-4573-4baa-873b-23f51861468b",
+        "text": "l'un l'altro",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "655b69b0-190e-4a32-9ce8-1f36233c8a81",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a1f4b09b-8dbf-4427-9a48-0c9505235651",
+    "text": "Il mercato ___ è il luogo in cui gli investitori acquistano e vendono titoli già detengono.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a997b107-7171-4226-9b80-aac945c03d60",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f4c157ab-8ac9-4445-9b8e-bc55752c0b5c",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "75eca6d3-4bd8-41b1-bf6c-d59e2a650cfe",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "aaafa0da-d653-4c4c-9a17-162ba969795d",
+    "text": "L'utile di ogni vendita va all'investitore <label>0</label>, non alla società che <label>1</label> lo stock.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f6518e40-ac99-4c4a-9e2c-678ff949928f",
+        "text": "dotata",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa5ac449-afb6-45d9-807f-fa114716dfab",
+        "text": "trovato",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "70c8ab4c-5e5d-400e-aab9-8ddab2158316",
+        "text": "acquisto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4612f02a-8891-4a52-923e-174c50d33565",
+        "text": "vendita",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "da030439-0c12-49ae-992b-385cb918b3c5",
+        "text": "rilasciato",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b6440dfb-293c-4198-a21d-6bcfe4f4f283",
+    "text": "Gli investitori acquistano e vendono titoli che detengono già sul mercato secondario.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_b6440dfb-293c-4198-a21d-6bcfe4f4f283.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0c4928b4-71dd-4746-994d-ec4338fa1223",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b749bc90-e52c-4ddd-9ac1-b75da4e1b1eb",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bd4996ab-2132-4507-9b22-50356a7d858f",
+    "text": "Gli investitori si scambiano tra loro piuttosto che con gli emittenti nei mercati primari.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_bd4996ab-2132-4507-9b22-50356a7d858f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a05b5814-1dc5-4785-b8f4-e1970ced93a4",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "45a0d4d3-acbb-4eca-9862-5566acc8b8bd",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c7391157-3d11-425b-90c6-8df580fb877b",
+    "text": "Il mercato secondario è quello comunemente indicato come \"mercato azionario\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_c7391157-3d11-425b-90c6-8df580fb877b.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e3bde832-2f3c-48db-8199-919bb922e57a",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6eb5b1ed-ce35-4510-b66c-1043adbec73b",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "efe6dac6-5b71-45c3-920f-3bfa1107eff9",
+    "text": "Quando vendi la tua sicurezza a un altro investitore, il profitto va all'emittente della sicurezza.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_efe6dac6-5b71-45c3-920f-3bfa1107eff9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d2b4d3c1-2f1e-4b67-b895-b49e95df59b6",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "54145cc5-3ac2-49d5-9dea-b7b5a28c8d07",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f01c6cfb-ec8c-4c84-ad5f-1323ad4fa5c7",
+    "text": "Chi trarrà profitto dalla vendita se vai a acquistare azioni Amazon (AMZN) da un investitore chiamato Sam nel mercato secondario?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "475e1e74-2190-4f66-a538-87239224ae44",
+        "text": "Voi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f01c6cfb-ec8c-4c84-ad5f-1323ad4fa5c7_475e1e74-2190-4f66-a538-87239224ae44.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e60bf5c0-b7c6-4d26-80a8-d12180791a1e",
+        "text": "Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f01c6cfb-ec8c-4c84-ad5f-1323ad4fa5c7_e60bf5c0-b7c6-4d26-80a8-d12180791a1e.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "42e99155-1ea5-4359-a8ef-ea0f93d30865",
+        "text": "banca",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f01c6cfb-ec8c-4c84-ad5f-1323ad4fa5c7_42e99155-1ea5-4359-a8ef-ea0f93d30865.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "008fb6d5-ab62-40c2-992c-e2072077be3d",
+        "text": "Sam",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f01c6cfb-ec8c-4c84-ad5f-1323ad4fa5c7_008fb6d5-ab62-40c2-992c-e2072077be3d.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f451f373-28da-4eed-ab3d-6fcc20587038",
+    "text": "Il mercato secondario è dove ___ acquistare e vendere titoli che detengono già.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b85e0ee2-d27f-4b67-932e-b9798c5c4890",
+        "text": "astronaute",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f451f373-28da-4eed-ab3d-6fcc20587038_b85e0ee2-d27f-4b67-932e-b9798c5c4890.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0b400d4b-d283-414e-8c86-dbfcf02a2388",
+        "text": "proprietari di cani",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f451f373-28da-4eed-ab3d-6fcc20587038_0b400d4b-d283-414e-8c86-dbfcf02a2388.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5ae3fb1f-107b-4990-81d2-40b2b039d047",
+        "text": "piloti",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f451f373-28da-4eed-ab3d-6fcc20587038_5ae3fb1f-107b-4990-81d2-40b2b039d047.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "25cffe7b-a48e-48e4-b1ed-c7fe0ffa44ae",
+        "text": "investitrici",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_8c955c4d-ce17-40ce-ada0-7e832e533468_f451f373-28da-4eed-ab3d-6fcc20587038_25cffe7b-a48e-48e4-b1ed-c7fe0ffa44ae.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fb4b08a2-73e4-4d3f-8f84-2f1da26b3b10",
+    "text": "L'utile di ogni vendita va al ___, non alla società che ha emesso il titolo.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8f50d2d8-f8c1-42b6-982e-26d9847f3df8",
+        "text": "vendere investitore",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e416d8c4-a2fc-4ca3-a46a-81d09793189e",
+        "text": "Acquisto di investitori",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "406c5fcb-3166-4cf5-bc92-0a103bd85868",
+        "text": "banca",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c23a63ac-0b02-4997-a611-216a550f0e77",
+        "text": "broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

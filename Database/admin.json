@@ -1,0 +1,17 @@
+[{
+  "_id": {
+    "$oid": "64170544f05f962dc72095dd"
+  },
+  "email": "admin@gmail.com",
+  "username": "mednt",
+  "password": "azerty",
+  "role": "admin"
+},{
+  "_id": {
+    "$oid": "6424570704e86e79226afdcf"
+  },
+  "email": "vi@gmail.com",
+  "username": "amanda",
+  "password": "azerty",
+  "role": "vi"
+}]

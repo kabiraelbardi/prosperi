@@ -1,0 +1,597 @@
+[
+  {
+    "id": "0d6e8f72-27f6-4152-9616-e9875d1f3cdf",
+    "text": "Le S&P 500 mesure le cours des actions de 500 du <label>0</label>, des sociétés du L<label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2135fe8d-94e4-4e64-828c-e7714b72acb3",
+        "text": "L'Europe ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9a6ccdd7-be84-45ca-bae3-3c1fe8b8aab4",
+        "text": "monde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7a3209dd-a6cc-435f-b1d3-7c4b84072518",
+        "text": "moyenne",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9b43380e-70ae-4826-9054-fe89055772ed",
+        "text": "le plus petit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a713feea-509d-453b-b503-63fd52736a01",
+        "text": "le plus grand",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f4e5b7ac-e870-42ed-90f7-93b84eb71412",
+        "text": "NOUS",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "19292e80-ca21-4c7a-8264-4067b17d2e18",
+    "text": "Un <label>0</label> peut suivre les performances d'une seule industrie, d'une région ou du marché dans son ensemble.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a88d258f-b881-4bcb-8880-96f5656a6bba",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a86859a6-8d89-42ae-b562-8df5719ffd8d",
+        "text": "espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa7ce04a-5037-4194-863e-b37def3dab52",
+        "text": "thermomètre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5de9bc86-bd88-42da-8294-bd4be530ce99",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4faba91b-95bf-4ec3-84b3-a01a5b57bc72",
+        "text": "indice de marché",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4419713f-65c4-452f-b963-269744943a0a",
+    "text": "S&P 500 est l'un des <label>0</label> les plus couramment utilisés.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dfd57707-4900-467d-b142-b308fcaaceb5",
+        "text": "actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d877390a-71be-4670-84f2-973d9d64f166",
+        "text": "devises",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5ea1a15-f128-47e4-8cea-8cf6745737cd",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0dad6609-b2b8-458e-900c-d67dabf09a73",
+        "text": "obligations",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ebb10748-638c-43de-a2ec-90b5dbf0c149",
+        "text": "indices de marché",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5e485fd5-bd21-4ae1-9620-c1634edf4f08",
+    "text": "<label>0</label> est l'un des indices de marché les plus couramment utilisés.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21b5c7a1-3ed7-48bd-9695-921a77a925d2",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b5bc271c-2801-4089-a19c-5580791f4246",
+        "text": "Taux de base",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b1278e43-a9f1-470e-af22-549a449bd157",
+        "text": "Taux d'inflation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "15d88c48-4958-496d-97a9-1176a9ac8fcd",
+        "text": "Prix du pétrole",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aff4f598-4f82-4f4a-a9a8-15e642eeddfa",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6e18206c-3aa2-4c90-b344-24bf0aa51d81",
+    "text": "Un indice de marché peut suivre les performances d'une seule industrie, d'une région ou du marché dans son ensemble.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b9a6a942-1ad4-45c6-bef9-03c609428217_6e18206c-3aa2-4c90-b344-24bf0aa51d81.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5a6c6eac-523a-400a-b484-58e892c35d40",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "604a52ed-2414-467c-b602-fc18722de9e7",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "87e1b71a-fd9c-4f3b-98f3-621f7105dcb3",
+    "text": "Les investisseurs utilisent des indices pour évaluer les performances d'un marché donné.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b9a6a942-1ad4-45c6-bef9-03c609428217_87e1b71a-fd9c-4f3b-98f3-621f7105dcb3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "550a5f1a-f205-4b29-9c84-893f5caa38ea",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "36ceba8e-bb48-4195-89d7-ac03722edfdf",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8df8cae3-159b-4b91-b64e-93113de4f100",
+    "text": "Les investisseurs utilisent L<label>0</label> pour évaluer les performances d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a09583f2-cfcf-4abb-88d0-387910dac1d5",
+        "text": "temps",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "84827fae-45d7-485a-86b6-6ca16188c675",
+        "text": "café",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bbbebb30-947a-4b3a-b587-2b92a28cac97",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0e59e2ad-7818-4be0-bd3e-a50cb1f3a7a4",
+        "text": "chance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6cd701bf-a294-488b-b5f2-6ebea8e66674",
+        "text": "indices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "93f8c6f8-f418-438f-8c1a-d53bc8032c3f",
+    "text": "Le S&P 500 mesure le cours des actions de 500 des plus grandes sociétés publiques aux États-Unis.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b9a6a942-1ad4-45c6-bef9-03c609428217_93f8c6f8-f418-438f-8c1a-d53bc8032c3f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9de7da6e-39d7-4b4e-97f2-5ffa851ea6a9",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "00d991f7-7444-4d85-8a47-cc64dee68c07",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9cddfb4b-52cb-4e7c-b52e-fe8d4a50b6cc",
+    "text": "Que peut suivre les performances d'une seule industrie, d'une région ou d'un marché dans son ensemble?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6c30f79b-7236-4b6f-949d-4aa8ff13cf5f",
+        "text": "indice de marché",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "608ae3cb-c0ac-4857-ae7e-061cb83be7ec",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "29a880e9-8e5f-457e-b184-2a848c11348c",
+        "text": "thermomètre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2adcf006-83fd-49bf-b23f-d2da6bbf0d4b",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a3a698eb-c9d5-4383-a9a3-5e83a124034d",
+    "text": "Le <label>0</label> mesure le cours des actions de 500 des plus grandes sociétés publiques aux États-Unis.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cb6a67f8-9650-42ed-9f02-99c895c4e72f",
+        "text": "Prix du pétrole",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ed3bea5a-a804-4fce-bb07-a37c551c5c09",
+        "text": "Taux de base",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8939f32e-15ba-4584-829d-87b185a86fe9",
+        "text": "Taux d'inflation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c3592114-4d85-4dd8-9d9d-eb39b6260e86",
+        "text": "Djia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d618fd60-e829-4536-9f2a-8128dfc01698",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "aea48996-01c5-4d99-aaa3-a846f000d2a3",
+    "text": "S&P 500 est l'un des indices de marché les plus couramment utilisés.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_b9a6a942-1ad4-45c6-bef9-03c609428217_aea48996-01c5-4d99-aaa3-a846f000d2a3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e760038d-866c-48d7-8298-51c7487df384",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fc6c1d0e-4723-4e0f-97ec-56d4740c6484",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b92c7e49-be3c-46bc-b6fa-e98f8d33d996",
+    "text": "Les investisseurs utilisent des indices pour évaluer le <label>0</label> d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8b50285d-cbc3-4149-904a-61a5f5aaced3",
+        "text": "couleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "78b806f1-61e1-4d81-9cb6-0c00a7a54f17",
+        "text": "nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cd008b81-e58b-45f7-92f3-e5bf02373630",
+        "text": "origine",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5ece2498-7b60-4c56-b5f7-e901de9295ca",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fe381859-a09e-4455-bf8c-79cb385ed6c7",
+        "text": "performance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ca9a4d56-97a9-4de4-a9f1-601f21830dd8",
+    "text": "Le S&P 500 mesure les cours des actions de L<label>0</label> des plus grandes sociétés publiques aux États-Unis.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "60bfb1d3-0d81-4508-81d6-0d35baee3554",
+        "text": "200",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "22948b57-0a9d-4676-bcbe-75cf57db6808",
+        "text": "300",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aa64add1-0dec-44ea-9986-2c0bbecaf641",
+        "text": "dix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7d9d0bb6-a503-4d9f-8adc-3a934bc28a0e",
+        "text": "400",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "20f7fd5f-e041-4a74-9b05-a6309225c5c3",
+        "text": "500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ce35c3c8-44bf-44ad-a6e9-04b52ec95827",
+    "text": "Les investisseurs utilisent L<label>0</label> pour évaluer le <label>1</label> d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9362db36-478f-4ff0-8cd4-b95d2f699555",
+        "text": "origine",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "623b6f57-70a5-49b2-808e-bea79663a739",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6e3c8465-2e56-4452-8e3b-bff9ae92448a",
+        "text": "chance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "466c0eba-aa50-414e-8100-be519cdf5be2",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1eb332a0-895f-4291-a663-6c2c65e7976f",
+        "text": "indices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "854589bc-1468-439b-b92f-7d45a57a671f",
+        "text": "performance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "id": "0ef60b3d-0626-4259-9046-7605a3bbf753",
+    "text": "Le azioni privilegiate sono comunemente emesse dalle banche e dalle compagnie assicurative",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_ffa15d98-7575-43d1-aef7-6974adaca681_0ef60b3d-0626-4259-9046-7605a3bbf753.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2ca9a7f8-a73a-45cd-ba11-86c2fb0cd02b",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "db168b58-02b2-4ef1-89a7-84e735cba3c0",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1f30b961-dfdd-44d8-99b8-97c08be0d3e7",
+    "text": "Le azioni <label>0</label> sono un tipo di azioni meno prevalenti",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9d26aa7a-125d-49e6-8264-5376f3cfe11a",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3f54cea7-80be-43f8-ba12-58b842255943",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0d94aa92-2347-4f59-976c-268e838cbb01",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e8ac15f7-9b84-41f7-a1d6-1814de84eee4",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "251a65bc-df06-4eeb-8746-0872af6dc028",
+    "text": "Gli azionisti <label>0</label> vengono generalmente pagati <label>1</label> se una società non va in bancarotta.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2280e849-58a1-4fb9-a136-258c47f27ff7",
+        "text": "seconda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "08e16760-6971-4b59-b2dd-1ffa4bf9cb8d",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f87ba0f3-6608-4be3-ad47-2cb69ad2e41b",
+        "text": "ordinaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "27c7f210-6ba0-452e-8048-195dc0ba8008",
+        "text": "scorsa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1ae7e10e-8d6c-4bdb-82d4-70a8c4517bfc",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a7093458-813d-4849-9613-ffab60aa2f9a",
+        "text": "prima",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "28ec1e95-41dd-4ff6-b24f-3d34a4e30cca",
+    "text": "Lo stock <label>0</label> in genere viene fornito con diritti di voto poco o nessun",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "741104de-56bf-4dfb-870c-fb57174adbdf",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "54287a20-b02b-42ec-a5f8-4f9778021403",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0f3add33-06c2-43ed-9907-1f3cea630f88",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "352022b8-bcdb-4dce-81a8-3fba2aed0a47",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3d883787-8ed7-45dc-912e-b4fa2b4ef0cf",
+    "text": "Le azioni preferite sono un tipo di azioni meno <label>0</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9b1c58ae-3418-4826-9844-6316d7958f95",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7d3b990a-92b1-47ee-b68b-79fa69acba7b",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "abc4f784-5a59-43e2-b416-3be0b3b7c8b1",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b21b758f-a6c9-4e2e-83fc-076fb27b79ce",
+        "text": "estesa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "76c02cd6-6a69-46d1-8d7f-7d07a052c771",
+    "text": "Lo stock preferito in genere viene fornito con poco a ... diritti di voto",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dcb342b6-af37-48b0-8c12-4e02fc44aedf",
+        "text": "illimitata",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "913a0c31-762f-4f21-b3f4-d926bc08646d",
+        "text": "NO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fd022e3f-4eee-4cc4-b06f-59520675f513",
+        "text": "Totale",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0191b79a-9258-408c-ab2c-7ac691ea3c2a",
+        "text": "infinita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8463d179-6e33-4bbc-98a1-1e23e59c0feb",
+    "text": "Gli azionisti preferiti vengono generalmente pagati <label>0</label> se una società non va in bancarotta.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd4d3a83-f955-4c36-8c39-6583205414b4",
+        "text": "terza",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7f61c510-f8b1-4648-9fd0-45cba38a3f49",
+        "text": "Scorsa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5591314d-0a39-4f7c-9eb9-fe6cea54b6d7",
+        "text": "seconda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "257ae674-1da6-49b5-a718-684fedc411c1",
+        "text": "prima",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "885de8b6-dbfa-4a34-90bf-3136c5b3b35a",
+    "text": "Le azioni preferite sono un tipo meno comune di azioni",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_ffa15d98-7575-43d1-aef7-6974adaca681_885de8b6-dbfa-4a34-90bf-3136c5b3b35a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c89aa9b6-3679-4394-b9a0-dccc5bbf4bf7",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6dc37d43-9648-4d25-8d86-0f3e048452c5",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "89654807-ca9e-4035-9367-1acc66f83654",
+    "text": "Gli azionisti di <label>0</label> vengono generalmente pagati prima se una società non va in bancarotta.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c335b648-85ae-4e8f-aa0c-3455218fd7b7",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c3ee1803-d288-4ae3-8b56-b40477585a47",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c0286abb-2abe-4ffa-b950-eed79a7b1844",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0afc0063-3882-4a07-8cf8-b009c3faee40",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "8c3ed83a-15cd-4eac-9723-f60c81cf5695",
+    "text": "Gli azionisti preferiti vengono generalmente pagati prima se una società non va in bancarotta.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_ffa15d98-7575-43d1-aef7-6974adaca681_8c3ed83a-15cd-4eac-9723-f60c81cf5695.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "25f7ab0f-8926-4049-88b3-1959d1f2f8bb",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "777a95fc-f00f-4a83-98b2-148ef66152fa",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ad805ed5-d511-44c8-8e4f-f46d1f3b1e34",
+    "text": "Lo stock preferito in genere viene fornito con diritti di voto poco o nessun",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_ffa15d98-7575-43d1-aef7-6974adaca681_ad805ed5-d511-44c8-8e4f-f46d1f3b1e34.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "87936697-ac87-4c74-a6e2-880c68b1c62b",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c4bd9d51-84e3-4f56-90f2-38dffeefebc3",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bd7456ba-631c-4197-842b-c87022635870",
+    "text": "Le azioni <label>0</label> sono comunemente emesse da banche e compagnie assicurative",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8d117d33-e786-4f04-8cc9-d9c00644b02a",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "809b2ad5-41c6-42c9-846d-f557e8756085",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa5f78e3-2e98-4003-8245-b2d27fb437a9",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c81a0b55-7532-45ca-a140-ed12e43ea932",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c2d1db35-8352-4697-94d8-91ff599e900f",
+    "text": "Le azioni preferite sono un tipo meno ...",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3b3117b9-cb88-4a7b-91b9-f41d0179a3a0",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d485829b-f617-4f6c-858b-d221287bd393",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3c3847c2-10fc-4c54-b297-8e1aaa9c39d4",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5ceace70-5fa2-47c6-98f2-030143a8c550",
+        "text": "estesa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e2989656-f6c0-409c-a696-803f3755dabf",
+    "text": "Le azioni privilegiate sono comunemente emesse da <label>0</label> e compagnie assicurative",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06829cb7-c8d9-42fb-b530-4c70a82df6c7",
+        "text": "tecnologia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7349d6fd-6f5c-4385-a84c-7fad26c2d3e8",
+        "text": "Privato",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9447a10b-1b05-44ed-b58e-451a1938f8de",
+        "text": "cibo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "21ad1c6d-ba00-4afb-a796-b628c94b7e07",
+        "text": "formazione scolastica",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a2feaeaf-bb8d-4afa-9b7c-cd0783dca851",
+        "text": "banche",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e6d9d879-c41d-4a63-b56a-168a5ecd55f2",
+    "text": "Le azioni <label>0</label> sono comunemente emesse da Banks e Lll111 società",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1d2a7421-1cbc-47d9-bac1-9c02e9ebcc43",
+        "text": "appaltatrici",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b6b285d8-f65c-4bd2-93e7-b342e82e575b",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "942ebf1a-89bd-4d19-9084-d8dea81ff71f",
+        "text": "tecnologia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "40d709e6-21e0-46cf-876a-8cbf672498a9",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8b5e4aba-fb80-4d2f-b5e2-b37657d8e6ac",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "69c4332f-f065-4c70-b5e6-8a1dde1d6d69",
+        "text": "assicurazione",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

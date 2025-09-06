@@ -1,0 +1,653 @@
+[
+  {
+    "id": "1193e309-714d-4fd8-b2d6-cff85e6ea041",
+    "text": "Volatiliteit is hoeveel de prijs van een aandeel gedurende een bepaalde periode kan veranderen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_1193e309-714d-4fd8-b2d6-cff85e6ea041.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "42d8bab5-cb12-49d3-be27-e4295332b806",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f2359a74-0c2c-452e-b48f-030e83b7cb3f",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2ecd935f-ebbb-48ca-bb3a-0b513e5cf6d0",
+    "text": "Match foto's met woorden",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2550f359-c4c2-4282-9ee3-c734ed3fe67d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_2ecd935f-ebbb-48ca-bb3a-0b513e5cf6d0_d3dae9c8-90df-4e99-b2b5-1f4ff5c93503.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d3dae9c8-90df-4e99-b2b5-1f4ff5c93503",
+        "text": "Temperatuur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "059a11fe-7a33-4196-a11d-4845b2a4e13b",
+        "text": "Appel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fae21c12-97f4-4922-946c-bad9a3903675",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_2ecd935f-ebbb-48ca-bb3a-0b513e5cf6d0_059a11fe-7a33-4196-a11d-4845b2a4e13b.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "cb4d0c1f-d4a2-4e69-9efe-ff0a8393ea0c",
+        "text": "Stemming",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b2488ca0-4502-4bf2-be59-21cf04e2b8b6",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_2ecd935f-ebbb-48ca-bb3a-0b513e5cf6d0_cb4d0c1f-d4a2-4e69-9efe-ff0a8393ea0c.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d61636ab-7930-4499-b64a-3d1fb8688473",
+        "text": "Risico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "f9bf4da7-a0f2-4143-a9cc-586447b0f9b7",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_2ecd935f-ebbb-48ca-bb3a-0b513e5cf6d0_d61636ab-7930-4499-b64a-3d1fb8688473.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "57e76e2b-90d5-4c69-95bf-a812c9cb35cf",
+    "text": "Match foto's met woorden",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "22af2411-6e25-4d52-8bdf-a4ec8d270250",
+        "text": "Weer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "86328b40-eb8f-4cdb-880a-f6289cf3cce1",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_57e76e2b-90d5-4c69-95bf-a812c9cb35cf_22af2411-6e25-4d52-8bdf-a4ec8d270250.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5a84946f-96d8-450e-967b-3b18d7c16558",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_57e76e2b-90d5-4c69-95bf-a812c9cb35cf_9aeb5403-6658-4173-aa88-4eddf8193822.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9aeb5403-6658-4173-aa88-4eddf8193822",
+        "text": "Nvidia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "92145d10-f885-4c81-a41d-2d210b442dc2",
+        "text": "Zonnepositie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fe7c5f3b-817c-4ec5-b2ed-4da41f941135",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_57e76e2b-90d5-4c69-95bf-a812c9cb35cf_92145d10-f885-4c81-a41d-2d210b442dc2.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3675294f-3d60-48d9-ab80-1a7450398a60",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_57e76e2b-90d5-4c69-95bf-a812c9cb35cf_a5a23823-45fb-4799-ac26-e171466c711b.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "a5a23823-45fb-4799-ac26-e171466c711b",
+        "text": "Risico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "679bf80f-4e3b-4ddc-95ab-f252b8a127f5",
+    "text": "Als de prijs van een aandeel veel lll000 is, is er een lage volatiliteit.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5b6b44b-8011-4907-8edc-1c5fc2d50c39",
+        "text": "veranderingen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0ce93cef-0f03-4b1c-af0c-73b0c2cc914a",
+        "text": "afnemen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cd29eb63-4bf0-4e6d-a148-5a079bf2d2ba",
+        "text": "verhoogt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "59c9ed18-16a5-4782-931b-d97b05bb080e",
+        "text": "verandert niet",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6d87eac7-a278-46cc-9092-cc5809d60e29",
+    "text": "Als de prijs van een aandeel niet veel verandert, is er een lage volatiliteit.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_6d87eac7-a278-46cc-9092-cc5809d60e29.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d738ef5d-4093-460a-8ecd-fb3439616c7f",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c04d32a5-0053-4a81-bdba-78b575788cd4",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "81ec7af6-e599-43cc-a059-f2e84d3566ba",
+    "text": "Match foto's met woorden",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3170a27a-3157-40bb-b0c7-6ed168124fe0",
+        "text": "Weer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "71aecf9e-729b-4606-819d-aa740a82c6e4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_81ec7af6-e599-43cc-a059-f2e84d3566ba_3170a27a-3157-40bb-b0c7-6ed168124fe0.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b4fb8f6c-a82d-483f-87f6-3f517a3ece76",
+        "text": "Tesla",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ce88ac2f-5be5-438e-ba0d-6f42f08372cf",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_81ec7af6-e599-43cc-a059-f2e84d3566ba_b4fb8f6c-a82d-483f-87f6-3f517a3ece76.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "8597822e-8bb3-4aff-b02b-24c999c95bfb",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_81ec7af6-e599-43cc-a059-f2e84d3566ba_6393e849-2cf5-41c9-85a9-cf8b9ccb20c9.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6393e849-2cf5-41c9-85a9-cf8b9ccb20c9",
+        "text": "Stemming",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2d17d565-6746-461f-8595-186c0e144cea",
+        "text": "Risico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "b029ee98-3dc6-4f20-8628-0a2c78139bcc",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_81ec7af6-e599-43cc-a059-f2e84d3566ba_2d17d565-6746-461f-8595-186c0e144cea.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8f3e196a-b55f-4022-aa99-5badcd964bb6",
+    "text": "Als de prijs van een aandeel niet veel verandert, wordt dit genoemd:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e944340d-240a-4eeb-bb54-b93f72d41e25",
+        "text": "toename",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0c456508-f3dd-4aba-9471-c09a2e7fdb06",
+        "text": "lage volatiliteit",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d55eceec-cf3d-47a8-87ef-ea673bfc7589",
+        "text": "hoog volatiliteit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "22feba70-d617-4216-a47c-21e82b68cce1",
+        "text": "stabiliteit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9ed63692-0ec2-484a-96ff-e670234da78a",
+    "text": "Als een aandelenkoers aanzienlijk verandert, wordt deze <label>0</label> -volatiliteit genoemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f5b3683b-bd11-4246-b210-0f5eefe6c201",
+        "text": "gering",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af0c463a-b44b-4706-ae5b-d2ecea10455a",
+        "text": "minderjarige",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b104c667-f8bd-4400-971c-2d9b87147d48",
+        "text": "laag",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "099ae0fb-b6d7-49b4-9eb8-4de2543179f5",
+        "text": "stal",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e0372c5c-4108-4741-8341-3e86e64b4945",
+        "text": "hoog",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a9505481-6113-4d12-9d80-115a885529a0",
+    "text": "<label>0</label> is hoeveel de <label>1</label> van een voorraad <label>2</label> gedurende een bepaalde periode kan Lll222.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "16c901a4-649a-40d5-83cc-64f8fdaf3195",
+        "text": "Diversificatie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "149660d3-d3cb-4ab4-86c4-1744c69378ed",
+        "text": "blijven",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "60afee3b-93bf-4baf-9bc2-bf848db4ad23",
+        "text": "naam",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "64e9cbca-329f-4d7d-89b4-f98f47b91738",
+        "text": "Wisselvalligheid",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "08927bc6-29d3-4c88-a261-d964d906ffb0",
+        "text": "prijs",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "15025d94-db57-4906-9fd7-4b08dcc41e48",
+        "text": "wijziging",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "b7cc583f-47f6-4af4-9215-cb6d2b141aa7",
+    "text": "Als een aandelenkoers <label>0</label> verandert, wordt deze hoge volatiliteit genoemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e527c5e9-6402-48e4-8b25-1067c3a2f7ce",
+        "text": "lichtelijk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1e425313-cf85-4efa-865b-68701178a715",
+        "text": "minder",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9752e8a4-3755-4068-9a85-64f4c94f3853",
+        "text": "klein",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a0a9c509-7725-47a2-a702-5fa281e3eca7",
+        "text": "een beetje",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "27ae29bf-da19-4a73-9b79-aea1ef625a28",
+        "text": "aanzienlijk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bf1fb395-f0c1-4106-9f8f-f0e5455b7790",
+    "text": "Als een aandelenprijs aanzienlijk verandert, wordt dit genoemd:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0f8533d7-9ab6-4489-90e9-e6bdeb39f0df",
+        "text": "hoog volatiliteit",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3e277165-1013-49a0-afb3-a60be45e4dd1",
+        "text": "lage volatiliteit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c11be206-4885-46ee-8708-4b58f3ed3f3a",
+        "text": "toename",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2803962a-6964-4776-9580-ffa01820df4b",
+        "text": "stabiliteit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c5cfd533-bce9-46a4-94db-a8345da4388f",
+    "text": "Volatiliteit is hoeveel de <label>0</label> van een voorraad gedurende een bepaalde periode kan veranderen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4a6f47a8-0f22-470f-93fb-86212d0c66a5",
+        "text": "winst",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e56f3f0c-8c61-4cf6-aedb-98f927776e22",
+        "text": "naam",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ea2d9e46-f464-436f-bb3b-b13feac21529",
+        "text": "kleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "87a3769f-4825-4976-967f-6f2a9cf922cd",
+        "text": "ticker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "34536ecf-a9a3-46d5-917a-ef08070a2d97",
+        "text": "prijs",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d18c47aa-8bb6-4416-969a-74f58d3dfd2b",
+    "text": "<label>0</label> is hoeveel de prijs van een aandeel gedurende een bepaalde periode kan veranderen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e7ccddcb-1b7d-43ad-87f8-cb8646c6baba",
+        "text": "Toewijzing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "45655b7a-d709-4632-89ec-13c05764e9ff",
+        "text": "Diversificatie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "32731c72-ee4e-4651-b96b-1227fab505ec",
+        "text": "Voorspelling",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa72ae66-3ead-4b8c-8e2a-340e880cd736",
+        "text": "Wisselvalligheid",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e2dd4b0b-8f1b-4c43-9c05-d1acbe9bf073",
+    "text": "Als een aandelenkoers aanzienlijk verandert, wordt deze hoge volatiliteit genoemd.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_fc3de484-7bec-4ab7-82cb-e46fcfaec2bb_e2dd4b0b-8f1b-4c43-9c05-d1acbe9bf073.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a27d991d-2875-40c1-bc55-7d7ea64305a8",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5904e8aa-e59f-4e09-806e-31f13a49a3c2",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

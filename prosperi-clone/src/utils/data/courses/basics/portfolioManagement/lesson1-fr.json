@@ -1,0 +1,548 @@
+[
+  {
+    "id": "12cd7c68-c467-40ec-8a85-fb9706a702d2",
+    "text": "La gestion du portefeuille efficace est le mélange d'actifs.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "42c1b55d-5c0c-4e5d-aa72-a4ff0090b582",
+        "text": "Risque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3cae8f9f-82b2-43c2-bf99-87e60e093106",
+        "text": "Inconvénient",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4a910bc4-e59e-44c4-8a6b-7bb391605df2",
+        "text": "Prix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bbbf0d07-a37a-4a8a-82fa-fd6092130398",
+        "text": "Clé",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "22d969a7-d4ee-4b18-a084-aaa3989a44c1",
+    "text": "Un mélange d'actifs fournit… et réduit les risques.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cf42c1ca-e9f4-4a52-a1d8-f8444b43aa3d",
+        "text": "Frais",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2e69522a-6da8-4004-95f1-7050eaae7f86",
+        "text": "Paix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2b48a6bb-4cca-4eb4-9c19-18402ca79811",
+        "text": "Équilibre",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "23bd7ed3-274a-4873-ac41-c3a238d0b468",
+        "text": "Problèmes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3c10259a-a3e1-4f55-9e76-9377f1b4a005",
+    "text": "Sélectionnez une image du portefeuille",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "20dee938-8e72-45f0-8570-052d60a2743f",
+        "text": "Crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_3c10259a-a3e1-4f55-9e76-9377f1b4a005_20dee938-8e72-45f0-8570-052d60a2743f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "58b382a9-5ef4-47da-81e5-88b826b4f329",
+        "text": "Lier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_3c10259a-a3e1-4f55-9e76-9377f1b4a005_58b382a9-5ef4-47da-81e5-88b826b4f329.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "66d5f515-8970-4bc7-9333-abe028b176ce",
+        "text": "Action",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_3c10259a-a3e1-4f55-9e76-9377f1b4a005_66d5f515-8970-4bc7-9333-abe028b176ce.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "af34f0f5-8288-44d9-a640-72ba2bd03e46",
+        "text": "Portefeuille",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_3c10259a-a3e1-4f55-9e76-9377f1b4a005_af34f0f5-8288-44d9-a640-72ba2bd03e46.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "400d89ca-3b22-4aa9-bc2d-acbc35f07f8d",
+    "text": "Sélectionnez une image du portefeuille",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "05237539-9d9d-407e-acb7-252d803897ec",
+        "text": "Lier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_400d89ca-3b22-4aa9-bc2d-acbc35f07f8d_05237539-9d9d-407e-acb7-252d803897ec.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0443c1f0-f87c-4e86-850a-e921d4d577ab",
+        "text": "Portefeuille",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_400d89ca-3b22-4aa9-bc2d-acbc35f07f8d_0443c1f0-f87c-4e86-850a-e921d4d577ab.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "e0c74b9d-67a2-411f-aa6e-14f5072f41ee",
+        "text": "Crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_400d89ca-3b22-4aa9-bc2d-acbc35f07f8d_e0c74b9d-67a2-411f-aa6e-14f5072f41ee.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d5dc1a60-9495-4b03-bd59-3baa83f532e5",
+        "text": "Immobilier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_400d89ca-3b22-4aa9-bc2d-acbc35f07f8d_d5dc1a60-9495-4b03-bd59-3baa83f532e5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "50189b0b-71d2-4c0b-a1d2-bcdf3867e38d",
+    "text": "La clé de la gestion efficace du portefeuille est le <label>0</label> des actifs.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f533716b-0b4e-4c87-bf04-daaae4639d92",
+        "text": "Prix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c8ab6c61-adf0-4a03-b17d-193d14c87ea4",
+        "text": "Couleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4d841fb9-fe30-4903-84cb-8ded677b220c",
+        "text": "Nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "22a4fdc7-8e63-468f-99b2-627b81985c08",
+        "text": "Mélanger",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6b1a6858-9eae-4da1-937b-798b40912d58",
+    "text": "Un <label>0</label> est une collection d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0a2dc0ae-0b36-4e58-8656-6bedd96ea2cf",
+        "text": "Immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ec46aa89-7152-4e25-81b3-867654d1bd70",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "de0b9044-a694-4d73-af38-253eccb0f7c1",
+        "text": "Action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "81349626-7ff6-4c70-8f74-9b5882f1ce95",
+        "text": "Portefeuille",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7682f155-a2cd-44f8-82bb-814014bb9db9",
+    "text": "Un lll000 d'actifs fournit l'équilibre et réduit les risques.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d35af646-0840-43b0-852c-8513fecd430a",
+        "text": "Prix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "31e65603-ceac-4e84-b276-6f995c64e4e5",
+        "text": "Nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e7099c6b-c34d-4f8d-b876-15758a05b63e",
+        "text": "Couleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1f204967-7ba1-48a6-87a6-3f53269256ae",
+        "text": "Mélanger",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a41b5ca1-7e59-44a1-8614-ef3f79b8c8e7",
+    "text": "Sélectionnez une image du portefeuille",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "47a25dc8-ebc7-449f-b380-3c0f9a57d033",
+        "text": "Or",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_a41b5ca1-7e59-44a1-8614-ef3f79b8c8e7_47a25dc8-ebc7-449f-b380-3c0f9a57d033.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2903032f-e558-4389-98fc-1fc8f9a0d64e",
+        "text": "Crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_a41b5ca1-7e59-44a1-8614-ef3f79b8c8e7_2903032f-e558-4389-98fc-1fc8f9a0d64e.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a1fd54ed-398d-4b91-9517-fe6044ea9464",
+        "text": "Action",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_a41b5ca1-7e59-44a1-8614-ef3f79b8c8e7_a1fd54ed-398d-4b91-9517-fe6044ea9464.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8ff2f5b8-1f02-4c03-8dce-265cafb4575a",
+        "text": "Portefeuille",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_a41b5ca1-7e59-44a1-8614-ef3f79b8c8e7_8ff2f5b8-1f02-4c03-8dce-265cafb4575a.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b66920de-6633-4b26-a956-112096152bb6",
+    "text": "Un mélange d'actifs offre un équilibre et réduit les risques.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_b66920de-6633-4b26-a956-112096152bb6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5fe28b17-54cf-4f75-a2f3-4e0b430155d0",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "451015cc-7d93-4c4a-a7a2-dba5ef0deb81",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cafa26c5-65b9-4e24-a515-ced315235cef",
+    "text": "Le <label>0</label> à la gestion efficace du portefeuille est le mélange d'actifs.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6e612ed4-d21c-44a9-a493-272a0ddcb47c",
+        "text": "Risque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0e2a02fd-8f4c-42cd-a3af-9ae035375b46",
+        "text": "Prix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "089dc270-ab8f-49b4-b5dd-2af96c3fa257",
+        "text": "Inconvénient",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "979171a4-488a-4842-8557-113d154751b7",
+        "text": "Clé",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d154d3bc-a13e-4684-bf3f-ca26d78e0143",
+    "text": "Un <label>0</label> est un <label>1</label> des actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7a4856a-5415-43a9-8951-ac41ac1c787a",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6fba8916-a85a-42b7-9f2a-13afa6feea66",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "161d0f2f-f959-4392-b913-7923d97411c7",
+        "text": "Magasin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a0f385e3-0086-4740-ad98-30bf6a5a4a40",
+        "text": "Marché",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "04cb58d8-d0ca-4707-9e71-dc51cadde532",
+        "text": "Portefeuille",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0dd90df1-30cb-42a6-acc3-4df62ec565ad",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d25dd7ec-d165-4261-8482-2d2cbc90ced9",
+    "text": "La clé d'une gestion efficace du portefeuille est la combinaison d'actifs.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_d25dd7ec-d165-4261-8482-2d2cbc90ced9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "43d3a071-f97a-42e6-8a4d-370431135c36",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "560d23ee-7b02-465f-8a32-b7a981b2bdf5",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f62e7575-e3c1-4a8c-a157-41606a2027f9",
+    "text": "Un portefeuille est un LLLR000 d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0463b771-783a-4e36-bb17-62a5d7a42bf5",
+        "text": "Marché",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6267573b-a554-4398-b517-4dbe6e96ff5c",
+        "text": "Magasin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4915e629-73c5-4e5e-b60b-59abca643dd8",
+        "text": "Document",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "071c67bb-ddf6-4007-90c3-daeeae3cc03f",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f92d10fd-f083-453b-8ff1-259a5332b437",
+    "text": "Un portefeuille est une collection d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_c4c68a4b-b6a0-491e-a59b-d566be939e13_f92d10fd-f083-453b-8ff1-259a5332b437.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "17ede06d-4c1a-452a-8fd4-0e5a48b77835",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b166c21a-131d-4b65-8ff4-9ed910ff70cc",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

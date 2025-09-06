@@ -1,0 +1,506 @@
+[
+  {
+    "id": "41b66ac1-e920-42b0-9a54-3d07c9ac316e",
+    "text": "Een <label>0</label> -account is een regeling met een gereguleerd brokeragebedrijf, dat namens de belegger <label>1</label> uitvoert.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "171cd869-28f6-4835-8061-b79227f34e89",
+        "text": "aandelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "17b88adc-69c5-4e06-be08-ff0bcb125caf",
+        "text": "bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "25ff1a38-db04-44b1-aaae-6c3c3557b589",
+        "text": "makelaardij",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "92a4f776-8c1d-414b-81fb-793df0bce701",
+        "text": "handel",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "45e39b37-8c39-46c4-9429-eca92463dc08",
+    "text": "Een <label>0</label> -brokerage -account vereist dat u <label>1</label> contant geld moet maken om te beginnen met handelen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "88f5d7a0-2dd1-4995-af6b-223848d1d54f",
+        "text": "terugtrekken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "08e15e9e-48c7-45b0-af0b-459df96c74e9",
+        "text": "marge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e9ac02c9-8a86-4c38-be21-7d49a85d6fb6",
+        "text": "contant geld",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f9e778c2-4a04-4a38-b4d8-f35c6d29ba3c",
+        "text": "borg",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4be5bcbc-335d-48bc-9ed6-9f60917fc064",
+    "text": "Er zijn twee hoofdtypen brokerage -accounts: contant geld en marge.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_4be5bcbc-335d-48bc-9ed6-9f60917fc064.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d3888a3d-f75b-4941-9aee-26c915ac9607",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a4529487-9ed2-4a5e-b880-07c456a6d133",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "593afdb3-033b-4051-9f9e-7e0f021e3867",
+    "text": "In tegenstelling tot een contante account, stelt een <label>0</label> -account u in staat om <label>1</label> -fondsen te beginnen met handelen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "71d96c24-f134-4edf-a0b3-022102458b29",
+        "text": "bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2fdf949c-2463-405c-84b0-86e8d337f327",
+        "text": "creëren",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "df1f71b3-f7db-4097-98a3-d2e03b660f15",
+        "text": "marge",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e05a68d5-13b8-427d-9c86-159eafc7979b",
+        "text": "lenen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "59c4dd5b-bfa7-42f4-b85e-97b3b377ceff",
+    "text": "In welk type makelaardij moet u contant geld storten om te beginnen met handelen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8ca46897-2c22-4ff6-895f-033a8973c53c",
+        "text": "Marge brokerage",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e25d7571-c217-4930-84c1-bf4d2652357f",
+        "text": "Automakelaar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c691b57a-4620-478d-85b0-f146f490680e",
+        "text": "Onroerendgoedmakelaardij",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bae2a016-fffa-45dd-a431-4fbad9cfa220",
+        "text": "Geldmakelaar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "68c6cb13-9c40-46fb-9a7f-296dd500567b",
+    "text": "Er zijn twee hoofdtypen van ___: contant geld en marge.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "78e213fc-e9a7-4806-ac40-0df112a5d924",
+        "text": "Brokerage -accounts",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3930c899-a55b-4f78-9f72-0e21d7870121",
+        "text": "aandelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "be35ff94-5f1e-447c-82b1-f5b2fb21fe53",
+        "text": "beleggingsstrategieën",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fa97e8a6-12ff-420c-86ec-cb4d060774d1",
+        "text": "investeringen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8173f811-563a-4f9e-b141-580374ce27c9",
+    "text": "U kunt toegang hebben tot de aandelenmarkt, beleggingsfondsen en andere effecten door een brokerage -account te openen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_8173f811-563a-4f9e-b141-580374ce27c9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8a35fcbb-059a-48be-91d9-f16c2358a48e",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6f82f92e-ae30-451d-a878-0dfaeed3525c",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "82902c17-d22c-4bc2-b5c2-b60a50ae21e2",
+    "text": "Met welk type brokerage -account kunt u geld lenen om te beginnen met handelen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7ef847da-2d63-4c20-b40b-47f13b3c95d1",
+        "text": "Marge -account",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_82902c17-d22c-4bc2-b5c2-b60a50ae21e2_7ef847da-2d63-4c20-b40b-47f13b3c95d1.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6168687c-88c7-4165-a343-3f3db6078ec9",
+        "text": "Kasrekening",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_82902c17-d22c-4bc2-b5c2-b60a50ae21e2_6168687c-88c7-4165-a343-3f3db6078ec9.svg",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "92a2be63-7fb5-4865-9c0f-6f61b6ba0a3d",
+    "text": "Hoe een regeling waarin een belegger fondsen deposito's bij een gereguleerd brokeragebedrijf wordt genoemd?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6b77e89f-1ab5-4668-8020-6cde6542e8a1",
+        "text": "Beurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ce6b9cff-6512-4c20-884a-8398ae7f9add",
+        "text": "Handel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ecd83c16-1d39-4128-9cd6-69128e4af7d8",
+        "text": "Beurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9c501365-bec1-4d8c-a7d1-cfea57be8c0d",
+        "text": "Makelaarsaccount",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a238d171-847b-40f9-9d87-fa819f6ffb15",
+    "text": "In tegenstelling tot een contante account, stelt een marge -account u in staat om geld te lenen om te beginnen met handelen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_a238d171-847b-40f9-9d87-fa819f6ffb15.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bf4739f8-7557-438d-883a-ab242c2b69f2",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bb77b68f-82e7-4d82-84b4-19fd55c18dfd",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b90e5e7e-de33-4072-a103-bcec8adc3156",
+    "text": "Wat moet u storten om te beginnen met handelen met een geldmakelaardij?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1d2abbab-40dd-49e3-82ce-f683af3f4111",
+        "text": "Goederen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_b90e5e7e-de33-4072-a103-bcec8adc3156_1d2abbab-40dd-49e3-82ce-f683af3f4111.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c27bfa37-3cba-444d-ac2e-00542250985c",
+        "text": "Vastgoed",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_b90e5e7e-de33-4072-a103-bcec8adc3156_c27bfa37-3cba-444d-ac2e-00542250985c.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8f0f7fcc-8fb6-48a0-a555-92bfbe59a713",
+        "text": "Contant geld",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_b90e5e7e-de33-4072-a103-bcec8adc3156_8f0f7fcc-8fb6-48a0-a555-92bfbe59a713.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "56051e6a-852d-4a89-87c8-1e7f910bd321",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_b90e5e7e-de33-4072-a103-bcec8adc3156_56051e6a-852d-4a89-87c8-1e7f910bd321.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c41c9aab-63c8-4d8d-85c9-2c7de51c516e",
+    "text": "U kunt toegang hebben tot de <label>0</label> -markt, beleggingsfondsen en andere effecten door een <label>1</label> -account te openen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ab1fcf68-ad1c-443e-86d6-640ec4a1f3ec",
+        "text": "banken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a6da5a0a-a464-4ba8-b98e-fc6bc3a2cfe6",
+        "text": "vastgoed",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9594848f-555a-4fc4-bbcd-122c5c37b42a",
+        "text": "voorraad",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f755686c-515a-476d-aff9-37559a4c640a",
+        "text": "makelaardij",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cfa3da81-b1f6-468e-9bef-376651d00b61",
+    "text": "Een brokerage -account is een regeling met een gereguleerde beursvennootschap die namens de belegger transacties uitvoert.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_cfa3da81-b1f6-468e-9bef-376651d00b61.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c4026162-4bc2-42bf-a6be-45b589f1588e",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8121e22d-df16-42cb-b984-84d839f5b0f0",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fdfdda5a-7fe3-4fb8-b245-3d2ef6d33afa",
+    "text": "Waar heb je toegang toe door een brokerage -account te openen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0b785a73-4910-4664-b69b-d8cd527461f7",
+        "text": "Vastgoed",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_fdfdda5a-7fe3-4fb8-b245-3d2ef6d33afa_0b785a73-4910-4664-b69b-d8cd527461f7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "23f21a8f-e720-4db0-84f9-ed3edd1ac734",
+        "text": "Auto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_fdfdda5a-7fe3-4fb8-b245-3d2ef6d33afa_23f21a8f-e720-4db0-84f9-ed3edd1ac734.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e6118549-12d8-4f03-b31d-a35a87ffe93b",
+        "text": "Goud",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_fdfdda5a-7fe3-4fb8-b245-3d2ef6d33afa_e6118549-12d8-4f03-b31d-a35a87ffe93b.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2e81f37b-64ea-404f-9780-d304a5b4a1b0",
+        "text": "Beurs",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_84d0ac6d-5d06-4d99-8c69-b452355a3603_fdfdda5a-7fe3-4fb8-b245-3d2ef6d33afa_2e81f37b-64ea-404f-9780-d304a5b4a1b0.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

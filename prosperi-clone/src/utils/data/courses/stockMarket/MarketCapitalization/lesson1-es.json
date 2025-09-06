@@ -1,0 +1,506 @@
+[
+  {
+    "id": "0a3722f4-c348-4779-843f-f25bfafb186f",
+    "text": "La comunidad ___ utiliza la capitalización de mercado para determinar el tamaño de una empresa.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7d7e405d-92b6-43f3-89f6-a21ccf32427a",
+        "text": "jardinería",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_0a3722f4-c348-4779-843f-f25bfafb186f_7d7e405d-92b6-43f3-89f6-a21ccf32427a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "83ba27a2-6550-4b9a-b85f-7a127b86db9a",
+        "text": "bancaria",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_0a3722f4-c348-4779-843f-f25bfafb186f_83ba27a2-6550-4b9a-b85f-7a127b86db9a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7f951537-a243-484a-8815-f6a80d6da5d3",
+        "text": "deporte",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_0a3722f4-c348-4779-843f-f25bfafb186f_7f951537-a243-484a-8815-f6a80d6da5d3.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2e198235-9056-4f9b-8c58-ab555577672f",
+        "text": "inversión",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_0a3722f4-c348-4779-843f-f25bfafb186f_2e198235-9056-4f9b-8c58-ab555577672f.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1a557fdd-c7ab-4e8e-8cf6-bcbf7853fcb5",
+    "text": "Debe lll000 el número de acciones en circulación por el valor de mercado actual de una acción para calcular el mercado de la empresa <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3a649c0e-66e0-41de-b52c-79018a0a3916",
+        "text": "agregar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5587642e-9da2-438e-bfdc-ae5dcfc58b6b",
+        "text": "multiplicar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "659e1bce-cb66-4163-99f9-afae3524d6e6",
+        "text": "gorra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1c6e0ac1-7231-4696-9713-694f89501d0f",
+    "text": "Imagine una compañía X con 20 millones de acciones que se venden a $ 100 por acción.¿Cuál sería la capitalización de mercado de X?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "acfe42de-714a-468c-9694-6853acc3162c",
+        "text": "$ 100 mil millones",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c0c4961d-c7dd-468c-bbe3-eeed06941a37",
+        "text": "$ 1 mil millones",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "4a52cd52-8459-4434-87e8-c9fefafcf2e4",
+        "text": "$ 2 mil millones",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "2db677e0-8b8d-48d0-8265-b70566ded160",
+    "text": "Las empresas generalmente se dividen de acuerdo con la capitalización de mercado: <label>0</label>, <label>1</label> y <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "427db1a5-cecc-464e-9726-abe2abdc3d45",
+        "text": "enorme",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6b39116f-a04d-4645-bd3b-2332a106911b",
+        "text": "capa larga",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "905a5029-735d-409d-b548-af7652298cf6",
+        "text": "mediana capitalización",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "00fe4d67-8e65-45c3-a6a0-ed4d43422217",
+        "text": "pequeña tapa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "43695d66-d298-4a82-b6fc-6ad26af11aa7",
+    "text": "Market <label>0</label> se define como el valor de mercado total de todo <label>1</label> pendiente.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac96c970-c35b-4033-acda-5c8def3b3b7e",
+        "text": "compañías",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "299b9f40-6998-4c02-ad68-3aad8e72b433",
+        "text": "capitalización",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9df334f7-12b0-4c9d-b940-8d89536a0af7",
+        "text": "Comparte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5335b8e4-0b65-4700-82e9-8a4bac9abc70",
+    "text": "El mercado ___ se define como el valor de mercado total de todas las acciones pendientes.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92931544-b0dc-4162-8ed2-5640f86aa90f",
+        "text": "popularidad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a275b393-1ab3-4b95-a018-5ba9531b79eb",
+        "text": "capitalización",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5ff05737-caf9-44a0-b485-086449bba21a",
+        "text": "clasificación",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "ac7eec12-8001-4bd9-a2a9-c2899a1948b6",
+        "text": "volatilidad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "5bf2ebc0-3155-4443-b883-101c43a69b8b",
+    "text": "Las empresas generalmente se dividen según el mercado ___: gran capitalización, mediana capitalización y pequeña capitalización.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "030c3c56-a81d-4f93-8228-cd171dbbf089",
+        "text": "nombre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "05d297ae-2652-469b-bdcf-57b37285dcdc",
+        "text": "ventas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e181ee58-0530-4d6b-b2ac-cbd9ddb4f552",
+        "text": "capitalización",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "c2641ed2-ba4c-4274-b766-6998953dba64",
+        "text": "los activos totales",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "944c3e48-42e4-4228-bc52-257c6a9c2e04",
+    "text": "Un valioso ___ para un inversor que está mirando acciones y evaluando posibles inversiones es un límite de mercado.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f6b1f8f8-9e13-46cf-b0d0-908c4fffe550",
+        "text": "aplicación",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_944c3e48-42e4-4228-bc52-257c6a9c2e04_f6b1f8f8-9e13-46cf-b0d0-908c4fffe550.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "28e78622-96a3-491c-ba54-a27b8a99a453",
+        "text": "herramienta",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_944c3e48-42e4-4228-bc52-257c6a9c2e04_28e78622-96a3-491c-ba54-a27b8a99a453.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "e5e44b39-f81c-43a7-a9e2-47bb13a05725",
+        "text": "precio",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_944c3e48-42e4-4228-bc52-257c6a9c2e04_e5e44b39-f81c-43a7-a9e2-47bb13a05725.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "57404d2a-e781-4a92-9212-c759cb905dd5",
+        "text": "existencias",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_944c3e48-42e4-4228-bc52-257c6a9c2e04_57404d2a-e781-4a92-9212-c759cb905dd5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b2975aea-9c07-405f-b0d1-c37ca09f3c24",
+    "text": "La comunidad de inversiones utiliza la capitalización de mercado para determinar el tamaño de una empresa en lugar de las ventas o las cifras de activos totales.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "845200a3-3de9-46eb-93a2-68f0b5899c6d",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4d5b26e8-12fc-4f22-a85e-ec07c7d909dc",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b6cf7112-294c-49dd-bb19-e516e749f92f",
+    "text": "La capitalización de mercado se define como el valor total de mercado de todas las acciones en circulación.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_b6cf7112-294c-49dd-bb19-e516e749f92f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d3bebed3-dfd3-469e-bdf5-5207d11b155b",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2692ddad-73bb-473a-ac8b-2556aa0abc30",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d3b15954-3bcf-4c9b-b56a-76d0b0a20218",
+    "text": "Una herramienta valiosa para que un inversor evalúe posibles inversiones es un ___ CAP.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c06a07f5-fe0f-4b04-ac27-be1459fb3ef9",
+        "text": "cabeza",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8a145842-6cdf-4155-bc89-898277d35533",
+        "text": "mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "806ccba7-36c3-433b-9613-ba67ab038002",
+        "text": "hielo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "eab8828b-a975-40fd-9ce4-a91c454832f7",
+        "text": "precio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dedb0e71-6e01-4cfe-ae36-5bd40f610f56",
+    "text": "La comunidad de inversiones utiliza la capitalización de mercado para determinar el <label>0</label> de una empresa en lugar de las ventas o las cifras totales de <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "548ee0f6-ed67-4571-b653-396fa89154dd",
+        "text": "nombre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e278259a-ee48-4985-85a9-03de878ddb14",
+        "text": "número",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3b14d073-59a8-4eeb-9e48-44fdc5fa5de6",
+        "text": "altura",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e3dc9281-b013-4731-9531-63e1eb5d22a6",
+        "text": "tamaño",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3f541616-6075-481b-a3a8-b1c4da59a205",
+        "text": "activo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f2f6b531-f27e-4e6a-99f4-7e9457287fc0",
+    "text": "Las empresas generalmente se dividen según la capitalización de mercado: gran capitalización, mediana capitalización y pequeña capitalización.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_f2f6b531-f27e-4e6a-99f4-7e9457287fc0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "721b7baf-dd7c-4128-ad4c-6cd04657867f",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "64f9a73e-fd1e-42d8-b8e9-a38627856363",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f33782f3-58e2-4ad6-a015-475ff83b39dc",
+    "text": "Una herramienta valiosa para que un inversor evalúe posibles inversiones es un límite de mercado.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_c512dd80-cf2a-4d39-bb60-fba1c0282147_f33782f3-58e2-4ad6-a015-475ff83b39dc.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "992e2715-137a-4263-aadb-41ef888dd5c8",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f7cc875a-3999-4171-a3ef-9839660d8714",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

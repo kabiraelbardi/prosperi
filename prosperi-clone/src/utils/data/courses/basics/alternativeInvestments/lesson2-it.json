@@ -1,0 +1,618 @@
+[
+  {
+    "id": "189d990e-a28e-4379-aa1b-66ebbded0dd7",
+    "text": "Seleziona un'immagine di un contratto di opzione",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac63082c-cb3c-4478-8833-482968824eea",
+        "text": "Grano",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_189d990e-a28e-4379-aa1b-66ebbded0dd7_ac63082c-cb3c-4478-8833-482968824eea.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a1fef9b6-b3cd-4543-a488-b082a87f78d2",
+        "text": "Azione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_189d990e-a28e-4379-aa1b-66ebbded0dd7_a1fef9b6-b3cd-4543-a488-b082a87f78d2.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4f495e87-f443-452b-93fc-4d586360e4ec",
+        "text": "Opzione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_189d990e-a28e-4379-aa1b-66ebbded0dd7_4f495e87-f443-452b-93fc-4d586360e4ec.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "97845156-2ce3-4ecd-938d-6c255666eb8d",
+        "text": "Legame",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_189d990e-a28e-4379-aa1b-66ebbded0dd7_97845156-2ce3-4ecd-938d-6c255666eb8d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "20c35239-ec07-4729-b582-60174640e69a",
+    "text": "Seleziona un'immagine dell'investimento in materia di merci",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e7fb30bd-8952-47e2-877e-4ab1daabc509",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "907586f9-e1ef-41c3-a65d-38c856677ade",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_20c35239-ec07-4729-b582-60174640e69a_e7fb30bd-8952-47e2-877e-4ab1daabc509.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "98138939-574f-4106-b5fa-819c294fa3ac",
+        "text": "Legame",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f380fb99-fb24-4082-ae78-7f44d51cfbef",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_20c35239-ec07-4729-b582-60174640e69a_98138939-574f-4106-b5fa-819c294fa3ac.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2baf8280-96b1-4ee0-a7da-3bd81b50d90a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_20c35239-ec07-4729-b582-60174640e69a_410f8d39-ac22-4d93-a97c-e1c86873cf4a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "410f8d39-ac22-4d93-a97c-e1c86873cf4a",
+        "text": "Contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "426fe452-26fe-4473-991f-86f268d3b94c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_20c35239-ec07-4729-b582-60174640e69a_11caeebd-7e9f-4335-92a9-c89e1f210c87.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "11caeebd-7e9f-4335-92a9-c89e1f210c87",
+        "text": "Merce (grano)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "26811a61-d4ca-4b45-84b2-de81b4237dc2",
+    "text": "Le opzioni sono negoziabili, ma a differenza delle azioni, un'opzione è un contratto.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a11183cc-4d8f-4009-9c5c-36178effcab8",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "02728145-795b-4e88-842b-a5c56d908111",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "26e41af3-6f7f-4b7d-9c8b-da9632c3148f",
+    "text": "Le merci possono essere un modo essenziale per i portafogli <label>0</label> oltre le attività tradizionali.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a1afdb80-159c-425c-a33d-9c200ee8120e",
+        "text": "Chiarire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "170c15a9-0609-49ab-972f-bc005f1819c6",
+        "text": "Perdere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dfd8a979-e21a-4ffc-884c-bdb3d5115fa8",
+        "text": "Diminuire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d5586c5e-ae11-4f33-b457-812c1a2f18aa",
+        "text": "Diversificare",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "550c729d-f2bc-40e3-b17d-60fad7d0eaa3",
+    "text": "Seleziona un'immagine di un contratto di opzione",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9919fe49-fcf9-49ab-8bec-b80e89a5eebf",
+        "text": "Immobiliare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_550c729d-f2bc-40e3-b17d-60fad7d0eaa3_9919fe49-fcf9-49ab-8bec-b80e89a5eebf.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "692493ff-4d3c-4878-9aeb-f2d5dcde44e3",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_550c729d-f2bc-40e3-b17d-60fad7d0eaa3_692493ff-4d3c-4878-9aeb-f2d5dcde44e3.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4a0715fb-a2ba-42c3-9f46-ac4eef62b1a1",
+        "text": "Azione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_550c729d-f2bc-40e3-b17d-60fad7d0eaa3_4a0715fb-a2ba-42c3-9f46-ac4eef62b1a1.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7586ad6f-4e8c-436c-b65f-891149892b6a",
+        "text": "Opzione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_550c729d-f2bc-40e3-b17d-60fad7d0eaa3_7586ad6f-4e8c-436c-b65f-891149892b6a.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "56d18356-bce6-4c37-b3ae-5dce20a757d6",
+    "text": "Seleziona un'immagine dell'investimento in materia di merci",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "35cba3e5-11a2-4549-917e-c03432a93d59",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_56d18356-bce6-4c37-b3ae-5dce20a757d6_f1934573-f79d-4887-be3c-5099205489fa.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f1934573-f79d-4887-be3c-5099205489fa",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ef78644a-baf7-45ad-9dc6-26ae4e3b404f",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "179fdd61-5b9d-4d21-a213-c43386d3f1b1",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_56d18356-bce6-4c37-b3ae-5dce20a757d6_ef78644a-baf7-45ad-9dc6-26ae4e3b404f.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "0aa60c45-0cf2-4b07-838e-50ec0e05a289",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_56d18356-bce6-4c37-b3ae-5dce20a757d6_e72bdda3-f72d-403a-a510-7a48108e0236.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e72bdda3-f72d-403a-a510-7a48108e0236",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c181a4d7-1b3e-4277-8213-baa41aa6802f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_56d18356-bce6-4c37-b3ae-5dce20a757d6_f531eb8f-cefa-4fd2-beb3-63ca3afa9b55.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f531eb8f-cefa-4fd2-beb3-63ca3afa9b55",
+        "text": "Merce (petrolio)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "68e2270d-1b4a-428c-a5cd-cd38abf7b839",
+    "text": "Le merci possono essere un modo essenziale per diversificare i portafogli oltre le attività tradizionali.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_68e2270d-1b4a-428c-a5cd-cd38abf7b839.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c18f42a9-cd76-4f05-a6d7-163b4573d0f5",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "87b1a95c-3dd6-4d0f-b9a1-96aa2d246585",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6fcbbf25-1ada-4e83-9e05-79c041e56ff1",
+    "text": "Esempi di merci includono <label>0</label>, oro, rame e zucchero.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6388c235-bd41-458c-afb0-2b41fd648877",
+        "text": "Condividere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5abb0b02-0dff-4592-a5ca-052d4529c80f",
+        "text": "ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5529081-a6ae-49ae-86e3-d7ee4720a4d9",
+        "text": "Opzioni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3bc2ecb4-9463-4bc5-8b37-216d2b2d1667",
+        "text": "Olio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "78105914-a6a5-49b0-a123-66cde5da05b5",
+    "text": "Esempi di merci includono petrolio, oro, rame e….",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "faff5eaf-1246-44ce-91ae-2ec573ef21b3",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f4a6750c-3443-438a-ad11-11c3b8be86f3",
+        "text": "Contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d3ee1fc1-2928-4750-8a32-7f52947035f4",
+        "text": "Immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3bde8f37-e191-4d9b-bd0b-e7285a4eb014",
+        "text": "Zucchero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "91baed4f-8d48-4e02-81c5-813e7eddafd1",
+    "text": "Seleziona un'immagine dell'investimento in materia di merci",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "750f7b31-7a84-4c95-a0ac-6626012169dd",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b552575c-c481-426e-995b-72f4779b6168",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_91baed4f-8d48-4e02-81c5-813e7eddafd1_750f7b31-7a84-4c95-a0ac-6626012169dd.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "24573b4c-d064-430c-bc3b-f99d73930075",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_91baed4f-8d48-4e02-81c5-813e7eddafd1_869b0a37-cca4-4051-b94c-7f7a57395ffb.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "869b0a37-cca4-4051-b94c-7f7a57395ffb",
+        "text": "Immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ce4e99b0-3d2d-4eac-b461-b7c7163b6e6a",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c97379f1-b3c2-4c6c-8842-ad6e394cb46e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_91baed4f-8d48-4e02-81c5-813e7eddafd1_ce4e99b0-3d2d-4eac-b461-b7c7163b6e6a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6f80c412-5322-4d0c-ada3-19d2f1161850",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_91baed4f-8d48-4e02-81c5-813e7eddafd1_ea9cb9bb-e4d3-4211-9e56-3b7f749a996e.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "ea9cb9bb-e4d3-4211-9e56-3b7f749a996e",
+        "text": "Merce (zucchero)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a1fa7153-c717-4c1c-a6e9-e90d3a460c00",
+    "text": "Esempi di merci includono petrolio, oro, rame e zucchero.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_a1fa7153-c717-4c1c-a6e9-e90d3a460c00.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cac518a2-6f90-4f17-bfa9-c6fa25d90587",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4b2e164a-71c3-4169-a487-510e4446bfcd",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a60052aa-6910-45f8-9301-7d57adc41aba",
+    "text": "Seleziona un'immagine di un contratto di opzione",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9ac87cb8-b02a-4649-8b53-9fbc613976e1",
+        "text": "Opzione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_a60052aa-6910-45f8-9301-7d57adc41aba_9ac87cb8-b02a-4649-8b53-9fbc613976e1.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8f27e3c5-f39b-4f16-93e4-e85c79234af8",
+        "text": "Azione",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_a60052aa-6910-45f8-9301-7d57adc41aba_8f27e3c5-f39b-4f16-93e4-e85c79234af8.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7b251fa5-05fa-47a1-a803-527ddc271d70",
+        "text": "Oro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_a60052aa-6910-45f8-9301-7d57adc41aba_7b251fa5-05fa-47a1-a803-527ddc271d70.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "aa4b98d4-b8b5-48ac-af02-77bfd8806d6d",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_32e6a775-82e9-437b-825c-166efa2059ee_a60052aa-6910-45f8-9301-7d57adc41aba_aa4b98d4-b8b5-48ac-af02-77bfd8806d6d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e05fb4c8-ab34-453f-b71a-23534f9aec1c",
+    "text": "Le merci possono essere un modo essenziale per ... portafogli oltre le attività tradizionali.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c027bb8b-6d8f-455f-9542-8727944a1b0a",
+        "text": "Diminuire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "94a31678-5932-4c00-a090-bc93500dceb8",
+        "text": "Perdere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "14890077-315a-4df5-939a-2d404d1c124d",
+        "text": "Diversificare",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "7f0921a9-64fe-4c20-a746-c75d6c7aae62",
+        "text": "Chiarire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ef41375d-c548-4a04-a71c-bffca12540dd",
+    "text": "Esempi di merci includono petrolio, <label>0</label>, rame e zucchero.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2a125c57-04e9-425f-84ad-f8f774e9b5e0",
+        "text": "Azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "afbe5901-8044-48bc-a401-d384ef8609f2",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d336b5de-c19e-43a6-833d-c069b2b53805",
+        "text": "Contratto futures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5c13e675-0a11-4973-b40e-f0836735ebe4",
+        "text": "Oro",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

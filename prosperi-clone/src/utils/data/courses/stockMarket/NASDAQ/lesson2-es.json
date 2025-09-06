@@ -1,0 +1,513 @@
+[
+  {
+    "id": "01bba7e6-9ff7-46f8-b2fa-e67b03d49975",
+    "text": "¿Cuál es la primera bolsa de valores electrónica de los Estados Unidos?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b852e1ed-47d2-4b13-9b9a-619a578f2df7",
+        "text": "Bolsa de Valores de Londres (LSE)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_01bba7e6-9ff7-46f8-b2fa-e67b03d49975_b852e1ed-47d2-4b13-9b9a-619a578f2df7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3fb6a5d9-63e0-4399-a214-3602be7d4099",
+        "text": "Bolsa de Valores de Tokio (JPX)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_01bba7e6-9ff7-46f8-b2fa-e67b03d49975_3fb6a5d9-63e0-4399-a214-3602be7d4099.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2bc86014-d344-49b7-bd27-e8bd97fb533e",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_01bba7e6-9ff7-46f8-b2fa-e67b03d49975_2bc86014-d344-49b7-bd27-e8bd97fb533e.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "adf26502-4d16-4fbd-93ba-cc34878d3740",
+        "text": "bolsa de Nueva York",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_01bba7e6-9ff7-46f8-b2fa-e67b03d49975_adf26502-4d16-4fbd-93ba-cc34878d3740.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "076c2615-b219-4df1-bef2-ec7dfc7e0177",
+    "text": "¿Qué empresas se negocian principalmente en NASDAQ?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "33cbeeb7-f7e7-40e9-9642-9239fb5583ed",
+        "text": "película",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_076c2615-b219-4df1-bef2-ec7dfc7e0177_33cbeeb7-f7e7-40e9-9642-9239fb5583ed.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ca927767-8112-4cd9-992d-3633a398f761",
+        "text": "alta tecnología",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_076c2615-b219-4df1-bef2-ec7dfc7e0177_ca927767-8112-4cd9-992d-3633a398f761.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6548e09f-63b5-4dcb-adfa-0971903ee891",
+        "text": "ropa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_076c2615-b219-4df1-bef2-ec7dfc7e0177_6548e09f-63b5-4dcb-adfa-0971903ee891.svg",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "67a9aee2-06d2-4a9e-9bc0-034916510a30",
+        "text": "alimento",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_076c2615-b219-4df1-bef2-ec7dfc7e0177_67a9aee2-06d2-4a9e-9bc0-034916510a30.svg",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "29bb895b-4a12-44c1-952e-e5bd5f943408",
+    "text": "NASDAQ es un mercado electrónico global para comprar y vender valores.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_29bb895b-4a12-44c1-952e-e5bd5f943408.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1899acef-dd1b-480c-8b33-e5f7ca2c4916",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "260e6fb0-71b3-4efb-8ee2-af075bedfa90",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2c17cf2c-9f8d-4b7a-93bd-270f67f2fa3d",
+    "text": "NYSE es la segunda bolsa de valores más grande del mundo por valor total de valores.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "85949d0a-fe12-463a-a355-e1974fe94e26",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f1e2ff2c-3a3d-4bcf-b01e-5f9c687d9bd7",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "301de08e-0949-4d20-a8ec-b153cbce7fcf",
+    "text": "¿Qué empresas se negocian principalmente en NASDAQ?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a7ec67bb-cc45-4f1c-9d7d-8352011dc396",
+        "text": "publicación",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0190608f-3457-4917-8bd9-56abc01522a8",
+        "text": "ropa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "02823a3e-7c60-4b0b-9aa1-c5e5d69f53fd",
+        "text": "película",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "09ab472a-55e4-4853-b2ce-7e1122139c16",
+        "text": "alta tecnología",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4727bbf6-2513-4b30-99c4-b7ab003fb2a8",
+    "text": "NASDAQ es único debido a su enfoque en las empresas de alta tecnología.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_4727bbf6-2513-4b30-99c4-b7ab003fb2a8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c5c3fa94-f699-4efd-8034-7dad50a9cffa",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "80e676db-3d53-4b10-8565-1cb011f91b13",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "598a00c0-6c5f-43ee-9abb-67da6716f32d",
+    "text": "Nasdaq abrió para negocios el 8 de febrero, ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a1f0f0f9-98df-45db-933f-9f7fdf3c4c98",
+        "text": "1999",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d85c05e4-da0e-4109-90d2-a352bebc3ad1",
+        "text": "1817",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "71404e1a-8a4f-40a1-b841-ad824251ed4d",
+        "text": "1971",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f3ad9815-4177-4b45-a51b-4be91fd22d57",
+        "text": "2022",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "66081ba1-729c-4ca0-8b48-cbcc28c3c22d",
+    "text": "NASDAQ fue originalmente un acrónimo de \"<label>0</label> Association of Securities Dealers <label>1</label> Cotizaciones\".",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f7fdbbbf-68ee-447d-9cad-f4275fef292a",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5eab0c50-b0c9-4046-ab6e-3a55c0d2e374",
+        "text": "Nacional",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "59776693-0613-4c05-b2c1-cd3b91c18519",
+        "text": "Automatizada",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "90988d6b-e9be-4872-97f0-d29247d8dd49",
+    "text": "¿En qué intercambio se intercambian la mayoría de los gigantes tecnológicos?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "015ab318-9bf8-4c0e-9ccc-c049cea73440",
+        "text": "bolsa de Nueva York",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_90988d6b-e9be-4872-97f0-d29247d8dd49_015ab318-9bf8-4c0e-9ccc-c049cea73440.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9e3d80fd-981b-49bc-82c1-49385faa12b5",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_90988d6b-e9be-4872-97f0-d29247d8dd49_9e3d80fd-981b-49bc-82c1-49385faa12b5.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "930c20e8-f5a4-4524-9be7-972a50d5f668",
+        "text": "Forbes",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_90988d6b-e9be-4872-97f0-d29247d8dd49_930c20e8-f5a4-4524-9be7-972a50d5f668.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9b164ba9-4a70-4904-a72b-b7f16b934476",
+        "text": "Tabla",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_90988d6b-e9be-4872-97f0-d29247d8dd49_9b164ba9-4a70-4904-a72b-b7f16b934476.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c6e51826-07cd-47f6-b00b-74fb53beb2f4",
+    "text": "NASDAQ fue originalmente un acrónimo de \"Asociación Nacional de Cotizaciones Automatizadas de los Distribuidores de Valores\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_c6e51826-07cd-47f6-b00b-74fb53beb2f4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c4cb7572-b65a-49e7-b32e-6564a2c7753c",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bbb8e87b-91f1-4898-8705-259be20eb0e2",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c7c0c58a-29fc-4692-933c-213593521296",
+    "text": "<label>0</label> es un ejemplo de un concesionario <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8f90fdea-94fd-4317-85db-6941fc93d455",
+        "text": "casa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8e3916ed-235c-4f04-bb2b-3aabf6f48ede",
+        "text": "almacenar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7285da6b-313d-4a66-9ff7-557d799137b0",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "89c30fe7-f474-442a-8ffa-41d00314bd70",
+        "text": "mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cb3172e9-bded-4839-892c-1f4908c55034",
+    "text": "Nasdaq es el primer electrónico ___ del mundo.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c8644a49-536c-4dc4-bc99-32d7f9d696c2",
+        "text": "intercambio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "962e3b72-a247-4a72-9b1d-ca4c9fb4a1a1",
+        "text": "computadora",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "34451699-a2ec-4304-a0e6-bfd511b580be",
+        "text": "auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "ae9ff5b3-157c-43c9-84b2-7465dc4c1455",
+        "text": "robot",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "e8292e6d-6339-4ef8-b62b-4122005c22d1",
+    "text": "<label>0</label> es el primer intercambio <label>1</label> del mundo.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6e0d97b9-c322-4ad8-8a8b-8ddb6905ae2a",
+        "text": "divisa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9110daed-bf73-4da6-b1ee-8e5671172686",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4f2bc22d-fe23-4e6a-b726-3ff76b82b751",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3d710786-056e-42a7-b31c-9ecfca48a40f",
+        "text": "electrónica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ee7e1b91-af6f-4031-b6ec-0e8a870945be",
+    "text": "NASDAQ es el segundo ___ más grande del mundo por valor total de valores.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_f2f534af-d0a1-49e9-acac-26e42bbbc34b_ee7e1b91-af6f-4031-b6ec-0e8a870945be.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a357e8fb-b0f4-46d0-b4ef-4c5f93667100",
+        "text": "existencias",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "906f3d56-76b7-4b66-9321-f7111bdccee2",
+        "text": "almacenar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "af8d2f5d-3354-43af-b9b3-0e240d206663",
+        "text": "computadora",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5851e5d8-3058-4c1f-b0fb-77eae12a166c",
+        "text": "bolsa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,520 @@
+[
+  {
+    "id": "0a3ae861-5699-416f-af3b-661929db3ee8",
+    "text": "Een brokerage is een vergoeding of <label>0</label> die een makelaar klanten in rekening brengt om <label>1</label> uit te voeren of gespecialiseerde diensten aan te bieden.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "40289c47-9986-4feb-ab9b-4055b7f42ee9",
+        "text": "belasting",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5625d365-702b-4c8f-9dbd-d681ad7de335",
+        "text": "aandelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5f41331e-ee8e-493f-bf01-166881ca3c0c",
+        "text": "commissie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "042e29ce-2cd2-427b-9acb-27a3dd82a0e3",
+        "text": "transacties",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4059bdcc-45fa-4103-8e5b-6c7c6e9b9e51",
+    "text": "Makelaardagekosten zijn gebaseerd op een percentage van de transactie, een vaste kosten of een combinatie van beide.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_4059bdcc-45fa-4103-8e5b-6c7c6e9b9e51.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3da5b7d3-1d42-4fdf-b526-b5f13edffb4a",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fbec835c-fcf6-439a-ba19-71ece960548e",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "43e3f885-9922-4059-ae4c-9234f9ce5eb9",
+    "text": "Een groeiend aantal full-service makelaars converteren naar een wrap-fee, waar alle diensten worden gedekt door een enkele jaarlijkse vergoeding.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_43e3f885-9922-4059-ae4c-9234f9ce5eb9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "634729eb-7679-472c-9c42-f7a3bbd96642",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ff073851-20c9-40d4-8e52-d4aca61e29f7",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "60f1bc5c-9814-4be3-98b9-fce613c121b7",
+    "text": "Wat voor soort makelaars brengen tot $ 10 tot $ 20 per handel in rekening voor reguliere aandelenopdrachten?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "16444391-ab33-41c7-a40f-3ee82f82f277",
+        "text": "Robo-adviseurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "43f74a58-2731-4b2c-ab26-34a6e1495c14",
+        "text": "Volledige service",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "6a7daee6-24b0-4ac8-8079-685a6b90221f",
+        "text": "Korting",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b8491a71-187f-4fd0-a590-8f7a08ccfff6",
+        "text": "Alle bovenstaande",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "68dad2cf-bda9-4e1d-9a6d-87ad5752de71",
+    "text": "Op welke van de volgende is niet waar een brokeragetarief op is gebaseerd?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c4423bf3-7a70-4887-9554-5fe3b7dab103",
+        "text": "Voorraadnaam",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_68dad2cf-bda9-4e1d-9a6d-87ad5752de71_c4423bf3-7a70-4887-9554-5fe3b7dab103.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dea34b95-426f-45cc-8c06-19d4468333af",
+        "text": "Combinatie van twee",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_68dad2cf-bda9-4e1d-9a6d-87ad5752de71_dea34b95-426f-45cc-8c06-19d4468333af.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "302a9e98-8926-456d-9d45-a021870a281f",
+        "text": "Percentage van de transactie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_68dad2cf-bda9-4e1d-9a6d-87ad5752de71_302a9e98-8926-456d-9d45-a021870a281f.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8231c1bf-1885-4eb1-82ac-a97d0c1ef359",
+        "text": "Vaste lading",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_68dad2cf-bda9-4e1d-9a6d-87ad5752de71_8231c1bf-1885-4eb1-82ac-a97d0c1ef359.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6c8ccf6c-a755-4431-a0f1-6691f17c388a",
+    "text": "Welke van de volgende services is niet opgenomen in de kosten van de makelaar?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0b33b136-2eec-471a-abfc-ed0d0e3ccda5",
+        "text": "Verkoop",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_6c8ccf6c-a755-4431-a0f1-6691f17c388a_0b33b136-2eec-471a-abfc-ed0d0e3ccda5.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4db02993-7abe-4b31-951a-02afb7287400",
+        "text": "Overleg plegen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_6c8ccf6c-a755-4431-a0f1-6691f17c388a_4db02993-7abe-4b31-951a-02afb7287400.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "335b31df-8a4c-40fa-9d8f-c239e39e403d",
+        "text": "Ontmoeting",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_6c8ccf6c-a755-4431-a0f1-6691f17c388a_335b31df-8a4c-40fa-9d8f-c239e39e403d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "074499af-5ebb-4837-b906-6e8b6e1bc931",
+        "text": "Inkoop",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_6c8ccf6c-a755-4431-a0f1-6691f17c388a_074499af-5ebb-4837-b906-6e8b6e1bc931.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "84c1a746-3e83-479e-8cbf-c1b9ba036c43",
+    "text": "Voor reguliere aandelenopdrachten kunnen full-service makelaars tot $ 10 tot $ 20 per handel in rekening brengen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_84c1a746-3e83-479e-8cbf-c1b9ba036c43.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f12573ee-e2f7-4d08-bdfe-efa94f1a416e",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "77dccc44-04d5-48e3-a7ff-03019d9c3196",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8d46fa8b-7c7b-49d9-b778-9084a219cc42",
+    "text": "Makelaars brengen <label>0</label> in rekening voor <label>1</label>, zoals kopen, verkopen, raadplegen, onderhandelen en leveren.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4ff16492-ca10-46ef-be23-9bd9becff908",
+        "text": "belastingen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2e1c2654-332d-4d27-952c-b7eafcbcaa34",
+        "text": "verkoop",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9720c747-a41b-48dd-b5f7-d38b3bf22805",
+        "text": "vergoedingen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e2eec403-e09f-402d-bfe2-5ba0b377f835",
+        "text": "Diensten",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8fef111b-5fa5-440e-91b8-eeb80f08802d",
+    "text": "Een groeiend aantal full-service makelaars converteren naar welk soort vergoedingen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "025db7b7-7757-4407-a91c-508c0fb0c3f1",
+        "text": "Onderhoudskosten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e8f518fc-0177-4feb-9058-5e530e110288",
+        "text": "Belastingvrij",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d6df5df8-d718-416c-afb1-6cc7843eab4f",
+        "text": "Enkele jaarlijkse vergoeding",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e0b46342-f287-4e5d-96fc-bd7742d047e3",
+        "text": "Percentage van de transactie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dba11c4a-7776-4829-8579-b8398728ce55",
+    "text": "Wat is de totale marktwaarde van de investeringen die een makelaar namens klanten beheert?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e9c2d61f-12c8-4b43-97fc-254b8387d1ab",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_dba11c4a-7776-4829-8579-b8398728ce55_e9c2d61f-12c8-4b43-97fc-254b8387d1ab.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7541695a-760a-4998-aecf-be20fd6dfb62",
+        "text": "Voorkeursvoorraden",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_dba11c4a-7776-4829-8579-b8398728ce55_7541695a-760a-4998-aecf-be20fd6dfb62.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cf490e07-1389-4e3e-ad36-fc2f18702480",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_dba11c4a-7776-4829-8579-b8398728ce55_cf490e07-1389-4e3e-ad36-fc2f18702480.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e4f48e98-f86a-4662-b13a-8abba8df6ce2",
+        "text": "Activa in beheer (AUM)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_dba11c4a-7776-4829-8579-b8398728ce55_e4f48e98-f86a-4662-b13a-8abba8df6ce2.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e0ff73e3-e182-4a5c-8faf-5b619e5e60ff",
+    "text": "Een groeiend aantal full-service <label>0</label> converteert naar een wrap-fee, waarbij alle services worden gedekt door een enkele <label>1</label>-vergoeding.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c692b6b6-a8ac-40f1-b101-9ef09a0aadd3",
+        "text": "beleggers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b62bf818-12ce-417f-86f6-1d5b55ec7db5",
+        "text": "dagelijks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fab7167a-527b-4385-88af-c5ed03313318",
+        "text": "makelaars",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2e924aba-1172-4aa4-a8c2-8eff9d066def",
+        "text": "jaarlijks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e4ebdc79-c4ae-4f16-aaed-d3fcb6447bd3",
+    "text": "Wat is de totale marktwaarde van de investeringen die een makelaar namens klanten beheert?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a9f9e5d1-2254-410d-ac01-87e3fd98312a",
+        "text": "Activa in beheer (AUM)",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1eef9983-5b06-4279-859e-176c31e7e3ef",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3cbd3090-15de-4df4-8ced-0f1858ef56f9",
+        "text": "ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c4cc460c-8493-436e-9df9-b299fd27bee0",
+        "text": "Voorkeursvoorraden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "eb937db2-a2a1-47b2-8241-92e15666d6cf",
+    "text": "Een brokerage is een vergoeding of commissie die een makelaar klanten in rekening brengt om transacties uit te voeren of gespecialiseerde diensten aan te bieden.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_c203d751-5f4d-460d-a5b9-8868568aa286_eb937db2-a2a1-47b2-8241-92e15666d6cf.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9ea2b247-6339-4e59-93ab-060b570cd797",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8c7d09fe-015c-4b29-9b33-b8ba29ccd3d6",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f968ede4-de4a-4c99-b97d-586670393859",
+    "text": "Wat voor soort vergoedingen variëren afhankelijk van de industrie en het type makelaar?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "15ff3c8e-1170-4c06-9d45-1918eaf2771e",
+        "text": "Onderhoud",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "da83e0e7-bb0f-4718-8b26-c60dff742909",
+        "text": "Makelaardij",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "a6b07b04-80d6-41f9-866f-3dcfdad1e3a5",
+        "text": "Belasting",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d6aa51bd-f161-40d3-89c8-71436cf69c13",
+        "text": "verkoop",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

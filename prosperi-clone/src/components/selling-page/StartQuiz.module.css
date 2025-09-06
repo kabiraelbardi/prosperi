@@ -1,0 +1,10 @@
+@keyframes btn-animation {
+    100% {
+        box-shadow: transparent 0px 0px 0px 18px;
+    }
+}
+
+.btnAnimate {
+    animation: 2s ease 0s infinite normal none running btn-animation;
+    box-shadow: rgb(0 132 255) 0px 0px 0px 0px;
+}

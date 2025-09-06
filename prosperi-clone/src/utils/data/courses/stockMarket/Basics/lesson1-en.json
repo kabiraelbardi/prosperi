@@ -1,0 +1,485 @@
+[
+  {
+    "id": "1ff9026c-cc23-412f-bce5-1d4861593c6e",
+    "text": "What is traded in the stock market?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a4f09598-4928-4bdb-bede-f36f3f893dc7",
+        "text": "Cars",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_1ff9026c-cc23-412f-bce5-1d4861593c6e_a4f09598-4928-4bdb-bede-f36f3f893dc7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "aac6366b-d6c4-4aa6-ae52-41cabc446dd6",
+        "text": "Cities",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_1ff9026c-cc23-412f-bce5-1d4861593c6e_aac6366b-d6c4-4aa6-ae52-41cabc446dd6.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ffa17865-84d9-4d7b-afb5-51c2f90e4d91",
+        "text": "Stocks",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_1ff9026c-cc23-412f-bce5-1d4861593c6e_ffa17865-84d9-4d7b-afb5-51c2f90e4d91.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e8364ce4-ec35-4df0-8585-3f2a5c9cd853",
+        "text": "Computers",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_1ff9026c-cc23-412f-bce5-1d4861593c6e_e8364ce4-ec35-4df0-8585-3f2a5c9cd853.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "317c9959-b03a-45cb-a0dc-fd4ff36d698e",
+    "text": "The stock market is a regulated and controlled environment.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_317c9959-b03a-45cb-a0dc-fd4ff36d698e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0c55ec95-4f8c-4111-bca3-d37e67b4e956",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "713c2689-38e3-4163-a756-c4323ea1bedc",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "453f7d0a-b734-4982-9ca5-f05abab08e10",
+    "text": "New York Stock Exchange is also known as NYSE.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_453f7d0a-b734-4982-9ca5-f05abab08e10.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "481564ba-3173-4570-87db-4cc5de8cd1ec",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d3481536-73b5-44d4-ae23-df33b7769e98",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6f74e17d-8bb7-4cb7-9365-f0288b6989e8",
+    "text": "<label>0</label> of the public companies are traded in the stock market.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b01251a2-60c5-4006-aad2-e75a3b467be8",
+        "text": "Products",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c04b9970-9f3d-42c1-be99-c451fa7f0980",
+        "text": "News",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6cf868e1-3c02-48e4-b431-c86580d46403",
+        "text": "Shares",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7b9ad0a6-9c6c-459c-b201-e8a53c035a1e",
+    "text": "Stock market makes sure the prices are fair and transparent.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_7b9ad0a6-9c6c-459c-b201-e8a53c035a1e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3aa68f9b-c4ac-40cc-ba91-138cd74cfaf4",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4e932a19-386b-4b78-8cbe-b8df81ffd8d1",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8259c970-966f-4149-bdb4-70d1643b8efe",
+    "text": "What defines the price of a stock in the market?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "79809225-ab4d-4030-9329-cacb1a0b2d00",
+        "text": "Market makers",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_8259c970-966f-4149-bdb4-70d1643b8efe_79809225-ab4d-4030-9329-cacb1a0b2d00.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "227f6887-bfa9-41b9-ba90-9d1797b453cd",
+        "text": "Police",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_8259c970-966f-4149-bdb4-70d1643b8efe_227f6887-bfa9-41b9-ba90-9d1797b453cd.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "409da809-7ebc-4ad4-872e-998cbb721af3",
+        "text": "Government",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_8259c970-966f-4149-bdb4-70d1643b8efe_409da809-7ebc-4ad4-872e-998cbb721af3.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "99aadb15-1cb8-420b-b55c-d9fb5f5c2a28",
+        "text": "Buyers & sellers",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_8259c970-966f-4149-bdb4-70d1643b8efe_99aadb15-1cb8-420b-b55c-d9fb5f5c2a28.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "883e5297-8346-4b3e-ae7d-e5af25b8a547",
+    "text": "Where can you buy a share of the Tesla stock?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bfd40fae-3059-444c-b53d-4f5ddc474e74",
+        "text": "Ebay",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_883e5297-8346-4b3e-ae7d-e5af25b8a547_bfd40fae-3059-444c-b53d-4f5ddc474e74.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "916a867b-4d3f-4507-abfa-2344979c7f8f",
+        "text": "Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_883e5297-8346-4b3e-ae7d-e5af25b8a547_916a867b-4d3f-4507-abfa-2344979c7f8f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "11ec648d-12df-4537-91d9-16e7aac4a6a4",
+        "text": "Stock market",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_883e5297-8346-4b3e-ae7d-e5af25b8a547_11ec648d-12df-4537-91d9-16e7aac4a6a4.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e0966dea-b837-4b9c-9cd0-9ca60606b744",
+        "text": "Binance",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_883e5297-8346-4b3e-ae7d-e5af25b8a547_e0966dea-b837-4b9c-9cd0-9ca60606b744.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "97946b27-e72b-45e9-b794-4105856c96e2",
+    "text": "Primary market is where companies sell their share for …",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "93c5f5da-687e-4f54-904a-d337c1d580c7",
+        "text": "The first time",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bf68703b-07dd-44d3-b965-c2556432725c",
+        "text": "Hedge funds",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "594939d7-fa09-4868-a871-6f5a6d0011d3",
+        "text": "Government",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9db23c0c-a583-4e95-ae94-e5b78d78e9f8",
+        "text": "The second time",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9979d9d5-45e4-4b0e-b0ec-d98a4c22a473",
+    "text": "Which one is the leading US stock exchange?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "586732d7-7a76-4936-8643-9fcd8b1af31a",
+        "text": "LSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9979d9d5-45e4-4b0e-b0ec-d98a4c22a473_586732d7-7a76-4936-8643-9fcd8b1af31a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ccea8a37-7984-45ee-84ee-edb883a60f0d",
+        "text": "HKX",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9979d9d5-45e4-4b0e-b0ec-d98a4c22a473_ccea8a37-7984-45ee-84ee-edb883a60f0d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4e89a2cd-cc1f-4e81-9d54-8417d0a507eb",
+        "text": "MOEX",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9979d9d5-45e4-4b0e-b0ec-d98a4c22a473_4e89a2cd-cc1f-4e81-9d54-8417d0a507eb.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b265900b-86c0-4395-a3b0-a43e1bfc1b65",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9979d9d5-45e4-4b0e-b0ec-d98a4c22a473_b265900b-86c0-4395-a3b0-a43e1bfc1b65.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9f7c66ee-8e49-45ca-9c9c-61ff35d3eb43",
+    "text": "What companies are traded in the stock market?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5a500702-6e26-4577-a3fc-519a32d26866",
+        "text": "Public",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9f7c66ee-8e49-45ca-9c9c-61ff35d3eb43_5a500702-6e26-4577-a3fc-519a32d26866.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "00e31029-8f4a-4039-b4d3-ed6ea8cf223b",
+        "text": "Private",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_9f7c66ee-8e49-45ca-9c9c-61ff35d3eb43_00e31029-8f4a-4039-b4d3-ed6ea8cf223b.svg",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a32ef67b-c1d8-4816-9b1f-93f8d239440d",
+    "text": "Where does a company sell its shares for the first time?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c4841979-65a2-4e01-9fe7-1feb52ea242c",
+        "text": "Primary market",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f78fbd28-34a6-4f64-9cfd-71664356f575",
+        "text": "Secondary market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cd48c388-ca82-48a6-ad80-804e8096263a",
+    "text": "Stock market and stock exchange are",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "79c5aaba-dcc7-4885-b4d1-7e187222b5be",
+        "text": "Different",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "670391c6-2c72-4632-a7bf-920ba3dcb8c6",
+        "text": "A bit similar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "39d40113-00c9-42c0-81b4-9dc7f0ceac55",
+        "text": "Used interchangeably",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "671e933a-407b-4e9e-bde4-81a61bf70038",
+        "text": "None of the abode",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f79beb15-7ed8-4f6c-9a26-d0fffcdd9804",
+    "text": "The stock market is where company shares are traded",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_f79beb15-7ed8-4f6c-9a26-d0fffcdd9804.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6186f9d-eef7-4dc8-9174-522a52ea007f",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "10994a6c-b14b-4de0-804a-bdcd4ecae615",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fc1f9883-facc-46b1-acc6-7e5c7723b6f9",
+    "text": "Where do companies sell their shares?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6c563e0b-81f8-47f7-b9a1-0e6622f1416a",
+        "text": "Online shops",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_fc1f9883-facc-46b1-acc6-7e5c7723b6f9_6c563e0b-81f8-47f7-b9a1-0e6622f1416a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f5b596e0-b2d3-485d-b654-e1eaca6f9502",
+        "text": "Stock exchanges",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_fc1f9883-facc-46b1-acc6-7e5c7723b6f9_f5b596e0-b2d3-485d-b654-e1eaca6f9502.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7de665ee-c774-4f49-9a6e-478ed3e8d763",
+        "text": "Ebay",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_fc1f9883-facc-46b1-acc6-7e5c7723b6f9_7de665ee-c774-4f49-9a6e-478ed3e8d763.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3f0c58ee-5f43-4bfd-8913-b6b2abc726cb",
+        "text": "Crypto exchanges",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_06e496a3-0deb-484f-a5c1-316ca093866e_fc1f9883-facc-46b1-acc6-7e5c7723b6f9_3f0c58ee-5f43-4bfd-8913-b6b2abc726cb.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

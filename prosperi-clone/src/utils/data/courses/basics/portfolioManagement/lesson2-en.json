@@ -1,0 +1,681 @@
+[
+  {
+    "id": "12f6de62-6bea-4a68-b195-e72500c7f098",
+    "text": "Diversification is a strategy that mixes a wide variety of assets to reduce portfolio risk.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_12f6de62-6bea-4a68-b195-e72500c7f098.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a110f4d0-8c55-4843-9969-d464b42f4eb1",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e5700aa3-4a6a-468a-a072-05a2db8d199a",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "275b6e7f-0256-4dd5-ae9d-63072ab08ac2",
+    "text": "A <label>0</label> is a <label>1</label> of financial assets, such as stocks, bonds, cash and real estate.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d083ee43-39ff-4e8b-a076-93dc80debcfa",
+        "text": "Gold",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c7938f5-642b-4706-9a4c-34d815c601bd",
+        "text": "Market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d73214dc-b883-4392-a5b0-ea4172765cef",
+        "text": "Store",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7d7c00c5-e95a-487d-bbaa-b8af23b63b70",
+        "text": "Cash",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "57de9a53-3e6a-4f03-80b5-0f987be3da34",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ff06323a-afc4-4163-9b49-45f076c3a489",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "54fbe694-44b5-40ad-9381-5250d0f6c68b",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "541efe7a-034c-47fe-ac26-8900ff793dcb",
+        "text": "Real estate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f4ecfc24-d11a-4988-aab2-1f7e0ac93bc5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_54fbe694-44b5-40ad-9381-5250d0f6c68b_541efe7a-034c-47fe-ac26-8900ff793dcb.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ff92c659-6102-4fc4-9462-6b54044c9aa6",
+        "text": "Bond",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0e44d172-4fe6-4a24-a779-c6c4febcb986",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_54fbe694-44b5-40ad-9381-5250d0f6c68b_ff92c659-6102-4fc4-9462-6b54044c9aa6.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7078103d-6808-42bd-92b7-ccdb18428dec",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "278c6a53-dcdd-40fe-a8a5-1e82b375ec4d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_54fbe694-44b5-40ad-9381-5250d0f6c68b_7078103d-6808-42bd-92b7-ccdb18428dec.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6ea4a908-1b97-4d4b-bbd8-719d69543266",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_54fbe694-44b5-40ad-9381-5250d0f6c68b_71199cf0-ff22-457f-a2f8-89a60d9a3c54.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "71199cf0-ff22-457f-a2f8-89a60d9a3c54",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "524ece2e-7cbc-4e4f-98fb-ca735f8806f8",
+        "text": "Cash",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "1ff68f54-276a-4933-baa7-00ab005a9b7b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_54fbe694-44b5-40ad-9381-5250d0f6c68b_524ece2e-7cbc-4e4f-98fb-ca735f8806f8.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "5b3ddda6-e027-45ee-91c2-9635c70d2593",
+    "text": "A portfolio is a collection of financial assets, such as stocks, bonds, cash and real estate.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_5b3ddda6-e027-45ee-91c2-9635c70d2593.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "358b3313-6bb8-4804-916f-b11b662df710",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "262134b1-6b56-4689-8a4f-7338297072c0",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "65b53c1c-a97e-49d8-9cb3-38dc5e8f00f8",
+    "text": "A <label>0</label> is a collection of financial assets, such as stocks, bonds, cash and real estate.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "425b2ca2-cc18-488a-91f6-0b8c9269408d",
+        "text": "Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0dcb8d64-99c9-4be5-ac5b-886bb69227fd",
+        "text": "Real estate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "03f46eae-01e4-4754-a551-12571705813a",
+        "text": "Cash",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "adb41369-9f03-43c9-80ad-4bf5a332d7bd",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "66434147-315e-4ea1-aefc-303e0ec2990f",
+    "text": "Diversification is a strategy that <label>0</label> a wide variety of assets to reduce portfolio risk.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9f7d4738-4250-4f90-8acf-9894b72b04de",
+        "text": "Cleans",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b9a0f483-e310-4f00-9a7f-4b6e484f060d",
+        "text": "Creates",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "966fbdb1-9548-4cb8-beb7-0f657f5fd07f",
+        "text": "Limits",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "83a58814-2ee4-4662-8172-746410873215",
+        "text": "Mixes",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "845f830e-452a-4a5b-8d9f-991ed3f394e9",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b34b33be-91b2-43cc-93a0-1f905da8cee0",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_845f830e-452a-4a5b-8d9f-991ed3f394e9_80b3670c-2aa3-4795-99f0-c44e75aaeeec.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "80b3670c-2aa3-4795-99f0-c44e75aaeeec",
+        "text": "Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "645c3b68-9a8e-4c26-97dc-4827e6668497",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_845f830e-452a-4a5b-8d9f-991ed3f394e9_2c243d05-30eb-4fb0-8725-840a40074bc3.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2c243d05-30eb-4fb0-8725-840a40074bc3",
+        "text": "Gold",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "219c540f-b5d8-46a7-8f17-bbb83b25ef28",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d418a178-914a-4d1d-a900-83213c17e14b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_845f830e-452a-4a5b-8d9f-991ed3f394e9_219c540f-b5d8-46a7-8f17-bbb83b25ef28.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e714aee8-5d9b-46d1-8244-7c0f6ccbfae5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_845f830e-452a-4a5b-8d9f-991ed3f394e9_6da774ea-57e1-4f5e-af06-ef3d3d06c763.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "6da774ea-57e1-4f5e-af06-ef3d3d06c763",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "b80c14ab-85bc-44c7-87fb-5d01a15a7498",
+        "text": "Wheat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "86ebd00a-eb34-40dc-827d-0ec5d5eff8b8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_845f830e-452a-4a5b-8d9f-991ed3f394e9_b80c14ab-85bc-44c7-87fb-5d01a15a7498.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "91998c1e-1f88-424d-8cd5-b1dfa3e12b2e",
+    "text": "A mix of assets provides balance and reduces risk.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_91998c1e-1f88-424d-8cd5-b1dfa3e12b2e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5aa390e7-21f1-4c21-9e90-5844cc8d2985",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ffa93498-862e-49db-9f68-9c1813da72ac",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "988fabf3-31f0-4ecc-8ab2-f436985ffaf8",
+    "text": "A portfolio is a <label>0</label> of financial assets, such as stocks, bonds, cash and real estate.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "deb8dbb2-2226-4604-97bb-8ca3060647f6",
+        "text": "Document",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "29e7f3f8-cdaf-499b-864c-0309c353082b",
+        "text": "Market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "95aa59ba-50cf-4a95-a301-fbbb4ef3b344",
+        "text": "Store",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cb44f323-1f4c-4843-b77e-7e8d04b2ff81",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c0e4f8b7-0217-4b3c-b1b9-9067da2aae78",
+    "text": "A mix of assets provides … and reduces risk.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b9d05c5c-7bd5-4847-802f-87041ef29314",
+        "text": "Balance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f9236cd4-c136-4dcd-a9cd-bc440fafe559",
+        "text": "Problems",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2204db9b-1c3f-4bd4-8fc0-4eb1349b051b",
+        "text": "Peace",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "88fcc29c-3538-4308-9c7e-d5cb0ad2536c",
+        "text": "Costs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c35bf1d6-de88-4dea-b2de-e5007bb3235e",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cba3e3cc-e91c-4d5e-8868-0e8844594508",
+        "text": "Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "55b0d24e-c108-423e-97d5-a6f41b487b9f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_c35bf1d6-de88-4dea-b2de-e5007bb3235e_cba3e3cc-e91c-4d5e-8868-0e8844594508.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f6c576d8-2367-48f5-ac82-f49238b2c276",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_c35bf1d6-de88-4dea-b2de-e5007bb3235e_3c404420-3e07-42da-af5e-4020d2e29579.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "3c404420-3e07-42da-af5e-4020d2e29579",
+        "text": "Bond",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "35864535-7508-48f2-9419-1a89f6ab9f84",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3ae39bc0-879f-4ec9-8865-aef7da0c3f77",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_c35bf1d6-de88-4dea-b2de-e5007bb3235e_35864535-7508-48f2-9419-1a89f6ab9f84.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "adf6509e-bce9-4559-82ae-086ec114d5a0",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_c35bf1d6-de88-4dea-b2de-e5007bb3235e_6605e616-5603-4c42-aead-1521bfd32afa.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "6605e616-5603-4c42-aead-1521bfd32afa",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "a0397cc4-16e0-49b1-87cd-3a2738bd6d7f",
+        "text": "Oil",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "ec84281e-af9b-4e9c-a230-af870c1e3296",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_4162ae52-743a-4ec7-a649-38f827d2d275_c35bf1d6-de88-4dea-b2de-e5007bb3235e_a0397cc4-16e0-49b1-87cd-3a2738bd6d7f.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "c4aa9128-4d05-4393-adb8-c26eed9d29ea",
+    "text": "… is a strategy that mixes a wide variety of assets to reduce portfolio risk.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aee6a679-c1b4-4988-8b04-1779fdcc0196",
+        "text": "Diversification",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d0d8126a-7e94-427c-943b-1abdbd532c1e",
+        "text": "Procrastination",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7af48467-144a-4ff5-8f49-62c7aa578a14",
+        "text": "Coding",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4d165c48-03d8-4ff8-a50e-8aea22eb95fc",
+        "text": "Developing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "cce46a24-8bcd-4a3c-bb57-0057daecf960",
+    "text": "Diversification is a <label>0</label> that mixes a wide variety of assets to reduce portfolio risk.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c86a286-b52f-4503-9f9d-d9b69f321c47",
+        "text": "Tool",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7a3524c7-c54f-4e17-b82a-003d69528ba7",
+        "text": "Object",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "795183dd-4ba7-448a-9993-cb5868aa8f3e",
+        "text": "Person",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "893d8015-cda5-4978-af8a-69ea65fc8fba",
+        "text": "Key",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "52a15d09-e6ef-4fac-b0f9-a872d3b21765",
+        "text": "Strategy",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ebadd6ba-92a5-42e2-8c91-eedc06975210",
+    "text": "A <label>0</label> of assets provides balance and reduces risk.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b729b326-d282-49cc-bdf8-d62fa991fddc",
+        "text": "Price",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bf386715-172b-4460-98e4-bb1a986aac6b",
+        "text": "Color",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "412163ad-13fa-4590-bf36-5ec1b0f73f0d",
+        "text": "Name",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "41102310-a7c9-479c-9f8b-b3637f74e98e",
+        "text": "Mix",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

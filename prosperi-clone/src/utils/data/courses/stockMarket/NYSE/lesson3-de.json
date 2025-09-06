@@ -1,0 +1,569 @@
+[
+  {
+    "id": "3c0d7eaf-04b0-48e4-aefa-bb89dc4f7794",
+    "text": "Wer klingelt normalerweise die Glocke auf einem Börsengang?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7a58395-7a1d-46a7-81c1-592fbdde4ed1",
+        "text": "Züfällige Leute",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_3c0d7eaf-04b0-48e4-aefa-bb89dc4f7794_b7a58395-7a1d-46a7-81c1-592fbdde4ed1.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a18f44b8-856f-4325-955a-12101e26942a",
+        "text": "Investorinnen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_3c0d7eaf-04b0-48e4-aefa-bb89dc4f7794_a18f44b8-856f-4325-955a-12101e26942a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "404931a9-dd2c-47fe-bf38-21d6e2d213a0",
+        "text": "Präsidentinnen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_3c0d7eaf-04b0-48e4-aefa-bb89dc4f7794_404931a9-dd2c-47fe-bf38-21d6e2d213a0.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "58e1ffb8-2e83-4ebc-8b0d-d61bc160df40",
+        "text": "Führungskräfte",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_3c0d7eaf-04b0-48e4-aefa-bb89dc4f7794_58e1ffb8-2e83-4ebc-8b0d-d61bc160df40.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "40db0634-a9cc-4bc2-8957-3989eb5276d0",
+    "text": "Führungskräfte von Unternehmen läuten die Glocke, aber manchmal werden andere öffentliche Persönlichkeiten wie Sportler und Prominente eingeladen, die Glocke zu läuten.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80a86839-1d9f-4178-9bca-a8094d239b91",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3845ce52-5336-42ff-a9cc-1174ccd53bbb",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "40e0c92e-ea42-40d3-a721-153920147490",
+    "text": "Firma <label>0</label> klingelt die Glocke, aber manchmal werden andere <label>1</label> -Figuren wie Sportler und Prominente eingeladen, die Glocke zu läuten.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "14e5ab2a-2b68-422e-bad6-f461ec1d5095",
+        "text": "Privatgelände",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6949ce0d-681a-4f33-b52f-24f524dae7ad",
+        "text": "Investorinnen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd20f308-8fd9-4e61-94bc-0f1810c46e19",
+        "text": "Führungskräfte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "201e26ab-76f2-45f3-8f8b-ff8d7af95a95",
+        "text": "öffentlich",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5514f388-8fce-477b-a123-357a79a4b66b",
+    "text": "Die Eröffnung und Schließung des Austauschs markieren den Anfang und das Ende des Handelstages.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_5514f388-8fce-477b-a123-357a79a4b66b.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4bbac2a5-b47f-40f2-8115-dfc83fc0903e",
+        "text": "Tänze",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f1c50ced-509b-4ebd-b210-ac662cce8a60",
+        "text": "Glocken",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "62c12231-1ad9-4efd-8323-e2821a363ec1",
+        "text": "Lieder",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9285ef6d-546b-4b7c-b717-a456e297196e",
+        "text": "Gongs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "64b3dcac-de79-45ba-a48c-70c137b74646",
+    "text": "<label>0</label> ist eine <label>1</label> -Börse in New York City.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6c370dad-a7f3-4642-92af-98d03f882512",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5ea82af-2b68-4c75-a5b7-83e9b2e603c1",
+        "text": "Währung",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0d6e0d24-fcb0-4da7-a09d-f2ccb68f5702",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a53cbfc1-f453-4b33-9601-ae5d22d6d1f8",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "819e3225-8bf7-4cb6-88d3-dc70d161c8d7",
+    "text": "\"Big Board\" ist der Spitzname für ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3926eaaa-c79f-4c2f-8e38-3e064c86aaea",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "79b9e6ef-d065-42b3-b05d-f6c2cac594ae",
+        "text": "New Yorker Börse (NYSE)",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "52749dfc-17e3-4275-9ede-5a4478da57d1",
+        "text": "Londoner Börse (LSE)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "85512e49-8474-4f8a-93ce-e5a511d209f5",
+        "text": "Shanghai Stock Exchange (SSE)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8205b4af-af40-4e98-aede-516961fd6fdb",
+    "text": "Lll000, Anleihen, Investmentfonds, Derivate und Börsenfonds alle Handel mit <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "073bd26e-cc52-4bd9-9a62-5ce83800ab1b",
+        "text": "Krypto -Austausch",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "67810750-dea8-44a2-8e2a-9bb4159f300d",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7eda6c66-50f0-43f8-bed7-3477aed7d85b",
+        "text": "Autos",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0840e346-b299-480f-a923-db0582b1a3b9",
+        "text": "Aktien",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "369c1050-04aa-433e-afc4-79dc82742942",
+        "text": "Big Board",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b37791ab-f398-4fee-a707-0b4b229f6ba7",
+    "text": "Die Eröffnung der NYSE Stock Exchange machte die Wall Street zum Geld zum Synonym.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_b37791ab-f398-4fee-a707-0b4b229f6ba7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b356282-52a8-4689-aad1-0c205db7453e",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7228e4b2-924d-4c8b-876c-79249d351546",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bdf6e757-047b-4331-8854-db6e640dd6e1",
+    "text": "Der Begriff „Big Board“ stammt aus den frühen Tagen von NYSE, als die Handelsaktivität auf einem großen ___ manuell aktualisiert wurde.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e408fda0-c3be-4db4-841c-8bb910d1dca4",
+        "text": "Computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_bdf6e757-047b-4331-8854-db6e640dd6e1_e408fda0-c3be-4db4-841c-8bb910d1dca4.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e3a5180e-6ec8-4763-b702-e7f4f2e59bc0",
+        "text": "Planke",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_bdf6e757-047b-4331-8854-db6e640dd6e1_e3a5180e-6ec8-4763-b702-e7f4f2e59bc0.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "f0897e3c-ae8a-4506-be43-212ccf8c7ad1",
+        "text": "Papier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_bdf6e757-047b-4331-8854-db6e640dd6e1_f0897e3c-ae8a-4506-be43-212ccf8c7ad1.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7725d3ea-8da8-43e9-ac5f-cd27fd9c3e35",
+        "text": "Schreibtisch",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_bdf6e757-047b-4331-8854-db6e640dd6e1_7725d3ea-8da8-43e9-ac5f-cd27fd9c3e35.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "bf1f3973-3074-4496-8ef3-06e19ef798b8",
+    "text": "Aktien, Anleihen, ___, Derivate und börsengehandelte Fonds alle Handel im großen Vorstand.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92ae9be9-4b0a-4c75-89ef-a3b23f3389ab",
+        "text": "Autos",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6bb5a268-5ec5-4464-b3cc-667d3d5612b0",
+        "text": "Kryptowährungen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "de851d4d-135d-4fc4-8504-abf74f51a125",
+        "text": "Investmentfonds",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "c4d88f29-0697-4465-99c7-c373c57ee89a",
+    "text": "Die Eröffnungs- und Schließungsglocken des Austauschs markieren den Beginn und das Ende des Handelstages.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_c4d88f29-0697-4465-99c7-c373c57ee89a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7e1ee2a5-65e1-432a-b0e9-0eb883f2ecd6",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "17e22528-ac00-46dd-8313-6403e5afb44d",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ec042000-693e-432e-b07d-31d5bd55298c",
+    "text": "Der Begriff „___“ stammt aus den frühen Tagen von NYSE, als die Handelsaktivität manuell auf einem großen Board aktualisiert wurde.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc656118-d225-4115-9ccc-b3d0f12ce139",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d45fa317-0cef-43c3-accd-f87af184aaab",
+        "text": "Big Board",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "33a3392d-a2c2-4820-b26e-8536cfa672a7",
+        "text": "Investieren",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f28a5fef-c0f5-4fb8-a238-ed3f34ea3a9c",
+    "text": "Derzeit ist die NYSE für den Handel von Montag bis Freitag von 9:30 bis 16:00 Uhr geöffnet.ET.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_f28a5fef-c0f5-4fb8-a238-ed3f34ea3a9c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "39c101f5-e856-48d8-8184-4df82ba690ec",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c9fe9aa6-c9c2-432f-8b0d-8f41a50761e0",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ff1220f5-5a8e-439e-97fe-84acc1e97dae",
+    "text": "Passen Sie Wörter mit Bildern an",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "abe378fd-8724-4eee-8287-c7db690f299c",
+        "text": "Executive",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "81f5a9ed-2de9-43da-a2d3-43ecf46b5159",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_abe378fd-8724-4eee-8287-c7db690f299c.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a810cfcc-d94c-4748-9ba9-a42ab1e6b77a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_5dd8f49e-32f3-4b2c-a37b-ff99533d2729.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "5dd8f49e-32f3-4b2c-a37b-ff99533d2729",
+        "text": "Investorin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8a69b38d-ddee-4068-b4e9-441c5c1d1898",
+        "text": "Glocke",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2ad8f6ba-09ad-44de-ac60-bdbebda4d667",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_8a69b38d-ddee-4068-b4e9-441c5c1d1898.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d02de6d3-f56e-4943-9f17-a9eff0349d9e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_2a908a61-8369-4cf1-b9e2-30ed905c46ec.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "2a908a61-8369-4cf1-b9e2-30ed905c46ec",
+        "text": "Big Board",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "b5738fda-708a-4838-b412-51fa26df78bc",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "37ba816a-0191-46df-a6da-58b75d89cd35",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_b5738fda-708a-4838-b412-51fa26df78bc.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "d77d2181-325f-456b-9fdc-4bdec10e8033",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_d857a78c-0235-4a4f-aacf-233a1aa06722_ff1220f5-5a8e-439e-97fe-84acc1e97dae_626f77e0-31d4-47b0-8b16-65c57b381f22.svg",
+        "is_correct": true,
+        "ordering": 6
+      },
+      {
+        "id": "626f77e0-31d4-47b0-8b16-65c57b381f22",
+        "text": "Aktien",
+        "image": "",
+        "is_correct": false,
+        "ordering": 6
+      }
+    ]
+  }
+]

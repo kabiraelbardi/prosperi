@@ -1,0 +1,527 @@
+[
+  {
+    "id": "2866a46e-5baf-47cf-84c2-766908dabba3",
+    "text": "For hvem er standarden for oppførsel sterkt forskjellige?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "813e74a7-23bd-453a-a737-a265e6aaaace",
+        "text": "Banker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_2866a46e-5baf-47cf-84c2-766908dabba3_813e74a7-23bd-453a-a737-a265e6aaaace.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6a2b1d0b-b0d1-4814-8ce0-a90fbfd04a36",
+        "text": "Myndighetene",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_2866a46e-5baf-47cf-84c2-766908dabba3_6a2b1d0b-b0d1-4814-8ce0-a90fbfd04a36.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c96d48ea-d808-4e73-a6d8-62cb21a70a7b",
+        "text": "Registrerte investeringsrådgivere",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_2866a46e-5baf-47cf-84c2-766908dabba3_c96d48ea-d808-4e73-a6d8-62cb21a70a7b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "2adeb343-5d74-4512-9bfe-ed478b296aad",
+        "text": "Investorer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_2866a46e-5baf-47cf-84c2-766908dabba3_2adeb343-5d74-4512-9bfe-ed478b296aad.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "36dcfb58-b9d5-4a36-b503-edf63aba7573",
+    "text": "U.S. <label>0</label> har autorisert FINRA til <label>1</label> investorens interesser.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9ac076b6-78ef-428c-a90b-444822216f1c",
+        "text": "overse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1545e02e-fdfc-4b6a-b943-1f1d8c16fb29",
+        "text": "stater",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a12401b8-c069-430f-a1ae-e2ced285c143",
+        "text": "innbyggere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9bb8bbab-b2d0-497e-aaf0-c84de5e33fb6",
+        "text": "kongress",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7ef7236c-1aa4-4f4c-8a9c-3e69fcd3ff17",
+        "text": "forsvare",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "43950054-1f12-4c5a-8afd-35fe0fe63361",
+    "text": "Hva må meglere ha før de anbefaler et spesifikt produkt eller investering basert på en standard for oppførsel?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c2dbdfd7-0c9c-4c8d-82e5-b2146c275af0",
+        "text": "Ingenting",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b8305655-eaad-4e7b-a307-d1b13f14b479",
+        "text": "Midler",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e189b382-3c30-4a56-9eb6-956b487b5b9d",
+        "text": "Rimelig grunnlag",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "379e95b6-487e-42a5-ad15-a16d8c69654b",
+        "text": "Godt humør",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "534cc6b0-1958-4beb-b465-734e0d4caf6f",
+    "text": "Meglere må ha rimelig grunnlag for å anbefale et spesifikt produkt eller investering mens de betjener sine kunder basert på en standard for oppførsel.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_534cc6b0-1958-4beb-b465-734e0d4caf6f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dce97045-c4ce-47b8-a413-a896e9689638",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6a1fa0ca-914a-4712-accf-7fea932e4417",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "68a1b8dd-9589-45ae-b8f0-75f5820d314f",
+    "text": "FINRA har ikke makt til å bøtelegge eller forby meglere og meglerfirmaer som bryter reglene.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_68a1b8dd-9589-45ae-b8f0-75f5820d314f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5521cd78-9b32-4c96-9108-27aae45862fc",
+        "text": "ekte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2871b3f8-7812-4035-a84f-a8c55150f7c3",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7d82afaf-07c8-460c-8d60-ecf07843ebda",
+    "text": "Meglere må <label>0</label> med Financial Industry Regulatory <label>1</label> (FINRA), den selvregulerende myndigheten for meglerforhandlere.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "be1e10f0-72c0-4646-a2ec-0f36aa8f9c3b",
+        "text": "møte",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6de98c92-09dd-4dca-bad1-6acce2678d8f",
+        "text": "Organisasjoner",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9b11f24b-4c02-4350-a47f-b9292c15f974",
+        "text": "registrere",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e207c87d-f2a5-42fc-b6bc-e57f68580e15",
+        "text": "Autoritet",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7f852ce4-6a47-4ce6-93c9-461e9ed95cee",
+    "text": "Hva er forskjellige for økonomiske rådgivere kjent som Registrerte investeringsrådgivere (RIA)?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e7ac949d-3368-4486-b182-fefdad55ff4f",
+        "text": "Språk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4e6217eb-7f82-4022-b752-b4fc2b88b728",
+        "text": "Utseende",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "73da8fd8-8e1b-4899-acae-469cd67b959d",
+        "text": "Standard for oppførsel",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "a8eb5033-2e1d-4d3b-bb08-030fc7d76e56",
+        "text": "Kvalitet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "96570d7b-4b95-4c3e-bc63-d05a536e1b6a",
+    "text": "Hva kan FINRA gjøre for meglere og meglerfirmaer som bryter reglene?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "10eeaec4-d98d-4f90-9aa3-6aecb9ac402f",
+        "text": "Drep dem",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_96570d7b-4b95-4c3e-bc63-d05a536e1b6a_10eeaec4-d98d-4f90-9aa3-6aecb9ac402f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "28ec21fa-a6f1-46ca-8e1e-660a9793193a",
+        "text": "Ingenting",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_96570d7b-4b95-4c3e-bc63-d05a536e1b6a_28ec21fa-a6f1-46ca-8e1e-660a9793193a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ad19e4ea-9511-4d68-8981-09a846b80aec",
+        "text": "Snakk med dem",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_96570d7b-4b95-4c3e-bc63-d05a536e1b6a_ad19e4ea-9511-4d68-8981-09a846b80aec.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e5fdcf40-d31c-454f-b171-e69d0630fbdc",
+        "text": "Forby dem",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_96570d7b-4b95-4c3e-bc63-d05a536e1b6a_e5fdcf40-d31c-454f-b171-e69d0630fbdc.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9a345782-7e8a-479c-b0d0-da304588a370",
+    "text": "Adferdsstandarden er veldig forskjellig for økonomiske rådgivere kjent som Registrerte investeringsrådgivere (RIA).",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_9a345782-7e8a-479c-b0d0-da304588a370.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "da25ffdb-e857-43b6-8212-a84287485597",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dfb0a82f-1753-4277-9ad0-3b92d88041ef",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b86c3b87-c7ec-4a81-8566-4bb98f45db03",
+    "text": "Meglere må ha rimelig grunnlag for <label>0</label> Et spesifikt produkt eller <label>1</label> mens de betjener sine kunder basert på en standard på <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d39f9c11-03ff-4250-8efa-b67c7249cd3e",
+        "text": "bevis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bb38b92f-99a3-4462-9cdd-dccf34005f34",
+        "text": "viser",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4db04ebb-9b21-4dc9-8a6b-2d564d301853",
+        "text": "anbefale",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0ccc63eb-12ee-4475-9414-23569099d817",
+        "text": "investering",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "941fed6d-0d68-4a8f-b323-51e6cbcb98f6",
+        "text": "oppførsel",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "c37291e0-2b1a-4def-a42f-f48367592b4d",
+    "text": "Hva administrerer FINRA for fagfolk i verdipapirer?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f8930451-37af-4a28-968a-19d07dd6a793",
+        "text": "Kvalifiseringstester",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "842a7d0b-ca9a-4321-89be-3a296e1a4fa7",
+        "text": "Rettferdighet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ea893f1f-200e-4cf2-9548-ead9ec22d3f9",
+        "text": "Medisiner",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ef6d2b27-cb45-4d40-8e35-78cdeb2b37e9",
+        "text": "Midler",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d02f4de9-25cc-4af3-bdbf-86130fb03290",
+    "text": "Hvem har autorisert FINRA til å forsvare investorers interesser?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5c995d80-e766-4297-9664-1d7eec8dee6f",
+        "text": "mennesker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_d02f4de9-25cc-4af3-bdbf-86130fb03290_5c995d80-e766-4297-9664-1d7eec8dee6f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2b44ec3a-3d1e-4d48-99fd-ee7ae44519af",
+        "text": "U.S. Kongress",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_d02f4de9-25cc-4af3-bdbf-86130fb03290_2b44ec3a-3d1e-4d48-99fd-ee7ae44519af.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ebccea1d-602f-49c4-a5e2-006aeefe5a52",
+        "text": "NASA",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_d02f4de9-25cc-4af3-bdbf-86130fb03290_ebccea1d-602f-49c4-a5e2-006aeefe5a52.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f5fc08f3-ceca-48c5-9ed5-64b5f3b043e1",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_d02f4de9-25cc-4af3-bdbf-86130fb03290_f5fc08f3-ceca-48c5-9ed5-64b5f3b043e1.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d4dfb0dc-1ebd-4209-bf87-d352d5c80820",
+    "text": "FINRA gir et online meglercheck -verktøy som lar deg gjennomføre en bakgrunnssjekk på en <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "82bfb8d0-56ce-4611-89c3-9520ecc492ee",
+        "text": "historie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ce50799d-48d5-4a9b-807e-882e406ccfde",
+        "text": "forhold",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bf96135a-2efa-4d01-9463-a77e4749a5cd",
+        "text": "megler",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "dccb7f4d-aad3-45b1-8017-f05d7ce41d9d",
+    "text": "FINRAs uttalte oppdrag er \"å ivareta den investerende offentligheten mot svindel og dårlig praksis.\"",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ff4af117-55a2-4d1c-b155-395dd44135fd_5a54e97e-21f1-4fe8-9726-24e2ee73d5b7_dccb7f4d-aad3-45b1-8017-f05d7ce41d9d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bd9c090f-35c7-4416-9813-97a284d6614a",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7a4a7a6e-67c2-43c8-b94f-e308e4d82fbb",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

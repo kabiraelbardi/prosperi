@@ -1,0 +1,632 @@
+[
+  {
+    "id": "03686bdc-6f6e-4e2a-b10f-2064864291aa",
+    "text": "Alcuni broker caricano una <label>0</label> per ogni transazione.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "15985cb8-d13d-4d01-853c-483c29e5ced9",
+        "text": "Batteria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cf66e65b-66fb-445d-90a7-6955b193f333",
+        "text": "Pena",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd8a9ed5-71f6-4903-a9d4-4969555a0342",
+        "text": "Carta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5fee3f65-a47b-4c33-bec1-277d57e25e16",
+        "text": "Tassa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1d9f6394-e35a-4a6b-8dd2-0cb8de582015",
+    "text": "Alcuni <label>0</label> caricano una <label>1</label> per ogni <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d93ad139-3731-4502-b610-90878d09bf90",
+        "text": "Investitrici",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "83cf6e21-926a-4486-a69f-9befff084ad8",
+        "text": "Messaggio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "278fda30-a125-4cf6-a287-5e80351cb9dd",
+        "text": "Pena",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3c45e5d1-0d6f-4561-a050-b1c9e2b01555",
+        "text": "Broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5f0c64ef-2f19-4232-b04b-fa43676cfaab",
+        "text": "Tassa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "985fbf35-b880-45ae-9934-7b1b5244827c",
+        "text": "Transazione",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "1e6dc393-6c06-4dc0-8afd-257a80a9b3a4",
+    "text": "Alcuni broker addebitano una commissione per ogni <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6f5e62f-a2c6-499e-bb22-637fcdb0f4ad",
+        "text": "Lezione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e78eba72-b2e6-4f3b-b556-14adb7a2eb8c",
+        "text": "Messaggio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "06579a84-8273-4ebc-bdf8-1dd1b019bf66",
+        "text": "Giorno",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6c1dd7f5-5f51-4b13-9d06-ef961360249b",
+        "text": "Transazione",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "24b05681-ad65-496b-9f4f-33c753d4cafc",
+    "text": "I broker sono sotto il regolamento del Sez.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_24b05681-ad65-496b-9f4f-33c753d4cafc.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9aa634ce-e94c-4c42-ba05-243b7cbd164f",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "43952e7e-46e8-47c0-91cd-2c131a63a33a",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "308ad08b-e5b7-412e-8c1e-114fcacb6fa2",
+    "text": "I broker sono sotto il regolamento di <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "836de1cf-6a67-462e-a293-f7628344c79b",
+        "text": "NASA",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "46586745-4bc8-4758-8b5c-0da378732d23",
+        "text": "Unione Europea",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ebcabbb1-6e1a-42df-a15c-092f26881077",
+        "text": "Un",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3daa32d7-f845-4297-a091-1593cf4fd1c8",
+        "text": "Sec",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3e93dde0-9e8c-49fb-a1e8-f557e77e3868",
+    "text": "... sono sotto il regolamento del Sez.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d6189baf-49e1-4af9-801d-b8fcf5d25b23",
+        "text": "Broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "62325c81-767c-433a-8c03-3311598ba7ae",
+        "text": "Autiste",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f22b5456-b68a-44e2-8887-8660c49af203",
+        "text": "Sviluppatrici",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ba8a3655-ffa9-4129-a989-10243d0e4fab",
+        "text": "Piloti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4839db38-874a-4d07-9ab1-41eb6e5ac0cb",
+    "text": "La FINRA è l'organizzazione che supervisiona l'industria finanziaria per conto del governo.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_4839db38-874a-4d07-9ab1-41eb6e5ac0cb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ef277a67-f8fd-49c2-9035-f84f39e952c6",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f7d1c044-9969-4b3d-bb6a-95ee13fae81f",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6963220c-d6d3-4f81-a9c1-fa4b68f8a272",
+    "text": "<label>0</label> è l'organizzazione che supervisiona l'industria finanziaria per conto del governo.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c4951bc2-3652-4ca5-8307-66b5f8779c4b",
+        "text": "Un",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "83e745ff-075f-4a4e-ba98-62a301c7b5d2",
+        "text": "NASA",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1e927462-7455-4ddb-98d7-62fe4f94e07e",
+        "text": "Unione Europea",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ed7583e2-4643-44d9-83fe-67cd6c565971",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7df08600-f052-4185-b2e5-8221bcaf0fdb",
+    "text": "Seleziona un broker",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e9d27765-5719-448d-aba5-08e79132ecc6",
+        "text": "Cucinare",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_7df08600-f052-4185-b2e5-8221bcaf0fdb_e9d27765-5719-448d-aba5-08e79132ecc6.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0d428078-7095-4630-99be-68c692e129c4",
+        "text": "Sviluppatrice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_7df08600-f052-4185-b2e5-8221bcaf0fdb_0d428078-7095-4630-99be-68c692e129c4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "970db2d5-c8fe-496d-85b0-8536e0ccf493",
+        "text": "Autista",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_7df08600-f052-4185-b2e5-8221bcaf0fdb_970db2d5-c8fe-496d-85b0-8536e0ccf493.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8da8fb8e-67c8-400c-8576-6152b6170315",
+        "text": "Broker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_7df08600-f052-4185-b2e5-8221bcaf0fdb_8da8fb8e-67c8-400c-8576-6152b6170315.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "db8a3292-48c1-42bf-9a35-3c6fc7c66842",
+    "text": "Abbina le parole con le immagini",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f0804244-607b-46ca-a05e-41904490e113",
+        "text": "Autista",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "91d143fa-7e18-45e6-a178-3b89e33504bb",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_db8a3292-48c1-42bf-9a35-3c6fc7c66842_f0804244-607b-46ca-a05e-41904490e113.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1ee9b598-e3e3-47e2-8346-e981166bdcec",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_db8a3292-48c1-42bf-9a35-3c6fc7c66842_295d4ce9-a19b-4355-a746-e7d2fd846911.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "295d4ce9-a19b-4355-a746-e7d2fd846911",
+        "text": "Sviluppatrice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "00766e9d-8cc6-413e-8b32-b29da255ffe6",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_db8a3292-48c1-42bf-9a35-3c6fc7c66842_8710c083-1283-43af-8233-f42bb407a699.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8710c083-1283-43af-8233-f42bb407a699",
+        "text": "Pilota",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7e91b31f-90e6-4ceb-a7f5-04930d95c277",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_db8a3292-48c1-42bf-9a35-3c6fc7c66842_2143ad9e-6639-457b-a40a-096cd5623b48.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "2143ad9e-6639-457b-a40a-096cd5623b48",
+        "text": "Broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "46f74354-539b-4652-9c5d-653133d28961",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_db8a3292-48c1-42bf-9a35-3c6fc7c66842_db88264b-1df9-403b-acce-8651bcb32074.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "db88264b-1df9-403b-acce-8651bcb32074",
+        "text": "Cucinare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "dc5dcbae-8a31-414c-ae35-d456beb7c58a",
+    "text": "SEC sta per gli Stati Uniti Securities and Exchange Commission.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "30a9a4c4-e4a5-4343-85cd-52f6340d7e60",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4bd615c7-6aa9-4978-8337-b8bd6881f7de",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e318773f-a1ad-4b07-aa8c-004072daa464",
+    "text": "Abbina le parole con le immagini",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a58589b5-8224-48bf-8849-caf7d7fc75a8",
+        "text": "Operaio edile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "734723bb-b25e-4d15-833f-90156d88bf95",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_e318773f-a1ad-4b07-aa8c-004072daa464_a58589b5-8224-48bf-8849-caf7d7fc75a8.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9a4994ed-4d32-475a-a474-891fe60e81af",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_e318773f-a1ad-4b07-aa8c-004072daa464_b39ab6e7-a910-49d9-8d0d-60f19ad1b4b6.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "b39ab6e7-a910-49d9-8d0d-60f19ad1b4b6",
+        "text": "Sviluppatrice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "feec8216-c603-4ce9-948b-95af08965699",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_e318773f-a1ad-4b07-aa8c-004072daa464_93f8140e-a831-4ca1-a630-5dd644057898.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "93f8140e-a831-4ca1-a630-5dd644057898",
+        "text": "Pilota",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d52e14c1-fccd-4ed0-a498-efba8c342dfd",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_e318773f-a1ad-4b07-aa8c-004072daa464_48d53c4f-5e6c-47c9-8641-10a033e03e2f.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "48d53c4f-5e6c-47c9-8641-10a033e03e2f",
+        "text": "Broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "c9126dc3-4442-4b70-9f38-34650d762ecb",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_e318773f-a1ad-4b07-aa8c-004072daa464_ad59263b-632b-4acc-ad48-5e27fcadb4dc.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "ad59263b-632b-4acc-ad48-5e27fcadb4dc",
+        "text": "Autista",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "f2ab20d6-9396-47d8-b883-62c7a356c9a4",
+    "text": "Alcuni broker addebitano una commissione per ogni transazione",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_f05811ce-5cb1-441d-9585-d56978f581e3_f2ab20d6-9396-47d8-b883-62c7a356c9a4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "90211b6d-3d31-46f4-87bc-d125c1fd0545",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "56b2e93c-d704-4dd5-88ad-a5512f853462",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f644f543-048f-445f-ac80-ba3aab9127b9",
+    "text": "<label>0</label> è l'organizzazione che <label>1</label> l'industria finanziaria per conto di <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "28fcfdda-94f5-4bc7-9106-b3fb328787a8",
+        "text": "Azienda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4479f8fc-cb41-46af-a120-bc080651f967",
+        "text": "Certifica",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "552943ab-5b7c-4374-a992-52eac0da671f",
+        "text": "Un",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6cd54456-9de7-4ed6-90d4-f6075d9117d6",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bb6978d7-7808-4cc0-ad70-d4884ccf46c0",
+        "text": "Supervisiona",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "957f3acd-10c1-4d18-a6d8-c3873e71f8b4",
+        "text": "Governi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  }
+]

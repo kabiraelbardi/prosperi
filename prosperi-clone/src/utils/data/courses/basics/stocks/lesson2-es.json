@@ -1,0 +1,287 @@
+[
+  {
+    "id": "04de7a6d-273f-44e3-ac4f-946b90b40b84",
+    "text": "Las empresas pueden recaudar dinero vendiendo acciones al público.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_04de7a6d-273f-44e3-ac4f-946b90b40b84.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fc7ec8b6-132d-44ba-91fa-14602a923e34",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "24ffaf4c-1e26-448c-adec-4d13737618b5",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "696d06f9-7a58-4a08-bdfa-e5c18b15595f",
+    "text": "Si posee una acción, eso lo convierte en un accionista",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_696d06f9-7a58-4a08-bdfa-e5c18b15595f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "60cfa199-0d82-4e26-9803-4147721626b4",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f47ae0e7-d8d3-4ccc-b630-6257988567e9",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a28dd86b-142a-48e7-a46f-533063a215ab",
+    "text": "Seleccione una acción/acción de una empresa pública",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0638ce35-17b8-41a0-9c6a-65345d592de8",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_0638ce35-17b8-41a0-9c6a-65345d592de8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fd743121-3568-40dd-98d4-18a5f861e687",
+        "text": "Oro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_fd743121-3568-40dd-98d4-18a5f861e687.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "68348b9a-0d74-4fe4-9592-c76814d2b621",
+        "text": "Visa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_68348b9a-0d74-4fe4-9592-c76814d2b621.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d19f0df2-9b59-4032-a1c8-ece6d26e3a67",
+        "text": "Dinero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_d19f0df2-9b59-4032-a1c8-ece6d26e3a67.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "04de7a6d-273f-44e3-ac4f-946b90b40b84",
+    "text": "Las empresas pueden recaudar dinero vendiendo acciones al público.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_04de7a6d-273f-44e3-ac4f-946b90b40b84.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fc7ec8b6-132d-44ba-91fa-14602a923e34",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "24ffaf4c-1e26-448c-adec-4d13737618b5",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bf11a939-fd39-4bd1-b683-b8bdc36a1976",
+    "text": "La criptomoneda es una propiedad en una empresa.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_bf11a939-fd39-4bd1-b683-b8bdc36a1976.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c0f144f3-2f16-4a12-83fc-978dee3da771",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5f9d6fd4-9fb7-48eb-b93e-428bc3c8edc4",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d349bdf4-b664-4977-8382-01cac25ff358",
+    "text": "Una acción es una unidad de propiedad en una empresa.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_d349bdf4-b664-4977-8382-01cac25ff358.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eebd4cca-e311-4a02-a0bf-f1f8b9f56cba",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fd167143-56d3-4c54-b1ba-8d348854cf8d",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bf11a939-fd39-4bd1-b683-b8bdc36a1976",
+    "text": "La criptomoneda es una propiedad en una empresa.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_bf11a939-fd39-4bd1-b683-b8bdc36a1976.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c0f144f3-2f16-4a12-83fc-978dee3da771",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5f9d6fd4-9fb7-48eb-b93e-428bc3c8edc4",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fca697cb-96f9-4f13-bc9b-5088a51b9c17",
+    "text": "Se llama a una unidad de propiedad en una empresa:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb106082-a512-48a3-9eb0-f1c2ea633f86",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bca43487-9e99-4b6c-9d87-0091aab8d176",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "41add300-62ac-49ce-92f3-bad0c8e0d71a",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "80b99792-24ed-4954-8147-00cfda03eeb6",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a28dd86b-142a-48e7-a46f-533063a215ab",
+    "text": "Seleccione una acción/acción de una empresa pública",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0638ce35-17b8-41a0-9c6a-65345d592de8",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_0638ce35-17b8-41a0-9c6a-65345d592de8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fd743121-3568-40dd-98d4-18a5f861e687",
+        "text": "Oro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_fd743121-3568-40dd-98d4-18a5f861e687.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "68348b9a-0d74-4fe4-9592-c76814d2b621",
+        "text": "Visa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_68348b9a-0d74-4fe4-9592-c76814d2b621.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d19f0df2-9b59-4032-a1c8-ece6d26e3a67",
+        "text": "Dinero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_d19f0df2-9b59-4032-a1c8-ece6d26e3a67.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

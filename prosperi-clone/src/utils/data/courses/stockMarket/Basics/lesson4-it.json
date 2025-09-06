@@ -1,0 +1,431 @@
+[
+  {
+    "id": "33485550-366b-46c4-b24b-98fd3224039f",
+    "text": "Amazon è un gigante della tecnologia.Dove puoi acquistare le sue azioni?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fb804ba2-0902-4b08-b956-6f8e87d129b3",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_33485550-366b-46c4-b24b-98fd3224039f_fb804ba2-0902-4b08-b956-6f8e87d129b3.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a965a770-214c-47bc-8bcc-1f90b17fcdaa",
+        "text": "LSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_33485550-366b-46c4-b24b-98fd3224039f_a965a770-214c-47bc-8bcc-1f90b17fcdaa.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6df16419-846c-464a-be66-f7bcf259bdc7",
+        "text": "Nyse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_33485550-366b-46c4-b24b-98fd3224039f_6df16419-846c-464a-be66-f7bcf259bdc7.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "31aa403f-c01d-4b2a-8d70-c0fe435d049c",
+        "text": "HKX",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_33485550-366b-46c4-b24b-98fd3224039f_31aa403f-c01d-4b2a-8d70-c0fe435d049c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "40ed36c0-5fdb-4da9-963e-01ed97d07ba7",
+    "text": "Il mercato azionario e le azioni <label>0</label> sono spesso utilizzati in modo intercambiabile.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9ff8c434-e5c1-4058-94ba-f24b14d68fdf",
+        "text": "Valore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1210cad7-95ea-4b2f-bda2-b2ebd7975c2e",
+        "text": "Primario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e2e9be77-0a1e-420f-8d0b-60734c952606",
+        "text": "Scambio",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4a4bee4c-f902-46b3-8f15-d3733decf8f3",
+    "text": "Quando i prezzi delle azioni sono in aumento, si chiama mercato <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "22c24b81-7c6a-4e5d-bcde-43baa0de0a89",
+        "text": "Piatta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "72c0a330-7ccc-41dc-bab2-f0bc7c0b91c7",
+        "text": "Orsa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0c153a03-54ad-44d8-b699-70d5739f6fee",
+        "text": "Toro",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "57d90494-dae5-4a6c-9d87-d103d6eeb3e7",
+    "text": "Dove una società vende le sue azioni per la prima volta?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5d4bd4bb-7b0e-4ea2-809a-15f45b49833b",
+        "text": "Mercato secondario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "293c0378-645c-466e-8ec7-0c0b62121a4b",
+        "text": "Mercato primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5cea6142-91f8-46e8-ac04-aeca2240e4b2",
+    "text": "Dove puoi acquistare lo stock di Coca-Cola?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "25acd99f-30ea-4fa0-81f6-280bc4171f01",
+        "text": "Nyse",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "29054f71-2bd2-4b23-abf8-933c140cdca6",
+        "text": "Amazon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f2edd4cc-1c8a-4c5a-9cb1-618808027547",
+        "text": "EBay",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1d23ad37-3908-4efc-8b34-3562eb329f55",
+        "text": "Negozio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "859fc3ea-ef3e-4f6c-ace6-3318459f483a",
+    "text": "Il mercato azionario è un ambiente regolamentato e controllato.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_859fc3ea-ef3e-4f6c-ace6-3318459f483a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "04e7742c-f366-4f60-ad49-196ce1da4d40",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b7cc3846-a671-46d3-95fe-3d1b07d8fb86",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "887c9947-92e3-4a5b-877c-ad00730ec7a7",
+    "text": "Il termine \"After the Bell\" si riferisce agli eventi che accadono le principali ore di trading <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3b5d61e5-dfd5-4f4d-8b81-d7d439e9c58a",
+        "text": "Durante",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2472b017-2346-4be9-b5e6-17fb3dfae7ee",
+        "text": "Prima",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d95c5b63-7e84-4a6f-bdcf-6f770eb91127",
+        "text": "Dopo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9575fa72-a657-44ef-bed3-6c01288f463e",
+    "text": "Il mercato azionario assicura che la <label>0</label> sia giusta e trasparente.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0e2e1ebd-771e-40f9-96bb-62166932ae2b",
+        "text": "Costi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8dff423f-dae6-45c5-b1f4-c0511525fac0",
+        "text": "Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c83e0604-6d74-4e61-b90d-2f49c20a5c33",
+        "text": "Prezzi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a2693e1b-09be-4441-a0c5-0d511bdc3149",
+    "text": "Cosa viene scambiato nel mercato azionario?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3f3d390f-a9a5-446a-9b2a-8271e31b6927",
+        "text": "Automobili",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_a2693e1b-09be-4441-a0c5-0d511bdc3149_3f3d390f-a9a5-446a-9b2a-8271e31b6927.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dbdabb8c-ee7e-474f-b6f3-06841fa5465f",
+        "text": "Computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_a2693e1b-09be-4441-a0c5-0d511bdc3149_dbdabb8c-ee7e-474f-b6f3-06841fa5465f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9e6f4017-34e6-402a-931c-34e9be0ac9d6",
+        "text": "Città",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_a2693e1b-09be-4441-a0c5-0d511bdc3149_9e6f4017-34e6-402a-931c-34e9be0ac9d6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5595998f-e41e-40b0-91be-58bfb0769479",
+        "text": "Stock",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_a2693e1b-09be-4441-a0c5-0d511bdc3149_5595998f-e41e-40b0-91be-58bfb0769479.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d4a8f272-8a8c-4350-af35-b3bcdbfbcbe0",
+    "text": "Quando i prezzi delle azioni scendono, si chiama mercato <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f5ee0d31-6f50-42a7-a573-f969e150afcb",
+        "text": "Toro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "230a249e-3774-42cf-ba13-94752d6ef999",
+        "text": "Piatta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b8e68c37-c8a6-4a0a-8cbc-bbfd04e2303c",
+        "text": "Orsa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d9922a2c-1ac1-4c99-9cd3-e426097660c0",
+    "text": "Qual è uno dei più grandi scambi di azioni del mondo e degli Stati Uniti?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "560d9532-eb38-497a-bc28-0b1d6b44dd48",
+        "text": "Nyse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_d9922a2c-1ac1-4c99-9cd3-e426097660c0_560d9532-eb38-497a-bc28-0b1d6b44dd48.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "20f4a18e-8922-4a28-8e55-16109d60fccc",
+        "text": "LSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_d9922a2c-1ac1-4c99-9cd3-e426097660c0_20f4a18e-8922-4a28-8e55-16109d60fccc.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c5e1b510-9e9d-4751-a75f-b2ba3071871a",
+        "text": "Moex",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_d9922a2c-1ac1-4c99-9cd3-e426097660c0_c5e1b510-9e9d-4751-a75f-b2ba3071871a.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "de1c674d-49e9-4e70-96a3-142095b5d2ad",
+        "text": "HKX",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_25686190-3ded-4934-8aa0-932576cc3207_d9922a2c-1ac1-4c99-9cd3-e426097660c0_de1c674d-49e9-4e70-96a3-142095b5d2ad.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dc935405-53f5-40c8-9f68-5dc53dd36e8b",
+    "text": "Cosa definisce il prezzo di uno stock sul mercato?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b710945-dd25-4e9d-a1e0-050b8db124c8",
+        "text": "Market Makers",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "77d79f56-b749-4b6a-8860-847bace578ed",
+        "text": "Polizia Stradale ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2729c011-ba26-44d3-b72b-ffbcc7bff207",
+        "text": "Governo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3c16ec75-cd3c-4263-98ce-9e6dce0dbca8",
+        "text": "Acquirenti e venditori",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

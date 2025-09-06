@@ -1,0 +1,568 @@
+[
+  {
+    "id": "01c558ca-a58f-4103-a69c-023a07e2da72",
+    "text": "Una plusvalenza è una differenza di prezzo tra l'acquisto e il prezzo <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8c0ef293-b770-43a0-8b1d-80b5800f6a91",
+        "text": "creazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1989d55b-1358-4695-8d8c-c8a71a561c3c",
+        "text": "acquistare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "656cfe4b-4b8a-411f-a5c8-0b9970529f17",
+        "text": "presa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b8770bfa-76b2-4f8d-a137-73bfb7757b3b",
+        "text": "vendita",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "0d78ac53-7da0-4334-9cba-00986b837bf0",
+    "text": "Sei un azionista se possiedi azioni.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_0d78ac53-7da0-4334-9cba-00986b837bf0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b21c4923-6bb9-4fa1-b3f3-5cef49f76040",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7b9e27a6-9f1a-4ed3-ae06-69baa0ab0455",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2b5ea163-2954-4d16-b464-bdd5343652e0",
+    "text": "Quando un'azienda desidera espandersi e richiede denaro aggiuntivo, può emettere <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "56477724-fd1e-4f7c-8d14-909d3a578754",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5968e493-e085-449c-bf35-f657739fd9ca",
+        "text": "contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0050edb3-64b7-4876-8eb8-5a5aedbee9fd",
+        "text": "Rapporto finanziario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7815cae0-c804-4f4a-a03f-68b24a2cdcdb",
+        "text": "stock",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "36fed0b4-4c12-40cb-8103-1ce0b67be8a1",
+    "text": "Sei un azionista se possiedi <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7be41327-476d-403b-b785-c206f2bffbcd",
+        "text": "immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "02900be6-1a3b-4d32-8fed-ccfacb53c36a",
+        "text": "auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "35c892cd-96a2-45d4-9ac7-6ca958f493f6",
+        "text": "grano",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2a7e38a4-7875-4495-961b-c7f5b388b085",
+        "text": "oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c91f12b-7126-4547-96a5-928def522e87",
+        "text": "condivisioni",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5cb2ef9d-1433-4e3a-b8e4-b560750b0fbe",
+    "text": "Una società può emettere <label>0</label> se ha bisogno di finanziamenti extra per espandersi.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d9a8ecd5-694d-4ccb-8411-17fe097f7704",
+        "text": "dividendi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b42c8559-98dd-4ad5-8e9d-6206cb061c19",
+        "text": "contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4c99f6a7-00f6-429b-8dcd-0f9a02d4f64f",
+        "text": "Rapporto finanziario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "908c8af7-2b2f-4d5b-b13d-bee8ec9dd420",
+        "text": "stock",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7274d52f-6196-4ca9-9b1d-a64c152d14b7",
+    "text": "<label>0</label> fanno parte del profitto distribuito tra <label>1</label> in proporzione alla loro quota nella società.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "88867c0d-8b82-43d8-b4a4-cc752195fe46",
+        "text": "Contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8ce6d296-e8d0-4858-9754-8c8a1141255b",
+        "text": "amiche",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1f04beaa-98f3-4265-9876-d7e75063f9e2",
+        "text": "estranee",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "32fc57bc-d7cc-402a-864c-f17892721115",
+        "text": "Dividendi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a6b38b46-bc7e-4d3d-8faf-9164a37dce72",
+        "text": "azioniste",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "78646b97-051f-4899-814d-250ab728fefd",
+    "text": "È possibile trarre profitto dalle azioni attraverso aumenti dei prezzi delle azioni.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_78646b97-051f-4899-814d-250ab728fefd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f34772ca-70b8-4385-9e35-fb037abf7acb",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2f6515c8-db3f-4c71-b420-9f6fabb6b5e3",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "794a2ad1-1470-42df-b94e-c81b9d7b142d",
+    "text": "<label>0</label> fanno parte dell'utile distribuito tra gli azionisti in proporzione alla loro quota nella società.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6527c42b-3803-44cb-93a3-466e1ecb0024",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fc655e01-e62f-489f-9aaf-40b947334138",
+        "text": "Stipendio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "df0a6fb2-05b5-43d3-8bd1-11b82c10d198",
+        "text": "Regalo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cb53572c-db55-40c7-b9d3-e2e3ae590496",
+        "text": "Dividendi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7f63c417-9ca3-4887-8684-61f9408cc40c",
+    "text": "Le società possono raccogliere fondi vendendo azioni al pubblico.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_7f63c417-9ca3-4887-8684-61f9408cc40c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4fe9477a-3e0c-4a8a-b96c-013449afb71c",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e6e3d763-dd6d-40e6-bbae-fb328d63a5e0",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "89b76bdf-67d4-4e09-8e9e-cb056ee1e978",
+    "text": "Una parte dell'utile distribuito tra gli azionisti in proporzione alla loro quota nella società è:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "85b68d82-049f-46ba-9801-69ccd712c6f6",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "abd0d494-244d-4e6e-85b0-3bc910ce0b5e",
+        "text": "Stipendio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f24c7eff-e689-457f-a23e-4ba80e0a30c9",
+        "text": "Dividendi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c87d49b9-73ba-4e31-b790-88ba2e1ccb8c",
+        "text": "Regalo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "95a92532-cf37-4d5e-a935-f2dbeb3ed110",
+    "text": "Sei un <label>0</label> se possiedi azioni.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "846297ce-945f-49ad-9d86-19c0daafb4c7",
+        "text": "dipendente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2c8397c1-e535-4a98-a25d-bfa99b89742e",
+        "text": "manager",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "043ceb14-81d0-4ebe-8151-1f1aaacaa66c",
+        "text": "Amministratore delegato",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1a4baedf-3f76-4993-9d16-2bef8f6849c1",
+        "text": "azionista",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "aee66fcd-4419-4ee7-b0e8-8e4de88f240a",
+    "text": "Le aziende possono raccogliere <label>0</label> vendendo <label>1</label> alla <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "14501996-c4fa-4888-b87e-f79ab9a06d86",
+        "text": "proprietà",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "50290bb1-ca93-4958-92ee-71617d5d105a",
+        "text": "immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "beadbe0e-508e-4b16-9e03-07732fb904de",
+        "text": "soldi",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "40f55b87-0fbd-462a-ab85-5990a149a255",
+        "text": "condivisioni",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "134e7059-ff9f-40b0-8efd-73dca7eb709d",
+        "text": "pubblica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "b05adee9-ec3a-4d99-a451-8cec57bae961",
+    "text": "I dividendi fanno parte dell'utile distribuito tra gli azionisti in proporzione alla loro quota nella società.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_b05adee9-ec3a-4d99-a451-8cec57bae961.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bb351ae4-f409-4a5c-9de0-2c2a85c2c479",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "62b4c113-d714-418c-be6c-4ced10bbac1b",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cd43cd5f-3c21-4b49-9144-23ba1c092e6e",
+    "text": "Una plusvalenza è una differenza nel prezzo tra l'acquisto e il prezzo di vendita.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_cd43cd5f-3c21-4b49-9144-23ba1c092e6e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3548f2f4-d288-48a5-8529-229b0f5aad43",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "92fae1cb-bb67-4f23-93ee-c2be0afb312a",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e31214e4-8c74-4b5e-a215-465d5d04a2b3",
+    "text": "Una plusvalenza è una differenza di prezzo tra <label>0</label> e prezzo di vendita.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ed2eebf1-7f0c-4f8e-b8bb-0364c257f421",
+        "text": "vendita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "acc4c361-e42f-4b05-a27c-fb4b80bad76c",
+        "text": "creazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "af0d90c6-d585-4104-9846-b7f5c5ef71db",
+        "text": "presa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "89f95c41-7bbf-47e0-b317-19d3ad987484",
+        "text": "acquistare",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

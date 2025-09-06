@@ -1,0 +1,52 @@
+import { connectToDatabase } from "@/helpers/DbConnect";
+import { DB_COLLECTIONS } from "@/utils/statics";
+import NextAuth from "next-auth/next";
+import CredentialsProvider from "next-auth/providers/credentials";
+
+export default NextAuth(({
+    session: {
+        strategy: "jwt",
+        // session expires in 1 hour
+        maxAge: 1 * 60 * 60,
+    },
+    pages: {
+        signIn: "/login",
+    },
+    providers: [
+        CredentialsProvider({
+            async authorize(credentials) {
+                // creating a client cnx instance
+                const client = await connectToDatabase(process.env.DB_URL);
+                // connection to db
+                const db = client.db();
+                // checking if email already exists
+                const user = await db.collection(DB_COLLECTIONS.admin).findOne({email: credentials.email});
+                // if email exists we see if password is correct
+                if(user) {
+                    const isValid = (credentials.password == user.password);
+                    // if password is wrong
+                    if(!isValid) {
+                        // closing connection
+                        client.close();
+                        // throwing an error
+                        throw new Error("Wrong Credentials!");
+                    }
+                } else {
+                    // closing connection
+                    client.close();
+                    // throwing an error
+                    throw new Error("Account doesn't exists!");
+                }
+                // closing connection
+                client.close();
+                // if authorization successed
+                // we encode some data to the JSON WEB TOKEN
+                return { 
+                    // editing the JSON Web Token payload 
+                    name: `${user._id.toHexString()}|${user.username}|${user.role}`, 
+                    email: user.email
+                }
+            }
+        })
+    ]
+}));

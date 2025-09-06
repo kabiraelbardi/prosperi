@@ -1,0 +1,507 @@
+[
+  {
+    "id": "146ec4e0-70de-4f85-8e96-183eb6e0f531",
+    "text": "Beroemde beurscrashes omvatten die tijdens de Great Depression 1929, Black Monday of 1987, de Bubble Buble Burst 2001.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_146ec4e0-70de-4f85-8e96-183eb6e0f531.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "02e55e76-81e1-4f84-b3b3-e1121efec4ec",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8912d49f-9bb6-4bae-a984-f9c51b6273bf",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1b971129-e92b-482f-8a4c-a606aa3c21e6",
+    "text": "Een beurscrash is een snelle en vaak onverwachte daling van de aandelenkoersen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_1b971129-e92b-482f-8a4c-a606aa3c21e6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "44f5342d-94ea-493a-8138-c820fbcf8b81",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5e9f111d-88cf-43ce-a69c-bf44fb51a962",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "29d5fe46-e260-4546-bb9e-9766fb943eab",
+    "text": "Een beurscrash kan het gevolg zijn van een groot catastrofaal evenement, een economische neergang of de uitbarsting van een speculatieve bubbel.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_29d5fe46-e260-4546-bb9e-9766fb943eab.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b02e6df8-a70d-4019-bb51-8631f8c62d76",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a43383b8-167a-47b1-b5c5-47060245fa44",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5aaf8e72-c8f2-40d6-8951-adb0d7e7ac2a",
+    "text": "Een beurscrash is een snelle en vaak onverwachte ___ aan aandelenkoersen.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cc8ea8f7-d657-4fe6-905a-d3116845c626",
+        "text": "druppel",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_5aaf8e72-c8f2-40d6-8951-adb0d7e7ac2a_cc8ea8f7-d657-4fe6-905a-d3116845c626.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "823d2cb4-3450-490c-8e1c-8b0ad320d0ea",
+        "text": "toename",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_5aaf8e72-c8f2-40d6-8951-adb0d7e7ac2a_823d2cb4-3450-490c-8e1c-8b0ad320d0ea.svg",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "73edf5f8-ccc4-436b-9e5f-992f6f95877f",
+    "text": "Match woorden met afbeeldingen",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2517ca4e-d114-47ff-998c-57be50cab4c8",
+        "text": "Grote Depressie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3b6d9d64-fe55-4a12-8de1-54fc8d7990c3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_73edf5f8-ccc4-436b-9e5f-992f6f95877f_2517ca4e-d114-47ff-998c-57be50cab4c8.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "04398dd1-81a3-40e8-89c1-018f4c660e95",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_73edf5f8-ccc4-436b-9e5f-992f6f95877f_3aeef00f-cff1-4818-8354-e1a89ab433d7.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "3aeef00f-cff1-4818-8354-e1a89ab433d7",
+        "text": "Zwarte maandag",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2ba8cf40-9e1d-455d-93c7-604443fa3285",
+        "text": "dotcom bubbel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "426a5a86-7f0d-4615-80da-55be624c3c7a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_73edf5f8-ccc4-436b-9e5f-992f6f95877f_2ba8cf40-9e1d-455d-93c7-604443fa3285.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "31693ed2-e1cf-485d-baa0-d388a3b27d32",
+        "text": "2008 crisis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "f23cd7f3-bf0c-4b06-b8b9-2e930daebcd8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_73edf5f8-ccc4-436b-9e5f-992f6f95877f_31693ed2-e1cf-485d-baa0-d388a3b27d32.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "9298f6d5-6fe2-4028-ad4a-d71610e6768a",
+        "text": "COVID 19",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "55f695a0-53f8-4f8c-8dfa-05e5989a6372",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_73edf5f8-ccc4-436b-9e5f-992f6f95877f_9298f6d5-6fe2-4028-ad4a-d71610e6768a.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "76fd832a-604c-4c91-8da1-535350b8d54b",
+    "text": "Wat is de reden voor de marktcrash?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8c5621f5-f69c-4172-9a2e-bf3a50ccc0fe",
+        "text": "ontwikkeling",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "885d31f3-0184-4b3c-91b6-ccc3dddfc1d9",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "53f0edf0-b6fd-4767-bfb4-1412567fb7c6",
+        "text": "Economische neergang",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0024da32-74b4-4c5b-82e1-429e533bedac",
+        "text": "opstaan",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "807bba50-b0e9-4e5b-b118-b7dca452bbed",
+    "text": "Wat was de reden voor de afname van de markt van 2020?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3c52af85-2209-4944-83ef-3fbe07d8cfd7",
+        "text": "De dood van koningin Elizabeth II",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_807bba50-b0e9-4e5b-b118-b7dca452bbed_3c52af85-2209-4944-83ef-3fbe07d8cfd7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8b6f1716-2c9f-4963-b51c-cdc3f8ce935c",
+        "text": "Maanlanding",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_807bba50-b0e9-4e5b-b118-b7dca452bbed_8b6f1716-2c9f-4963-b51c-cdc3f8ce935c.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "772adfc0-f2f5-485f-9d8f-9af85d30189f",
+        "text": "Covid-19-pandemie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_807bba50-b0e9-4e5b-b118-b7dca452bbed_772adfc0-f2f5-485f-9d8f-9af85d30189f.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8d1cb3a1-c202-4e13-b201-b5bfbaf2351a",
+        "text": "Tweede Wereldoorlog",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_807bba50-b0e9-4e5b-b118-b7dca452bbed_8d1cb3a1-c202-4e13-b201-b5bfbaf2351a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8113bdb6-7189-474e-a58a-e2b0c8cf2ede",
+    "text": "Een aandelenmarkt ___ is een snelle en vaak onverwachte daling van de aandelenkoersen.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2c0a6216-c142-4137-8ae3-1e41b9f4f0a1",
+        "text": "opstaan",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1e27ea03-c41b-4628-a497-43dfd2dc5536",
+        "text": "Botsing",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "95a54213-9bd8-4739-befa-008ccc2cc785",
+        "text": "boom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c0db07c1-8de7-4ad4-bc98-d550e98a5b86",
+        "text": "toename",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9e7abc22-c322-4ee8-9410-5b5e113754df",
+    "text": "De ___ wordt vaak aanzienlijk beïnvloed door beurscrashes.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a04db31d-6eb0-4be9-88f9-d6b424bbf8fc",
+        "text": "economie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6508bed4-ac65-4eec-9610-b02eb9572f23",
+        "text": "politiek",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7c3ea3df-4e7b-4bb3-a287-cf7fa2edfc76",
+        "text": "weer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "872a3442-9e49-4dda-9b26-42fbf7ec7fc3",
+        "text": "geografie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a7194e01-3476-4381-9299-88510c727da0",
+    "text": "De economie wordt vaak <label>0</label> beïnvloed door aandelen Lll111 -crashes.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "62d9c980-2833-4dc2-bdd4-217356094eab",
+        "text": "niet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0e42fb39-ca01-4392-b325-e46b78e1b5e5",
+        "text": "handel",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6fe15038-7532-4de7-a208-197ed2674061",
+        "text": "lichtelijk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7355c9d8-3ac9-4a2d-9a74-54b7f2f2d598",
+        "text": "aanzienlijk",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8df91e01-f8da-4287-ac58-97be0ebd6e53",
+        "text": "markt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a731cfbe-2b19-4dc8-9308-0414ab32c3a8",
+    "text": "Een beurscrash kan het gevolg zijn van een groot <label>0</label> -evenement, een economische neergang of de <label>1</label> van een speculatieve bubbel.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5cff2284-0f46-4397-bef1-4d0a22734a5f",
+        "text": "gelukkig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ef020b40-2bf2-404a-964b-ab839e9eb1e5",
+        "text": "catastrofaal",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2581b4be-f8ee-4c6b-a614-2e5bf3adcd87",
+        "text": "uitbarsting",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "de554c26-962f-42ac-861d-c80188c37344",
+    "text": "Beroemde beurscrashes omvatten die tijdens de Great Lll000 van 1929, Black Monday of 1987, de Bubble Burst 2001 Lll111.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "26d54c7f-6832-4093-aea6-976a14f4244a",
+        "text": "val",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "17d339d6-b493-4650-bd5b-e9ce069ef628",
+        "text": "opstaan",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2462faef-d6fe-426c-92b2-3ce7c262f5bd",
+        "text": "Depressie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d50ed30a-2904-4305-bb7c-39296889a875",
+        "text": "puntcom",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ee8e8dd1-6c83-4185-b11b-7415019d5f11",
+    "text": "De economie wordt niet beïnvloed door beurscrashes.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_2b704478-26c1-4516-86ae-3c78628ff6a2_ee8e8dd1-6c83-4185-b11b-7415019d5f11.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "810336cb-7822-428b-91ef-b499fb0308f5",
+        "text": "Vals",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b4301ce5-9056-4bb4-b8f1-ff3f38cf1a60",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,98 @@
+[{
+  "_id": {
+    "$oid": "6422614cf51e6af5c74c1dbd"
+  },
+  "user_id": "64225daef51e6af5c74c1dba",
+  "owned_assets": []
+},{
+  "_id": {
+    "$oid": "6422c61af51e6af5c74c1dbe"
+  },
+  "user_id": "6422b87608a7cdf398726d9a",
+  "owned_assets": [
+    {
+      "id": 5,
+      "symbol_name": "V",
+      "name": "Visa Inc",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/Visa.svg",
+      "quantity": 1,
+      "value": 221.24,
+      "last_buy_at_price": 221.24
+    },
+    {
+      "id": 1,
+      "symbol_name": "NVDA",
+      "name": "NVIDIA Corp",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/NVIDIA.svg",
+      "quantity": 1,
+      "value": 300,
+      "last_buy_at_price": 300
+    },
+    {
+      "id": 3,
+      "symbol_name": "MSFT",
+      "name": "Microsoft Corp",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/Microsoft.svg",
+      "quantity": 1,
+      "value": 300,
+      "last_buy_at_price": 300
+    },
+    {
+      "id": 7,
+      "symbol_name": "TSLA",
+      "name": "Tesla Inc",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/Tesla.svg",
+      "quantity": 1,
+      "value": 198.88,
+      "last_buy_at_price": 198.88
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "6424bb191e6fc03e04c09f9e"
+  },
+  "user_id": "642393def51e6af5c74c1dc0",
+  "owned_assets": [
+    {
+      "id": 7,
+      "symbol_name": "TSLA",
+      "name": "Tesla Inc",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/Tesla.svg",
+      "quantity": 3,
+      "value": 596.64,
+      "last_buy_at_price": 198.88
+    },
+    {
+      "id": 1,
+      "symbol_name": "NVDA",
+      "name": "NVIDIA Corp",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/NVIDIA.svg",
+      "quantity": 12,
+      "value": 3225.72,
+      "last_buy_at_price": 268.81
+    }
+  ]
+},{
+  "_id": {
+    "$oid": "643ee083d2c35af1d1d80dbd"
+  },
+  "user_id": "642483974f679be6959c566b",
+  "owned_assets": [
+    {
+      "id": 1,
+      "symbol_name": "NVDA",
+      "name": "NVIDIA Corp",
+      "type": "stock",
+      "logo": "https://s3.amazonaws.com/static.prosperi/stocks-logo/shares/NVIDIA.svg",
+      "quantity": 2,
+      "value": 537.6200000000001,
+      "last_buy_at_price": 268.81
+    }
+  ]
+}]

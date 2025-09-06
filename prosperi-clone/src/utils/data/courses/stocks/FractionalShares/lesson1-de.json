@@ -1,0 +1,443 @@
+[
+  {
+    "id": "0cdc43e4-e9ee-48b5-9a60-c44b6f9ecb2d",
+    "text": "Wenn Sie einen Bruchteil einer Aktie haben, können Sie eine Dividendenausschüttung berechnen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_0cdc43e4-e9ee-48b5-9a60-c44b6f9ecb2d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d24fa835-bfad-4671-8009-22f7798e0c90",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "04971c87-68d0-4b73-89f4-c866ef751085",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "158e104d-3f0b-4a2e-bdd8-e82480382680",
+    "text": "Wählen Sie eine fraktionale Aktie aus",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d965fdf4-0c63-4c59-98b5-a5b41e46da7a",
+        "text": "$ 0,5 bar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a745a332-db40-41fc-84a8-c27227fdda82",
+        "text": "0,5 Apple -Aktien",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "626d488a-694f-441f-87b9-2af10a4b53e3",
+        "text": "100 Apfelbestand",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5858572a-29f9-4311-8500-4c1a5575adb1",
+        "text": "$ 10 Bargeld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "276227f4-67ba-4d15-86fa-a3911e98b19e",
+    "text": "Fraktionsanteile helfen bei der Diversifizierung des Portfolios.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_276227f4-67ba-4d15-86fa-a3911e98b19e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "97c16564-2278-4694-87ea-18c2b5dfe99e",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bd962ea5-d996-4534-8d02-de2e38c24c0e",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "33908f67-4fa2-411f-8be4-ca7a72d2206b",
+    "text": "Sie können jetzt einen Bruchteil vieler Aktien auf dem Markt kaufen.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "916f359b-049e-47f0-87e7-37f5874fabe6",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b4bd3f57-0f22-41d2-b23c-043eb6135095",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "361da3be-f8cc-44e2-99e2-325fec96f004",
+    "text": "Ein fraktionaler Anteil ist mehr als ein Anteil des Eigenkapitals.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_361da3be-f8cc-44e2-99e2-325fec96f004.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e4fba2f-2ae4-4215-bcfd-b8f6a6983775",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2331d984-8c41-42e3-b8d7-ef93f782f05d",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3b233c13-5aa2-405e-9161-00ff279f81d9",
+    "text": "Warum sollten Sie in Betracht ziehen, einen Bruchanteil zu kaufen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "24fd483a-22a6-4952-b06e-0e8da73e7f0f",
+        "text": "Höheres Einkommen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5b2908f7-e02d-4c0f-ae3e-13bddda6d474",
+        "text": "Teure Aktien kaufen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "54030ed6-0459-4e51-afab-7f5532c7688f",
+        "text": "Risiko verringern",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4fa36d55-aaa0-49cb-a3a5-910e3ae815f5",
+        "text": "Niedrigere Provisionen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "40ba32e0-82f7-4a80-9fe8-521e63d72b55",
+    "text": "Fractional -Aktien für Einzelhandelsinvestoren sind kürzlich ein Anlageinstrument.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_40ba32e0-82f7-4a80-9fe8-521e63d72b55.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5a497ada-3f14-4821-93a7-b882b9855fd7",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5464d9fb-5f86-4b14-b4fc-f410864054b5",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6d7f90d0-40d3-45aa-93cc-eda7a9e1291e",
+    "text": "Fractional -Aktien waren vor langer Zeit verfügbar.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_6d7f90d0-40d3-45aa-93cc-eda7a9e1291e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c9e2a856-c3b3-46c4-a36e-4108abfe6f4d",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7c5da704-718c-445a-9cd5-9dd70803e036",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "95c62efd-d0c8-4ae8-92d2-7c6eb15294a6",
+    "text": "Fraktionsanteile sind ein gutes Werkzeug, um einen bestimmten Dollarbetrag zu investieren.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_95c62efd-d0c8-4ae8-92d2-7c6eb15294a6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d483927c-3834-450b-b542-5ccf25398be9",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2e043b28-4e49-496d-8bb2-d1dc88cd8b18",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a8baa90e-4a80-467c-ad87-33af5dbebbd8",
+    "text": "Wie können Sie eine Aktie mit einem Preis von 150 USD für nur 5 USD kaufen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c542cb5e-c914-4dc1-afe7-135e17e809e0",
+        "text": "Bruchaktien",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_a8baa90e-4a80-467c-ad87-33af5dbebbd8_c542cb5e-c914-4dc1-afe7-135e17e809e0.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "697c3213-0a63-415d-92bc-b1aba6b3142f",
+        "text": "Gold",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_a8baa90e-4a80-467c-ad87-33af5dbebbd8_697c3213-0a63-415d-92bc-b1aba6b3142f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e6687b4c-fbf7-4eae-a25a-d53af93eb718",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_a8baa90e-4a80-467c-ad87-33af5dbebbd8_e6687b4c-fbf7-4eae-a25a-d53af93eb718.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e2961b07-ec64-4cb0-942b-dd8889b8b753",
+        "text": "Kasse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_a8baa90e-4a80-467c-ad87-33af5dbebbd8_e2961b07-ec64-4cb0-942b-dd8889b8b753.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "aafea75d-d007-4b7f-ad64-923825e44f00",
+    "text": "Was ist ein Bruchanteil?",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_707416a7-a84a-49bf-b3b3-1481cfa09dc3_aafea75d-d007-4b7f-ad64-923825e44f00.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "828634fe-ae85-495a-b7fe-7f439a52cd52",
+        "text": "Teil eines Unternehmens",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8f53b2c4-87f9-4ac7-beca-630dfc7aba58",
+        "text": "Weniger als ein Anteil von Eigenkapital",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c1047a75-6238-4800-a7ac-649efac4bf65",
+    "text": "Bruchaktien sind mehr <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "24e68d76-7bb8-45cb-b17a-7af1db150a6a",
+        "text": "teuer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "da4cf2a2-9745-4217-aed7-400a75ef170a",
+        "text": "klein",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "46ba4706-dbe2-4b34-954f-afd322487ced",
+        "text": "erschwinglich",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d5dec27b-1bdc-407d-b04f-e0aa06934e6f",
+    "text": "Wählen Sie eine fraktionale Aktie aus",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7fd09d1e-3ce1-49c6-9560-a5b0b4d55ae2",
+        "text": "$ 20 Bargeld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "13c2f580-db76-4700-816d-29c7557d40fc",
+        "text": "100 Apfelbestand",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ea5ccad8-7f02-4882-9adb-c7ce90b7badb",
+        "text": "$ 15,5 bar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8c7e1692-0c18-4946-9e13-f7bc3d907be3",
+        "text": "0,25 Amazon -Aktien",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f5428690-df82-44ee-901c-1da364f9fc91",
+    "text": "Bietet jeder Broker Fractional -Aktienhandel an?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b0401ef-bf9e-45c8-88e8-021100186e73",
+        "text": "NEIN",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b5bbea2a-b406-4134-a4db-94a97b44f967",
+        "text": "Ja",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

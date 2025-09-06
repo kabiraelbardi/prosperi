@@ -1,0 +1,541 @@
+[
+  {
+    "id": "170e2bda-67bd-4b3a-b3b1-be6403038d59",
+    "text": "Después de que el ___ se completa se cierre el mercado primario.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "11c0299e-3d98-4bc5-b2cb-41b804dad390",
+        "text": "mercado secundario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_11c0299e-3d98-4bc5-b2cb-41b804dad390.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9c83805f-a7c7-4b73-818d-097118c88d3a",
+        "text": "colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_9c83805f-a7c7-4b73-818d-097118c88d3a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5a18e98f-a447-4dfa-bf78-6841ac5ea507",
+        "text": "bolsa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_5a18e98f-a447-4dfa-bf78-6841ac5ea507.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "855490da-318f-4799-a73d-bf91ab949eec",
+        "text": "oferta pública inicial",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_170e2bda-67bd-4b3a-b3b1-be6403038d59_855490da-318f-4799-a73d-bf91ab949eec.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "285d9669-e06a-41a5-bddd-aff7fe9609ea",
+    "text": "La oferta pública inicial (IPO) es cuando una empresa emite <label>0</label> al público para el <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3e7db12-eba3-4e27-9416-aeef140830bd",
+        "text": "bolsa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cb8ed9c3-4b39-4bcc-99f4-bccea48daf73",
+        "text": "segunda vez",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "24a37729-dd1b-4fdc-8976-1c762e11d4ed",
+        "text": "de acciones",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5285ad22-9586-4805-8070-ccffc4ccd8bc",
+        "text": "primera vez",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "31b08f08-e041-4f9b-8260-67fbc861d024",
+    "text": "Palabras de combinación con imágenes",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c3a6fc3-ecce-4450-83cf-7ccd5545bbb0",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_3e5e5972-4d40-4264-8315-6d1ecca94b51.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3e5e5972-4d40-4264-8315-6d1ecca94b51",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bf30a73c-b96e-4ab2-8e16-c48e2eee28a2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_65ff657f-2427-4faf-b11a-5a0140a46421.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "65ff657f-2427-4faf-b11a-5a0140a46421",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "665be307-a44b-4bcd-8df7-0283d83316c7",
+        "text": "colocación privada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3825087a-6137-43ae-93c8-bfef45eb99f8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_665be307-a44b-4bcd-8df7-0283d83316c7.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "712d4155-be52-4594-9caa-a51cd2026371",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_22471e69-4f71-4db4-9c74-2143e4ae0516.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "22471e69-4f71-4db4-9c74-2143e4ae0516",
+        "text": "OPI",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "8b2fe602-9325-4925-9b4d-43f8fa634f49",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_31b08f08-e041-4f9b-8260-67fbc861d024_f18edd02-338b-4058-934e-7590af43e327.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "f18edd02-338b-4058-934e-7590af43e327",
+        "text": "editora",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "41b20ab1-b54a-40a9-8c6e-185ebf085394",
+    "text": "Los tipos de problemas de mercado primario incluyen una oferta pública inicial (IPO), una colocación privada, un problema de derechos y una asignación preferida.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_41b20ab1-b54a-40a9-8c6e-185ebf085394.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "733ccc88-e4cb-4d7c-adb5-b70d6caa7ea8",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b10f55fb-43d5-4e14-8f11-10b79dde6a55",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "618f6205-42d6-45f1-ac32-ce2e51e97f33",
+    "text": "Una OPI ocurre cuando una empresa privada vende acciones al público por primera vez, un proceso conocido como \"ir público\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_618f6205-42d6-45f1-ac32-ce2e51e97f33.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8da14cc3-f2c9-4a35-8e1f-c86637664768",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d904deea-59c1-4451-9785-0470a2e92423",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "660a3ec1-ca89-4b97-acac-65fbe06ee8f3",
+    "text": "La oferta pública inicial (IPO) es cuando una empresa emite acciones de acciones al público por primera vez.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_660a3ec1-ca89-4b97-acac-65fbe06ee8f3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7ffceeac-91c8-4518-94a7-a3d34486d18a",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "905882a0-8792-4849-b03e-0ebcd2174463",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6fde3a9b-cbfc-4c83-b8fb-252b47780853",
+    "text": "Los inversores generalmente pagan menos por valores en el mercado primario en comparación con el ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ef4574aa-6844-4b8c-ae57-ee0edfb2ff2a",
+        "text": "Oferta pública inicial (IPO)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_ef4574aa-6844-4b8c-ae57-ee0edfb2ff2a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "36d1acee-bd7f-4f2e-966d-f0af2e1000ba",
+        "text": "colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_36d1acee-bd7f-4f2e-966d-f0af2e1000ba.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "15e65e37-1e87-453b-86e2-767bc380a0cb",
+        "text": "mercado secundario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_15e65e37-1e87-453b-86e2-767bc380a0cb.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5d750884-bd3b-403e-b3a5-d5fba855d811",
+        "text": "bolsa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_6fde3a9b-cbfc-4c83-b8fb-252b47780853_5d750884-bd3b-403e-b3a5-d5fba855d811.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "728e845b-4cdb-490a-a710-cf733d7087b6",
+    "text": "En un mercado primario, los inversores pueden comprar valores directamente de ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1b4be4e1-1f6e-45d9-9d5c-bbd0377d4048",
+        "text": "intercambio criptográfico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f8707a67-e9af-4a5c-b646-c262aaa6396a",
+        "text": "editora",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2e40ac69-5783-4a31-b4ef-b3bc6b55d1b1",
+        "text": "inversoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bcc73b45-1a99-4b9b-b8d6-9e3947ae6a4e",
+        "text": "centro comercial",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "745423ee-cd74-4b93-83f0-7fbf04b2c401",
+    "text": "Los tipos de problemas de mercado primario incluyen un <label>0</label>, una colocación privada, un <label>1</label> y una asignación preferida.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f1481c13-35ed-446c-88e7-674ff2d8248f",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "80d822c7-4957-469c-8acf-4593a85834d6",
+        "text": "OPI",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c9960f39-2612-42fa-87de-b28fe2299e95",
+        "text": "problema de derechos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7729b5f3-56e1-490c-9ced-e80e1af3c417",
+    "text": "Una OPI ocurre cuando una empresa privada vende acciones al público por primera vez, un proceso conocido como ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ed8eade9-2008-4ec5-bb2e-da60fa945051",
+        "text": "\"Ir privado\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_7729b5f3-56e1-490c-9ced-e80e1af3c417_ed8eade9-2008-4ec5-bb2e-da60fa945051.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d7ccb33c-b12e-4af0-9c23-762f418a05f7",
+        "text": "\"hacerlo público\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_17cfb83f-b35b-4902-8a0e-229357f5ac1f_7729b5f3-56e1-490c-9ced-e80e1af3c417_d7ccb33c-b12e-4af0-9c23-762f418a05f7.svg",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "80de07ff-7946-4772-b787-ea9f096b5db7",
+    "text": "Después de completar el <label>0</label>, es decir, se venden todas las acciones o bonos, <label>1</label> cierra.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bf6ebccd-06a1-49eb-ac47-05957800eeb7",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7eb9c090-c7a4-4133-89d6-a421ca356754",
+        "text": "oferta pública inicial",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "83e52086-f761-483f-a4be-38261324d0c1",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8c081622-66f7-4eba-b4c5-5938303de2ec",
+    "text": "Los inversores generalmente pagan ___ por valores en el mercado primario en comparación con el mercado secundario.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3bdaff87-394b-4e73-9701-5ce58b56e2f1",
+        "text": "más",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "92f3852b-98a6-44be-baf9-03191a1ff98e",
+        "text": "nada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c17eab24-2ecc-4bc7-8791-b136cb2b715e",
+        "text": "igualmente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "025403e3-fb1e-4786-aa11-dfcb51be3723",
+        "text": "menos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c2e6ec74-5b57-4afc-a32d-9a8baf7f6481",
+    "text": "Una oferta pública inicial, o IPO, es un ejemplo de una seguridad emitida en un ___",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "386d608a-3ffe-43dd-bf30-f380b77a8625",
+        "text": "intercambio criptográfico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "83b75a4b-044a-4ca1-b9b2-c09bd43f918d",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8c413a93-16ff-407f-be2e-1c5ebb8aff7f",
+        "text": "minería",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "49eb2e3c-6a2e-4edf-ab42-ca04d69791f1",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "e5adf26e-30e6-45fe-9202-28d71313e082",
+    "text": "Los valores se venden por primera vez en el mercado <label>0</label> y se negocian en el mercado <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "097fa0e0-f3ff-4299-a32e-6bcb48fb51f3",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ec194b87-b7c2-4c1e-975d-cc3b2979f0ff",
+        "text": "primaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "97dd22ad-07b5-4d1c-84a2-88da8f48d588",
+        "text": "secundaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

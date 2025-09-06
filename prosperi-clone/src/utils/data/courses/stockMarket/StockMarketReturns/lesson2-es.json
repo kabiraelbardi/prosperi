@@ -1,0 +1,534 @@
+[
+  {
+    "id": "06406be1-2558-4b8d-b36b-740931889227",
+    "text": "La economía a menudo se ve afectada por <label>0</label> por el stock <label>1</label> accidentes.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f692a977-d0e9-4e83-b5dd-999444816654",
+        "text": "no",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3e8a1c7d-964b-4f86-85ad-0439ecdcb1b9",
+        "text": "comercio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "58142401-27bd-43cd-b7a8-61842dc81771",
+        "text": "levemente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1a697f0d-8e4e-45bf-98e6-5a56c032203d",
+        "text": "significativamente",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "668e533a-1868-49fd-a04c-2ad54a553063",
+        "text": "mercado",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1423877c-2443-4745-95ad-76205d55c6a8",
+    "text": "Una pérdida rápida porcentual de dos dígitos durante unos días en un índice de acciones, como el índice S&P 500 o DJIA es un signo común de un accidente del mercado de valores.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_1423877c-2443-4745-95ad-76205d55c6a8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6d03e75d-1664-48eb-a548-d9cd003368a0",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5610a535-35ad-4405-a6d6-c4bfa2c9bef4",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "58f96d92-87cf-4cfd-a008-adb6866eadbb",
+    "text": "Los famosos accidentes del mercado de valores incluyen los que durante la Gran Depresión de 1929, el lunes negro de 1987, el Dotcom Bubble Burn de 2001.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_58f96d92-87cf-4cfd-a008-adb6866eadbb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8d0f3b07-2bd9-4d13-b5e2-5ed28aa8dffa",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7d9cf3e8-4feb-4e0d-9156-3149e0a6415a",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "87dcec83-856e-4430-8955-e57935f95ba5",
+    "text": "Una pérdida rápida porcentual de dos dígitos durante unos días en un índice de acciones, como el índice <label>0</label> 500 o <label>1</label> es un signo común de un accidente del mercado de valores.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9da2b6c6-7ade-4c14-9f6c-ba4745b0082d",
+        "text": "Amazonas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ba5756f-2caf-4322-9621-3368bf158890",
+        "text": "S&P",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8291afe5-ed7c-4460-aebd-632555070b79",
+        "text": "DJIA",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a1773583-dce9-450f-835c-593f2ed3aad4",
+    "text": "Un accidente del mercado de valores es una caída rápida y a menudo imprevista en los precios de las acciones.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_a1773583-dce9-450f-835c-593f2ed3aad4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "569c84bb-e6ab-49c0-9987-5cf87f09fe51",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "70f2d183-8c55-4ba4-bb58-c11c0ef814fc",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a5136693-8d96-4f38-a43d-75fa19c9678f",
+    "text": "¿Cuál fue la razón del disminución del mercado de 2020?",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_a5136693-8d96-4f38-a43d-75fa19c9678f.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f4bd4103-460b-444c-b5df-51d0bb2fc231",
+        "text": "Pandemia de COVID-19",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ccc130c-8918-417f-a34c-55911d4ec533",
+        "text": "La muerte de la reina Isabel II",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "604009b7-7c98-412f-b898-69a10a7f6075",
+        "text": "Segunda Guerra Mundial",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a220b4ee-5e46-4011-8aea-40bdd46849bd",
+        "text": "Alunizaje",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a8ce4ee2-676b-4af2-a6fb-4988768e9fbc",
+    "text": "Una pérdida porcentual rápida de ___ durante unos días en un índice de acciones, como el índice S&P 500 o DJIA es un signo común de un accidente del mercado de valores.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5459ff82-52af-4bf3-b079-0b60b66054f1",
+        "text": "Un digito",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "32872cda-8384-4d65-84bd-1f44b6ee7778",
+        "text": "llena",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3abb8ba1-7f4d-4703-93fb-004ff46560ee",
+        "text": "doble digito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "c49f2460-0e81-4ddc-b284-2e57b0085087",
+    "text": "Un accidente del mercado de valores es un ___ rápido y a menudo imprevisto en los precios de las acciones.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "833691d0-dd33-4fdd-a2d9-d44c9b73e371",
+        "text": "gota",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_c49f2460-0e81-4ddc-b284-2e57b0085087_833691d0-dd33-4fdd-a2d9-d44c9b73e371.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4e9d0c83-d450-4c06-9bae-df30347defa3",
+        "text": "aumentar",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_c49f2460-0e81-4ddc-b284-2e57b0085087_4e9d0c83-d450-4c06-9bae-df30347defa3.svg",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ca5f6ab4-8bbb-4d2a-9ceb-1286806a6839",
+    "text": "¿Cuál podría ser la razón del accidente del mercado?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e7992b14-0adb-4356-b94e-27676a9406df",
+        "text": "crecimiento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "51c7f96a-e7c1-40b7-ab3f-7c15e0df05cd",
+        "text": "desarrollo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f3ebdea7-0163-4fc5-8fef-cf5ac377a407",
+        "text": "caída económica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "4dbe7ae9-e247-461c-8be0-46b6cac861ab",
+        "text": "elevar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dc9cefbd-08ff-45a5-8535-99ff0d781326",
+    "text": "Un accidente del mercado de valores puede ser el resultado de un evento importante de <label>0</label>, una recesión económica o el <label>1</label> de una burbuja especulativa.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7012393a-5edf-4655-a858-af3eb27d7ab2",
+        "text": "afortunada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "85808084-d70a-4030-8fb7-dc97a8a118b4",
+        "text": "catastrófica",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4ea60d87-5b8d-4b14-ac95-23568279692d",
+        "text": "explosión",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e12d695b-b620-40db-83de-a64cbf4a9cd1",
+    "text": "La Gran Depresión comenzó como resultado del accidente del mercado de 1929, que fue provocado por la venta en pánico y el declive económico.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_e12d695b-b620-40db-83de-a64cbf4a9cd1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3e4495c3-2139-4cf4-9de5-5ccb237fae47",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dea39334-ad39-4c9c-96d8-7ee9fd74fcd9",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ea72f602-f611-46f0-8258-890989ba76a4",
+    "text": "Palabras de combinación con imágenes",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac605e26-3c52-4ed6-a2e2-05094ba5883a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ea72f602-f611-46f0-8258-890989ba76a4_45ee60aa-b5f7-4c18-8388-3ac11d4bc6c2.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "45ee60aa-b5f7-4c18-8388-3ac11d4bc6c2",
+        "text": "Gran depresion",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "db0d0443-4e2e-49e5-83de-e11771e44643",
+        "text": "Lunes Negro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c2aa1e52-50a2-4899-970f-22f042e6b42d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ea72f602-f611-46f0-8258-890989ba76a4_db0d0443-4e2e-49e5-83de-e11771e44643.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "50d9f007-18b8-4677-a51d-35232d7e1222",
+        "text": "burbuja de dotcom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1bcc46b1-7822-4321-8360-d4dd19ee9376",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ea72f602-f611-46f0-8258-890989ba76a4_50d9f007-18b8-4677-a51d-35232d7e1222.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "1fb2177e-60fd-412c-b9df-a23bba742e56",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ea72f602-f611-46f0-8258-890989ba76a4_c42efe86-7121-41d0-92f3-e59c1d6215be.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "c42efe86-7121-41d0-92f3-e59c1d6215be",
+        "text": "Crisis 2008",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "31bff9c3-3055-444a-8215-81850d0bb47b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ea72f602-f611-46f0-8258-890989ba76a4_a2f64898-6fd1-4ce8-8eca-914dd7092197.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "a2f64898-6fd1-4ce8-8eca-914dd7092197",
+        "text": "COVID-19",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "ed211e94-d4fa-4852-904f-7a3b26b19a68",
+    "text": "¿Qué colapso del mercado ocurrió en 1929?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "90292dd1-dc4b-4937-9054-fe7b57143f74",
+        "text": "Segunda Guerra Mundial",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ed211e94-d4fa-4852-904f-7a3b26b19a68_90292dd1-dc4b-4937-9054-fe7b57143f74.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d83b244c-24cc-4b3c-b2e3-e6f129683769",
+        "text": "Gran depresion",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ed211e94-d4fa-4852-904f-7a3b26b19a68_d83b244c-24cc-4b3c-b2e3-e6f129683769.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "dd0dd7e4-f464-495e-b85f-420e5b95d1e6",
+        "text": "Pandemia de COVID-19",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ed211e94-d4fa-4852-904f-7a3b26b19a68_dd0dd7e4-f464-495e-b85f-420e5b95d1e6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b5639332-82ee-4c46-b8bf-c6cb016b8330",
+        "text": "Bubble Bubble Burble",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_9e625a15-7602-4378-932d-03e37e764032_ed211e94-d4fa-4852-904f-7a3b26b19a68_b5639332-82ee-4c46-b8bf-c6cb016b8330.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f6ce4ccc-315e-405b-9355-a649a8eea3ea",
+    "text": "El ___ a menudo se ve significativamente afectado por los accidentes del mercado de valores.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b528b9f7-cb53-4434-a83a-10b289bb51a1",
+        "text": "geografía",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "611713fc-4639-4124-b492-14a66ac9a6d9",
+        "text": "política",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e823bc92-9385-424d-9a8a-6cc67ee68ebf",
+        "text": "clima",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "89ca16ce-0d63-404c-a156-2ac58babc2dc",
+        "text": "economía",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,314 @@
+[
+  {
+    "id": "38b2101b-4a28-4907-92b8-093be68d8dd4",
+    "text": "Bedrijven kunnen geld inzamelen door aandelen aan het publiek te verkopen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_38b2101b-4a28-4907-92b8-093be68d8dd4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b44dc1d5-e3c3-42f1-9053-176ebd78f627",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "190c8218-497d-4ed7-b3a8-755294af7598",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f05589d-1636-41ae-8a67-120ce932df3e",
+    "text": "U bent een aandeelhouder als u aandelen bezit.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f05589d-1636-41ae-8a67-120ce932df3e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1bd4ac1-c2f5-4d83-99f4-89eb602b9bf0",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a38bb569-7290-429e-9b65-1c60cd21fcb1",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f0aa7c9-46ce-4188-8bbd-d616126d024d",
+    "text": "Een aandeel is een eenheid van eigendom in een bedrijf.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f0aa7c9-46ce-4188-8bbd-d616126d024d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21652f1d-1731-4ca5-8cea-27357133ebbe",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ecb0801-3ce7-40ae-be66-78dd87fdc481",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4398db1b-a887-46da-84c2-b64e465c8445",
+    "text": "Een eenheid van eigendom in een bedrijf wordt genoemd:",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_4398db1b-a887-46da-84c2-b64e465c8445.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a959eca5-d966-43a6-8b37-b5ddc2fa9e82",
+        "text": "Contant geld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "057ff83e-02fa-4ebe-90d1-7bbb0cb9728c",
+        "text": "Schuld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "31579ba1-c66a-4927-ad49-2bc16a9403eb",
+        "text": "Voorraad",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3dcc748f-152c-4977-9c11-77bce30ff351",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6ef3e5fb-d8d7-4087-a1c6-7dfa8365495b",
+    "text": "Een deel van de winst die onder de aandeelhouders wordt verspreid in verhouding tot hun aandeel in het bedrijf is:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "18e0db1f-694b-4fa4-856e-7433976e7fbb",
+        "text": "Geschenk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3343c8e8-0581-492e-a2df-c10f9e7ccd72",
+        "text": "Dividenden",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7c590936-6340-4b3b-8014-93a57953e924",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "efbb1542-f3c2-47bd-a8b5-5a4cc8562bc0",
+        "text": "Salaris",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "bf797848-8177-4e01-a03a-d62541c2709e",
+    "text": "Dividenden maken deel uit van de winst die onder aandeelhouders wordt verdeeld in verhouding tot hun aandeel in de onderneming.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_bf797848-8177-4e01-a03a-d62541c2709e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dbfb8f0d-ee95-4d4c-9575-5a10d4ffedfa",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bae0abf9-d84b-4273-ba6f-712554bcaa4e",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4398db1b-a887-46da-84c2-b64e465c8445",
+    "text": "Een eenheid van eigendom in een bedrijf wordt genoemd:",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_4398db1b-a887-46da-84c2-b64e465c8445.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a959eca5-d966-43a6-8b37-b5ddc2fa9e82",
+        "text": "Contant geld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "057ff83e-02fa-4ebe-90d1-7bbb0cb9728c",
+        "text": "Schuld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "31579ba1-c66a-4927-ad49-2bc16a9403eb",
+        "text": "Voorraad",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3dcc748f-152c-4977-9c11-77bce30ff351",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "38b2101b-4a28-4907-92b8-093be68d8dd4",
+    "text": "Bedrijven kunnen geld inzamelen door aandelen aan het publiek te verkopen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_38b2101b-4a28-4907-92b8-093be68d8dd4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b44dc1d5-e3c3-42f1-9053-176ebd78f627",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "190c8218-497d-4ed7-b3a8-755294af7598",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f05589d-1636-41ae-8a67-120ce932df3e",
+    "text": "U bent een aandeelhouder als u aandelen bezit.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f05589d-1636-41ae-8a67-120ce932df3e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1bd4ac1-c2f5-4d83-99f4-89eb602b9bf0",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a38bb569-7290-429e-9b65-1c60cd21fcb1",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f0aa7c9-46ce-4188-8bbd-d616126d024d",
+    "text": "Een aandeel is een eenheid van eigendom in een bedrijf.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f0aa7c9-46ce-4188-8bbd-d616126d024d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21652f1d-1731-4ca5-8cea-27357133ebbe",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ecb0801-3ce7-40ae-be66-78dd87fdc481",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

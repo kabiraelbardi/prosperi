@@ -1,0 +1,673 @@
+[
+  {
+    "id": "03aa255f-c507-46c8-998e-26572e1b562f",
+    "text": "Ein Unternehmen kann <label>0</label> ausstellen, wenn es zusätzliche Mittel benötigt, um zu erweitern.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80a8b408-678e-49dc-8cb5-a2177a2adb0a",
+        "text": "Dividenden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0205f64f-c5f6-4d39-a470-edacabe2ac9a",
+        "text": "Kasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "adf97a33-459d-4576-8ce1-1c02f2498747",
+        "text": "Finanzbericht",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1dff36b4-8add-48e3-8c85-d63b06fdcd08",
+        "text": "Aktien",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "04de7a6d-273f-44e3-ac4f-946b90b40b84",
+    "text": "Unternehmen können Geld sammeln, indem sie Aktien an die Öffentlichkeit verkaufen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_04de7a6d-273f-44e3-ac4f-946b90b40b84.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fc7ec8b6-132d-44ba-91fa-14602a923e34",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "24ffaf4c-1e26-448c-adec-4d13737618b5",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2c838869-ea35-4dc1-a0cf-ba4741ce5cae",
+    "text": "Passen Sie Wörter mit Bildern an",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "71fd4afc-934f-4261-b343-be7258a1c32a",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d732e2c7-ef8c-4318-8b09-330ba5b2e615",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_2c838869-ea35-4dc1-a0cf-ba4741ce5cae_71fd4afc-934f-4261-b343-be7258a1c32a.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "51808129-056c-4539-a292-6c75578224a2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_2c838869-ea35-4dc1-a0cf-ba4741ce5cae_57cb73c4-b005-44c8-b6f5-91270a5b1f42.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "57cb73c4-b005-44c8-b6f5-91270a5b1f42",
+        "text": "Kasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3516d560-b036-4b16-a58c-00e0d8d48076",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_2c838869-ea35-4dc1-a0cf-ba4741ce5cae_3785bb82-d5c9-4be8-a5f6-b7d262d65984.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3785bb82-d5c9-4be8-a5f6-b7d262d65984",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4879dfdb-a66d-403c-91df-9c753962a814",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_2c838869-ea35-4dc1-a0cf-ba4741ce5cae_378af4d0-f223-4558-a420-77dd076f571c.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "378af4d0-f223-4558-a420-77dd076f571c",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "82eae76f-f6bc-4270-9d4a-8ccdc4c1c02e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_2c838869-ea35-4dc1-a0cf-ba4741ce5cae_8ea89127-7d1e-4608-a5f8-edc3eb3911f5.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "8ea89127-7d1e-4608-a5f8-edc3eb3911f5",
+        "text": "Öl",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "31dcd510-eaf6-49a7-aaa3-3aa9309b44fa",
+    "text": "Unternehmen können <label>0</label> sammeln, indem sie <label>1</label> an die <label>2</label> verkaufen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d3160414-bb97-4658-997e-e618a36873ec",
+        "text": "Eigentum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ac012ba-26cb-4fb0-bfe0-0210db5c3d39",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ce6fc330-ac0f-41f9-a166-3892f3d3b528",
+        "text": "Geld",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "480c9d96-991e-40b0-88cc-f3d976460e39",
+        "text": "Anteile",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "605c9226-592d-4f1c-b7e6-c446a092ef49",
+        "text": "öffentlich",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "5b0d350a-b792-4457-a8da-d17ae7f66bff",
+    "text": "Ein Eigentum an einem Unternehmen ist <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "862452a2-4be8-4171-b2be-5f5b6d1ba68c",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fcd1dcd9-2a7e-4a65-b240-102deedab233",
+        "text": "Eigentum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7232f697-5f55-4f2e-b87f-ba6613833634",
+        "text": "Eigentum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f469d781-fb96-46d6-9168-9f9d9a337302",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c7d5443e-86b6-45cc-b55a-099bd58966f0",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5dd64eb7-0604-403d-a34e-9c8b7792f11a",
+    "text": "Passen Sie Wörter mit Bildern an",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "99ac599b-5839-4fcc-8af4-49f14b0ce86f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_5dd64eb7-0604-403d-a34e-9c8b7792f11a_0f158f2d-4b57-4c61-a781-79831c078984.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0f158f2d-4b57-4c61-a781-79831c078984",
+        "text": "Gold",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "66bdeb48-f73c-4f8f-99e9-63d000163fad",
+        "text": "Kasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4f39a8ab-3201-4382-b8dc-51df9b3ebe96",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_5dd64eb7-0604-403d-a34e-9c8b7792f11a_66bdeb48-f73c-4f8f-99e9-63d000163fad.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "eddb84c2-bdd5-4b92-8f8c-17585bf6aab6",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7e25f1a4-946e-41bb-921f-ae1dd7f582bc",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_5dd64eb7-0604-403d-a34e-9c8b7792f11a_eddb84c2-bdd5-4b92-8f8c-17585bf6aab6.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ae03167e-2e8e-48a1-8674-f16606f7683f",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "63b1d987-2261-4b34-bed6-df132e8ebc51",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_5dd64eb7-0604-403d-a34e-9c8b7792f11a_ae03167e-2e8e-48a1-8674-f16606f7683f.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "ad2a3cc0-bf38-41ec-9255-eec8318a2e72",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_5dd64eb7-0604-403d-a34e-9c8b7792f11a_df41a21e-8835-4c14-9427-75b65e687ba4.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "df41a21e-8835-4c14-9427-75b65e687ba4",
+        "text": "Weizen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "696d06f9-7a58-4a08-bdfa-e5c18b15595f",
+    "text": "Wenn Sie eine Aktie besitzen, macht Sie ein Aktionär",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_696d06f9-7a58-4a08-bdfa-e5c18b15595f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "60cfa199-0d82-4e26-9803-4147721626b4",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f47ae0e7-d8d3-4ccc-b630-6257988567e9",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "736fbe8b-54dd-431e-b1bb-5cfc2999cfbc",
+    "text": "Wenn Sie eine Aktie besitzen, macht Sie ein <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "412bd2fa-fd3d-4ecc-92b0-9eefd52c6c80",
+        "text": "Managerin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "729932e6-1fca-421a-932a-af9a53793434",
+        "text": "Mitarbeiterin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2b53f08a-6be5-4fb2-b129-77d2143b9668",
+        "text": "VORSITZENDE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "29371ad3-0506-4bb8-b310-315b8f2cd033",
+        "text": "Aktionärin",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "76037a0e-f583-488d-b6f7-fbd63b544844",
+    "text": "Wenn Sie ein <label>0</label> besitzen, macht Sie ein Aktionär.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9332b9be-c6dd-4a16-bf55-cbfbad36cc60",
+        "text": "Öl",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1c12639b-0b51-42f8-88bc-83068197c933",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3528f45b-ce67-49ed-8c0c-373b271672b7",
+        "text": "Auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6bf33f22-7c3f-4b74-b6af-514f41765924",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b00a8bee-0256-4a5f-aeb9-461ab16c733e",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7f051790-4888-4037-af47-fd09ee38b956",
+    "text": "Wenn ein Unternehmen expandieren möchte und zusätzliches Geld benötigt, kann es <label>0</label> ausstellen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c9b354da-c297-4041-8880-7fca15e95693",
+        "text": "Kasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a21b154b-a350-49ec-966f-b7334f347e66",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f3984dcd-57a4-4f87-bdb3-d0e1317fd21b",
+        "text": "Finanzbericht",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc338eef-e7af-45fe-b4f5-d17053d3571a",
+        "text": "Aktien",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a28dd86b-142a-48e7-a46f-533063a215ab",
+    "text": "Wählen Sie eine Aktie/einen Anteil einer Aktiengesellschaft aus",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0638ce35-17b8-41a0-9c6a-65345d592de8",
+        "text": "Krypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_0638ce35-17b8-41a0-9c6a-65345d592de8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fd743121-3568-40dd-98d4-18a5f861e687",
+        "text": "Gold",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_fd743121-3568-40dd-98d4-18a5f861e687.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "68348b9a-0d74-4fe4-9592-c76814d2b621",
+        "text": "Visa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_68348b9a-0d74-4fe4-9592-c76814d2b621.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d19f0df2-9b59-4032-a1c8-ece6d26e3a67",
+        "text": "Kasse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_a28dd86b-142a-48e7-a46f-533063a215ab_d19f0df2-9b59-4032-a1c8-ece6d26e3a67.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "bf11a939-fd39-4bd1-b683-b8bdc36a1976",
+    "text": "Kryptowährung ist ein Eigentum an einem Unternehmen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_bf11a939-fd39-4bd1-b683-b8bdc36a1976.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c0f144f3-2f16-4a12-83fc-978dee3da771",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5f9d6fd4-9fb7-48eb-b93e-428bc3c8edc4",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d349bdf4-b664-4977-8382-01cac25ff358",
+    "text": "Eine Aktie ist eine Eigentumseinheit in einem Unternehmen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_b9e19d38-8286-4f13-a681-6e79be86ed54_d349bdf4-b664-4977-8382-01cac25ff358.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eebd4cca-e311-4a02-a0bf-f1f8b9f56cba",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fd167143-56d3-4c54-b1ba-8d348854cf8d",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ecfdc513-8503-480d-847e-f02e2662e34f",
+    "text": "Ein Stück <label>0</label> in einer Firma ist <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "934b69b0-01de-4810-a24c-b16346f4c896",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6e22c348-87cd-4212-8a2e-892d9dc5e7fd",
+        "text": "Eigentum",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a8532da3-82b5-4880-9389-cd1658225ffe",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6f57465c-143c-4668-b3ab-c01fc49008c4",
+        "text": "Eigentum",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "21fc7c84-ec7c-4e7d-87b1-2e60a19ffba7",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fca697cb-96f9-4f13-bc9b-5088a51b9c17",
+    "text": "Eine Eigentumseinheit in einem Unternehmen heißt:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb106082-a512-48a3-9eb0-f1c2ea633f86",
+        "text": "Krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bca43487-9e99-4b6c-9d87-0091aab8d176",
+        "text": "Kasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "41add300-62ac-49ce-92f3-bad0c8e0d71a",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "80b99792-24ed-4954-8147-00cfda03eeb6",
+        "text": "Gold",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

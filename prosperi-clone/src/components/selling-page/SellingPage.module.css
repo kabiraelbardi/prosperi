@@ -1,0 +1,26 @@
+@keyframes btn-animation {
+    100% {
+        box-shadow: transparent 0px 0px 0px 12px;
+    }
+}
+
+.btnAnimate {
+    animation: 2s ease 0s infinite normal none running btn-animation;
+    box-shadow: #2F4858 0px 0px 0px 0px;
+}
+
+@keyframes barthree-foreground {
+    0% {
+        width: 0px;
+    }
+    50% {
+        width: 27%;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+.barAnimate {
+    animation: 1.5s linear 0.5s 1 normal forwards running barthree-foreground
+}

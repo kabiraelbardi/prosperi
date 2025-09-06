@@ -1,0 +1,667 @@
+[
+  {
+    "id": "4a4e06b9-4e4d-44e2-b7ff-e4febe62a878",
+    "text": "تطابق الصور مع الكلمات",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9f23e568-0ab5-4f78-b06f-02e68671f71f",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f132eeac-6b35-4e73-9128-e8285902d279",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4a4e06b9-4e4d-44e2-b7ff-e4febe62a878_9f23e568-0ab5-4f78-b06f-02e68671f71f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c62095fc-b76f-43a1-a324-ca810d3bdc1a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4a4e06b9-4e4d-44e2-b7ff-e4febe62a878_95ac56d6-991f-44cc-a668-93292af44fa3.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "95ac56d6-991f-44cc-a668-93292af44fa3",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cba8028c-141f-4c4e-b00a-5bb856aa57cd",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b7cbcc99-e6da-4ca4-b9c7-4a18b94b232d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4a4e06b9-4e4d-44e2-b7ff-e4febe62a878_cba8028c-141f-4c4e-b00a-5bb856aa57cd.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f40dcf14-de1b-4fa1-a21f-ebb36ae1efcf",
+        "text": "حصة الأسهم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "ee245e5e-8049-429e-a5f2-a261ec561f8c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4a4e06b9-4e4d-44e2-b7ff-e4febe62a878_f40dcf14-de1b-4fa1-a21f-ebb36ae1efcf.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "3c56365a-807f-41a8-853d-f2d2aedfc5f5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4a4e06b9-4e4d-44e2-b7ff-e4febe62a878_fa19b927-96e3-4fe7-8bb8-2381c24f25fe.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "fa19b927-96e3-4fe7-8bb8-2381c24f25fe",
+        "text": "قمح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "4a9dd3ad-47fb-46e3-be8d-3652be235713",
+    "text": "يحق للمساهمين العاديين <label>0</label> على سياسات الشركة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3aa04e3d-9d58-4632-ab68-b06e7392b376",
+        "text": "يقيد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4ccb3511-f2c5-4ba2-af6a-83769161f856",
+        "text": "يطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "59235fc8-a225-4f2c-9f52-66ad468b0810",
+        "text": "يتغير",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7f28f4c5-d6db-423f-948d-345898fa80e8",
+        "text": "تصويت",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4ff75b4c-288e-492f-904f-cbdca9c44491",
+    "text": "يحق للمساهمين العاديين التصويت على سياسات الشركة",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_4ff75b4c-288e-492f-904f-cbdca9c44491.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5ea7c652-b16e-411c-b598-1ca27930295a",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d49819f4-f8ca-4e0f-b0bd-a8141e43b48b",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5cb260ff-6e19-424b-8bee-0d639b77382f",
+    "text": "وتسمى الأسهم <label>0</label> أيضا أسهم <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fd3008dd-52ce-4bb0-a147-c437674af0db",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "901f068e-c77f-4fdc-8d8b-c5bd9c2409de",
+        "text": "قيمة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0bd2ca3b-1881-4c25-b3ba-f60e237b5f2c",
+        "text": "يفضل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "33097299-d6ab-4be9-afd4-5fc4905a3042",
+        "text": "شائع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a05e4265-8bd2-44d2-b347-ce7602d14a43",
+        "text": "عادي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6c26791c-2bba-4a89-88d7-90241203ff40",
+    "text": "... الأسهم هو أكثر أنواع الأسهم المتاحة على نطاق واسع.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "12961a68-f955-44b3-ad39-a17ab515ea5e",
+        "text": "يفضل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2e13dc2e-1028-44f1-bdef-15b34362be7c",
+        "text": "بسيط",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "13592cdd-9de9-42df-b04e-9beac44b0199",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c4bc75ad-03a4-46f1-8518-bbf3cfdaf88a",
+        "text": "شائع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "875fe2ba-45b7-4299-a627-e6c285d2e281",
+    "text": "الأسهم العادية هي أكثر أنواع الأسهم المتاحة على نطاق واسع.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_875fe2ba-45b7-4299-a627-e6c285d2e281.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1cce36d5-901e-4dfa-9466-6fb0840058a2",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1f0d6c23-2b5e-4de0-87a5-d78a09f8eefb",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9fa1fcab-4d95-4daf-8207-bb2a5af97fc8",
+    "text": "وتسمى الأسهم <label>0</label> أيضا الأسهم العادية.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3e12c17b-6b33-4d7e-a462-b9165336d5ed",
+        "text": "يفضل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "308e9175-d944-479d-a0e3-0c84f72ce0ef",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9d8d0986-407a-44a6-95cb-7442603fea8a",
+        "text": "بسيط",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "981ae7d1-e842-4d22-b905-cd320049ceac",
+        "text": "شائع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c4ae21df-9178-4ccc-b466-14b36bf6cc39",
+    "text": "يحق للمساهمين العاديين ... على سياسات الشركة",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5da6801c-3d05-4158-b4c6-9610fd3c675d",
+        "text": "يتغير",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f7b02bf5-2810-43a3-b271-df3b6138ec20",
+        "text": "يطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bd4ae1a3-acd7-4e5a-b591-f96ac8216240",
+        "text": "يقيد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "01ad903f-a84d-4cb0-af47-3945683d5514",
+        "text": "تصويت",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "cb6a778a-e09f-4990-b644-91a7ecc43f59",
+    "text": "الأسهم العادية هي أكثر أنواع الأسهم <label>0</label> على نطاق واسع.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "99f44a5f-f309-4764-a079-b9fb82a3d367",
+        "text": "مقيد",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9fe4f5c9-1d76-486e-bac0-34d06b36143f",
+        "text": "محدود",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4d94d32c-3738-4869-a09b-146609d7a69a",
+        "text": "خاضع للسيطرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d06c9d7c-4f9b-4dd9-91c0-b8af41dc486d",
+        "text": "متاح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d89706fd-712d-4527-9bb5-7e8c3843c9d1",
+    "text": "وتسمى الأسهم العادية أيضا الأسهم العادية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_d89706fd-712d-4527-9bb5-7e8c3843c9d1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3455f63b-28a2-4b44-898f-bd4377fccf55",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5758d3d7-d637-4f90-ae2d-cdf76783cc3e",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e3690302-2876-4805-9f2d-c9b779f1cc44",
+    "text": "<label>0</label> سهم هو أكثر أنواع الأسهم المتاحة على نطاق واسع.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "10abaaa6-820d-4f87-8647-6315dbc6a48b",
+        "text": "بسيط",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0ccd86b6-2f6b-421f-9dac-88ac74e1005c",
+        "text": "يفضل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c1d7583f-9106-48dc-9389-66a682b996df",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b66b9eca-ee18-4d1b-9db7-08f03e27bc80",
+        "text": "شائع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e478eb72-0b7b-4c49-9775-24b890e48f0a",
+    "text": "تطابق الصور مع الكلمات",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "33b3bc1e-d711-487b-9f98-0713faef6eaf",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "edc4cb5e-ffe3-4f81-a925-fd9f4e8cbb3f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_e478eb72-0b7b-4c49-9775-24b890e48f0a_33b3bc1e-d711-487b-9f98-0713faef6eaf.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "80c729f2-4f6f-422d-a59d-bfede0ab692e",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bfb90aae-f6d2-48b4-bd79-049a072d464c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_e478eb72-0b7b-4c49-9775-24b890e48f0a_80c729f2-4f6f-422d-a59d-bfede0ab692e.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "906f1bdd-e641-4279-8a3a-5b0524bec068",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_e478eb72-0b7b-4c49-9775-24b890e48f0a_449f3ba8-1d6b-4276-bc76-06b9c259ab33.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "449f3ba8-1d6b-4276-bc76-06b9c259ab33",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a26d5955-6e78-4964-9fbb-038cef955832",
+        "text": "حصة الأسهم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "86744062-8981-4973-8586-da52220a87fa",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_e478eb72-0b7b-4c49-9775-24b890e48f0a_a26d5955-6e78-4964-9fbb-038cef955832.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "23cbcfca-68d8-48ae-a737-2d36b7ae5a70",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_e478eb72-0b7b-4c49-9775-24b890e48f0a_524c6816-7639-452b-8d6c-819979825b96.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "524c6816-7639-452b-8d6c-819979825b96",
+        "text": "قمح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "f91a4f68-77c8-42bd-8487-3cc70faf2999",
+    "text": "تطابق الصور مع الكلمات",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc281705-7e60-4960-a87e-5c6c31971e51",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "79f25359-5f4e-428f-907e-a7df857999a2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_f91a4f68-77c8-42bd-8487-3cc70faf2999_bc281705-7e60-4960-a87e-5c6c31971e51.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b71cbe47-32cd-4e11-93ee-4b9b262cc440",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_f91a4f68-77c8-42bd-8487-3cc70faf2999_3a46c166-c261-4b30-b676-77e70d72f5da.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "3a46c166-c261-4b30-b676-77e70d72f5da",
+        "text": "زيت",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7e0c4da8-e325-458b-997b-f0440260866c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_f91a4f68-77c8-42bd-8487-3cc70faf2999_e7d9438d-d57f-4971-aa84-21bf4df53cc8.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "e7d9438d-d57f-4971-aa84-21bf4df53cc8",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9edf08a2-2add-465a-9d89-d3dd3578f4d4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_f91a4f68-77c8-42bd-8487-3cc70faf2999_f7806cbd-71ed-4f9a-8d2d-e37e4b166c43.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f7806cbd-71ed-4f9a-8d2d-e37e4b166c43",
+        "text": "حصة الأسهم",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "6228ebb3-f090-46b8-8650-57146f7e33c5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_bfa60063-4cbf-4f4b-a68d-b8e190be6737_f91a4f68-77c8-42bd-8487-3cc70faf2999_b397e0f2-8819-48a8-8aa6-fc7554a73e82.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "b397e0f2-8819-48a8-8aa6-fc7554a73e82",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "fe343ad4-7b27-48ba-9b35-5bfacca846d0",
+    "text": "وتسمى الأسهم العادية أيضا أسهم <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2e07cf76-3e87-43af-9bf5-00151ce7055c",
+        "text": "قيمة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ca77482d-98fc-48b0-928f-6921509f103e",
+        "text": "يفضل",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4ef5acb3-df2a-4582-8e6f-9286e8478a86",
+        "text": "نمو",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "db639fcb-e0fa-4ffb-b9a7-163c43c246f0",
+        "text": "عادي",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

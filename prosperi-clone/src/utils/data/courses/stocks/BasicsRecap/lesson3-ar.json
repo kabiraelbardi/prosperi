@@ -1,0 +1,589 @@
+[
+  {
+    "id": "1a2f096a-20dc-4d01-85f6-85d0df9095ba",
+    "text": "عندما ترغب شركة تجارية في التوسع وتتطلب أموالًا إضافية ، يمكن أن تصدر <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "644675f9-2a0a-41ec-b9e1-c25ccd976ad5",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3c401c22-b865-435d-93be-3cb6439bb5bf",
+        "text": "تقرير مالي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1c54654a-03c2-4d6f-9006-a00cb1f66f15",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "58edd4b3-ca5a-4c2c-b880-72710df85ec8",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "38b2101b-4a28-4907-92b8-093be68d8dd4",
+    "text": "يمكن للشركات جمع الأموال عن طريق بيع الأسهم للجمهور.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_38b2101b-4a28-4907-92b8-093be68d8dd4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b44dc1d5-e3c3-42f1-9053-176ebd78f627",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "190c8218-497d-4ed7-b3a8-755294af7598",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3b6ab2b8-7f80-409f-80bf-beeb48207c9d",
+    "text": "قطعة من <label>0</label> في الشركة هي <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "458f9ad0-bca3-44cc-ac55-6db3d76884c9",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ad22bf5-db85-4aa4-b458-b7f974bcc081",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7a44d57d-ac2d-4b86-bef4-357c5bae50bf",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d7d6446f-7ede-40d2-ac51-b6a0e8a8071b",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0b3a639f-bc0b-4aa2-97a5-7d050fc765ca",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3c811c65-5f2f-4091-bcc8-2f9d358b7d2f",
+    "text": "أنت مساهم إذا كنت تملك <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1d1f7cbf-b8f5-4375-bee3-17d0b0bae6b8",
+        "text": "سيارة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "975a9315-9d68-4646-9add-c41b247f73ba",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "47e9d67c-274a-4fd6-a3b5-c5b7303fe406",
+        "text": "قمح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9aee29be-8faf-4f04-bf01-c0aab29e41fc",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5eb3aed2-05d0-43c4-bb9d-12bafeb30827",
+        "text": "تشارك",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3f05589d-1636-41ae-8a67-120ce932df3e",
+    "text": "أنت مساهم إذا كنت تملك الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f05589d-1636-41ae-8a67-120ce932df3e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1bd4ac1-c2f5-4d83-99f4-89eb602b9bf0",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a38bb569-7290-429e-9b65-1c60cd21fcb1",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f0aa7c9-46ce-4188-8bbd-d616126d024d",
+    "text": "الأسهم هي وحدة الملكية في الشركة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_3f0aa7c9-46ce-4188-8bbd-d616126d024d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21652f1d-1731-4ca5-8cea-27357133ebbe",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2ecb0801-3ce7-40ae-be66-78dd87fdc481",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4398db1b-a887-46da-84c2-b64e465c8445",
+    "text": "تسمى وحدة الملكية في الشركة:",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_4398db1b-a887-46da-84c2-b64e465c8445.svg",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a959eca5-d966-43a6-8b37-b5ddc2fa9e82",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "057ff83e-02fa-4ebe-90d1-7bbb0cb9728c",
+        "text": "دَين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "31579ba1-c66a-4927-ad49-2bc16a9403eb",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3dcc748f-152c-4977-9c11-77bce30ff351",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6ef3e5fb-d8d7-4087-a1c6-7dfa8365495b",
+    "text": "جزء من الربح الموزع بين المساهمين بما يتناسب مع حصتهم في الشركة هو:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "18e0db1f-694b-4fa4-856e-7433976e7fbb",
+        "text": "هدية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3343c8e8-0581-492e-a2df-c10f9e7ccd72",
+        "text": "أرباح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7c590936-6340-4b3b-8014-93a57953e924",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "efbb1542-f3c2-47bd-a8b5-5a4cc8562bc0",
+        "text": "مرتب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "92bf7e34-1e6f-4e51-9b96-b3aac1dca881",
+    "text": "<label>0</label> هي جزء من الربح الموزع بين المساهمين بما يتناسب مع حصتهم في الشركة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "567c16b2-aa41-4f2d-b93d-24e84b0a59e3",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "13ba5c4b-8365-4ce4-8e1a-57aa9b161743",
+        "text": "مرتب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd6ef11f-f80b-4a0d-8a4d-201260737267",
+        "text": "هدية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fc35f4b7-0191-48eb-b06f-b9b830b19295",
+        "text": "أرباح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9c5f39a1-00dc-4b99-a6b8-464cc37bdddf",
+    "text": "يمكن للشركة إصدار <label>0</label> إذا كانت بحاجة إلى تمويل إضافي للتوسع.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bbb4d0dc-2a34-4c79-9ef6-9567a15862fa",
+        "text": "أرباح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d5ba7160-4ba7-4a0b-b3e2-137a467a69c3",
+        "text": "تقرير مالي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "696b6bb8-fc3b-4cc0-a5f4-3ba29188f429",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "03461acc-f1b5-4169-a262-d22fb8f38e47",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "b56a8cf9-685b-4e58-ad37-621d6da28885",
+    "text": "أنت <label>0</label> إذا كنت تملك الأسهم.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c6799f3a-9d35-41c4-84a8-e374b100dd70",
+        "text": "موظف",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "518ca217-d9fb-48a3-93fc-692f895ffbeb",
+        "text": "مدير",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "25bb11e7-287d-4819-97d7-9d607db58a40",
+        "text": "المدير التنفيذي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "12d20a75-b694-4c9c-a331-048d1c30d4a5",
+        "text": "شريك",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bf797848-8177-4e01-a03a-d62541c2709e",
+    "text": "توزيعات الأرباح هي جزء من الربح الموزعة بين المساهمين بما يتناسب مع حصتها في الشركة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_4bd1abf6-e0b6-4763-8c78-f72c4f387ef1_bf797848-8177-4e01-a03a-d62541c2709e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dbfb8f0d-ee95-4d4c-9575-5a10d4ffedfa",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bae0abf9-d84b-4273-ba6f-712554bcaa4e",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c0b48c8a-5969-4d2e-b2db-58042473811f",
+    "text": "يمكن للشركات رفع <label>0</label> عن طريق بيع <label>1</label> إلى <label>2</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "33d41dce-fb0d-47b6-a21d-56fbd5cd59b4",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "45c9d95a-a953-4d87-af70-f67e4a6275d0",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a3d08dbf-f0fe-411c-947a-fb476ab393b4",
+        "text": "مال",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d8082e40-0209-450a-a46d-8420f32817bb",
+        "text": "تشارك",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9aa92734-3f22-473c-9349-f85df1a9afe0",
+        "text": "عام",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "c18d35f1-f7b5-4c0f-a758-d6c112f6db35",
+    "text": "جزء من الملكية في الشركة هو <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c22ed78f-70da-4131-96ad-04e5fbc1bae8",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "466c710a-1cb1-4fa6-b1fa-5c74e993d284",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d1809303-599a-4644-a8b2-b263bb5bf004",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "be70bdc8-8740-4210-878a-b0005e159fd3",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "98b0e7b6-c6a0-4391-8d99-99dd079add26",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f54e7b17-835f-484b-b714-1624a5d54691",
+    "text": "توزيعات الأرباح هي جزء من الربح الموزع بين <label>0</label> بما يتناسب مع حصتها في الشركة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4afda2bc-a7fb-42c6-a822-082521237eee",
+        "text": "أصدقاء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "60b9e271-ebe3-48d4-ba14-5a37731e6d6d",
+        "text": "الغرباء",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3eb1ffd1-c5b2-43b7-8f0b-1fe8319dd70f",
+        "text": "عائلة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e02583a8-aa77-4cb0-857d-66ee18f80050",
+        "text": "المساهمين",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

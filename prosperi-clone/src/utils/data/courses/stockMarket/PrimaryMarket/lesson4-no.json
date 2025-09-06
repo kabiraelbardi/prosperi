@@ -1,0 +1,555 @@
+[
+  {
+    "id": "131e9fc9-9d93-480b-812c-07f2f462c88c",
+    "text": "Etter at <label>0</label> er fullført - det vil si at alle aksjer eller obligasjoner er solgt - som <label>1</label> stenger.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a3520477-4883-4aa3-8087-b0d829497d06",
+        "text": "Sekundærmarked",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ceee2e63-9e91-45ca-8e8e-0af52ab1de42",
+        "text": "børsnotering",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "cdf85368-0fec-4b70-99a8-7e604b0676c5",
+        "text": "Primærmarkedet",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1d8565fa-fcef-440d-b45a-21bd83bbfad8",
+    "text": "Verdipapirer selges for første gang på <label>0</label> -markedet og handles på <label>1</label> -markedet.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "66bff8f0-9f22-4224-ac62-d0be87ba0112",
+        "text": "krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f8c9ecbb-7fdb-44b5-b03c-8a361c930150",
+        "text": "hoved",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1a63653e-5e64-4d70-a085-cb2920ee86ee",
+        "text": "sekundær",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "538a312b-20ba-44fc-be58-bd9f933e1ab8",
+    "text": "Foretrukket tildeling er når aksjer tilbys en bestemt gruppe til en spesiell pris.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_538a312b-20ba-44fc-be58-bd9f933e1ab8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ab7d6718-16f0-4dfc-a275-1822d21ea873",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b0f6d373-f76c-4ca4-b5e9-535a2b01e115",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "624d707f-48ea-4b4f-96f0-5376786e6b59",
+    "text": "Foretrukket tildeling er når <label>0</label> tilbys en bestemt gruppe til en spesiell pris.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "41b0d3f0-7faa-411f-8de1-832626c08f32",
+        "text": "pris",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4d640a39-8422-4ee1-963c-bd34007e0e33",
+        "text": "cryptocurrency",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8839c48d-826b-476a-88e3-df0f2c71fb7f",
+        "text": "aksjer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "78673052-f3ed-4399-9271-1e4fcdccdec2",
+    "text": "Offentlige selskaper må inngi uttalelser til SEC og andre byråer.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_78673052-f3ed-4399-9271-1e4fcdccdec2.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e6f05e69-4d57-49fd-b610-6b5f2d16ab7f",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3b89d8c9-f8bf-42cf-9592-aed8709d032b",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a21b7795-ae36-4811-8475-269728c402d2",
+    "text": "Rettighetsutgaven er et tilbud til selskapets nåværende aksjonærer om å kjøpe flere nye aksjer ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c970a304-d916-4172-b02c-48c644d02dc1",
+        "text": "dyrere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "70e9e97e-9397-4d90-bb0b-59153af95ac7",
+        "text": "til full pris",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "57ff5128-7001-409a-80b0-d06c8e22e8d5",
+        "text": "med rabatt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c671aa1b-03ed-4850-a102-40422120e8f5",
+        "text": "gratis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b34da8e3-e2a8-4fc8-b36c-2224e0c54555",
+    "text": "Rettighetsutgaven er et tilbud til selskapets nåværende aksjonærer om å kjøpe ytterligere nye aksjer med rabatt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_b34da8e3-e2a8-4fc8-b36c-2224e0c54555.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a690ea67-b932-4cb2-8c5f-44417ccc2326",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4d8ce9c2-48b7-414f-914a-104ffb1828db",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c3fa4e21-d778-4384-860c-156a0a0d6d51",
+    "text": "___ er et spørsmål om selskapets aksjer til en person, bedriftsenhet eller en liten gruppe investorer.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5010f4af-c2e5-477a-b80f-db27180e3023",
+        "text": "Offentlig markedsplass",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "29756e09-43d4-4d07-844c-3c6abbfbd469",
+        "text": "Opprinnelig offentlig tilbud (børsnotering)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d05ddb5d-d4cb-4894-a5c1-80218b9e2ad9",
+        "text": "Privat plassering",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5ca21fd2-0da9-493a-a748-6decc13e4253",
+        "text": "Primærmarkedet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ce0eb982-d303-4a79-9d9e-37a8e76356df",
+    "text": "<label>0</label> er et tilbud til selskapets nåværende <label>1</label> om å kjøpe ytterligere nye aksjer til rabatt.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "869c298d-4bec-452d-bf0a-1c5a01c5f96e",
+        "text": "Opprinnelig offentlig tilbud (børsnotering)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a8e9ce56-eaa7-4164-bc38-3470b79f6cc1",
+        "text": "selskap",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "70e05e97-74f1-46e1-92e6-09ecada1a346",
+        "text": "Rettighetsproblem",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "099281dd-acde-465f-a805-bbc8253153ec",
+        "text": "aksjonærer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d218aa0e-6d3f-4bca-87c4-9a8914e2538d",
+    "text": "___ er når aksjer tilbys en bestemt gruppe til en spesiell pris.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3cae7f91-8a57-4727-afbf-6805397eb349",
+        "text": "Foretrukket tildeling",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d218aa0e-6d3f-4bca-87c4-9a8914e2538d_3cae7f91-8a57-4727-afbf-6805397eb349.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bf7bae03-eaf6-42a0-8b74-c9e05fd912a4",
+        "text": "Futures",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d218aa0e-6d3f-4bca-87c4-9a8914e2538d_bf7bae03-eaf6-42a0-8b74-c9e05fd912a4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b713041f-780a-4e12-8228-79ff0a1a1285",
+        "text": "Privat plassering",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d218aa0e-6d3f-4bca-87c4-9a8914e2538d_b713041f-780a-4e12-8228-79ff0a1a1285.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7a2c61a4-d806-4f8f-822b-6eb7361212d8",
+        "text": "Opprinnelig offentlig tilbud (børsnotering)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d218aa0e-6d3f-4bca-87c4-9a8914e2538d_7a2c61a4-d806-4f8f-822b-6eb7361212d8.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d4ce0354-c86c-43ff-8852-ab70365d475d",
+    "text": "___ er et spørsmål om selskapets aksjer til en person, bedriftsenhet eller en liten gruppe investorer.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f0394cb3-6990-462a-afe0-c433f4689611",
+        "text": "Privat plassering",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d4ce0354-c86c-43ff-8852-ab70365d475d_f0394cb3-6990-462a-afe0-c433f4689611.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bb5b9557-8694-4b8c-a9c4-555682af0161",
+        "text": "Foretrukket tildeling",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d4ce0354-c86c-43ff-8852-ab70365d475d_bb5b9557-8694-4b8c-a9c4-555682af0161.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9b40c00a-3656-463d-b418-e5c756a8623f",
+        "text": "Rettighetsproblem",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d4ce0354-c86c-43ff-8852-ab70365d475d_9b40c00a-3656-463d-b418-e5c756a8623f.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "07eb6153-4071-43b5-b46a-ea0b2e7541f7",
+        "text": "Opprinnelig offentlig tilbud (børsnotering)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_d4ce0354-c86c-43ff-8852-ab70365d475d_07eb6153-4071-43b5-b46a-ea0b2e7541f7.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf",
+    "text": "Match ord med bilder",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "721c4ba2-ff10-4783-8e54-8c1889926dd9",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf_a934e2ca-684e-43be-a508-5de731e1e073.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a934e2ca-684e-43be-a508-5de731e1e073",
+        "text": "Primærmarkedet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "015f9972-02bc-4384-894f-7caa941ffd75",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf_4333a5ba-df9d-4e2f-9419-cb04c53931d2.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4333a5ba-df9d-4e2f-9419-cb04c53931d2",
+        "text": "IPO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1de743c2-6ddc-4f96-9409-8db33c278416",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf_0c7150d4-8071-4be5-99df-78e42736d196.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0c7150d4-8071-4be5-99df-78e42736d196",
+        "text": "Privat plassering",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6e06ff86-353e-49da-94e1-c818fc03ae6a",
+        "text": "Rettighetsproblem",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "2fd0e86e-1695-4ab0-938d-ccc5838ed5e4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf_6e06ff86-353e-49da-94e1-c818fc03ae6a.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "9a17b963-c694-4c16-9b72-806c408cc430",
+        "text": "Foretrukket tildeling",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "e637e845-96b8-42e8-971f-1346f746824d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_dee1e6dd-9653-4e5e-a3f5-ad5eeaa67baf_9a17b963-c694-4c16-9b72-806c408cc430.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "e31ef88e-c18e-4bfe-8ac5-4f369772c646",
+    "text": "___ må arkivere uttalelser med SEC og andre byråer.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c239d26d-db0b-42e0-989c-15120de40f83",
+        "text": "Selskaper",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c15282a6-6762-469e-ba26-453d305e1957",
+        "text": "Gruvearbeidere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6d035113-98e5-4ceb-baa8-7e40a41fd8c0",
+        "text": "Røykere",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6ff3ad83-0c83-4d91-98df-f7c110199e3e",
+        "text": "Aksjemarked",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e7cedd4e-037a-4f1c-908c-92e16f5da141",
+    "text": "Investorer betaler vanligvis mindre for verdipapirer på det primære markedet sammenlignet med ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a7ba853b-f0d1-45f3-8923-6305af327783",
+        "text": "Opprinnelig offentlig tilbud (børsnotering)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_e7cedd4e-037a-4f1c-908c-92e16f5da141_a7ba853b-f0d1-45f3-8923-6305af327783.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c83495bf-79be-45e7-abd2-ce05cc63d700",
+        "text": "privat plassering",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_e7cedd4e-037a-4f1c-908c-92e16f5da141_c83495bf-79be-45e7-abd2-ce05cc63d700.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3793ccfa-79d4-427f-bc3d-7ae583d97909",
+        "text": "Børs",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_e7cedd4e-037a-4f1c-908c-92e16f5da141_3793ccfa-79d4-427f-bc3d-7ae583d97909.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a8845761-37b2-43de-9874-87ef083c4708",
+        "text": "Sekundærmarked",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_968d1f87-a300-4c40-a9e0-ddeabe73f67c_e7cedd4e-037a-4f1c-908c-92e16f5da141_a8845761-37b2-43de-9874-87ef083c4708.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

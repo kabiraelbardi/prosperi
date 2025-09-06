@@ -1,0 +1,569 @@
+[
+  {
+    "id": "1071f843-6b88-4570-af09-41334a945c19",
+    "text": "What do you have to do after you to borrow money from the broker in order to purchase securities in margin accounts?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a65dbc28-ddc5-48a6-83c3-984033b1474a",
+        "text": "Pay interest",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_1071f843-6b88-4570-af09-41334a945c19_a65dbc28-ddc5-48a6-83c3-984033b1474a.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "061b7d9e-6e98-4bcc-9b62-908378f6057b",
+        "text": "Block him",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_1071f843-6b88-4570-af09-41334a945c19_061b7d9e-6e98-4bcc-9b62-908378f6057b.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1367d80c-4cd2-4165-b5dc-48e555cdfe9c",
+        "text": "Pray for him",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_1071f843-6b88-4570-af09-41334a945c19_1367d80c-4cd2-4165-b5dc-48e555cdfe9c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fc30059e-0135-4261-b4cf-535c7a34a4d5",
+        "text": "Run away",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_1071f843-6b88-4570-af09-41334a945c19_fc30059e-0135-4261-b4cf-535c7a34a4d5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "152ee06a-7fbc-4b38-ab67-f66815396292",
+    "text": "A <label>0</label> account is an arrangement with a regulated brokerage firm, which executes <label>1</label> on the investor's behalf.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "16fcb3ff-8ede-4b64-834b-c7864cb24776",
+        "text": "bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "28b87406-caad-4bea-b4f4-dd1ef695c226",
+        "text": "stocks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "397bb7c5-7ca3-4c71-8690-9f1ef8325c68",
+        "text": "brokerage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7e58a04e-2672-46da-b9a8-6ef7caa58414",
+        "text": "trades",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "28a0b613-ca62-41a6-9ad5-d4762d8006a8",
+    "text": "What type of brokerage account allows investors to do things like selling short and buying on margin?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d97e5bcd-5878-4a33-b077-5043561ad614",
+        "text": "Margin account",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bd5f736d-57e6-473b-96ce-e5d773c6fff0",
+        "text": "Cash account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "107ab2fc-7d78-4e39-92db-8ae7d39e4d85",
+        "text": "Savings account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "83fbc9c8-1820-4acc-9e46-a5e66ccd71b8",
+        "text": "Bank account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3228880a-2c5c-4de2-9905-1d91424c2d11",
+    "text": "A <label>0</label> brokerage account requires you to <label>1</label> cash in order to start trading.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "04c00278-2427-496d-bd5d-04553311ecea",
+        "text": "withdraw",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d979898f-2a99-457b-a530-b404b62da298",
+        "text": "margin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c69ce565-246c-456e-bec6-207163e4a46f",
+        "text": "cash",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dc5ba32d-da63-4f44-80ab-c6f975de5b5e",
+        "text": "deposit",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "41debd0c-2663-4ed0-8de1-c3a18c342de1",
+    "text": "Margin accounts allow you to borrow money from the broker in order to purchase securities, and you don’t have to pay interest.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_41debd0c-2663-4ed0-8de1-c3a18c342de1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0d26576c-ed72-4980-bc84-d548fc2df762",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b4ab6d4e-8035-465a-bfc4-8cc5ca11e548",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "45dba1e8-0a6d-43e2-b03a-ca36d663a988",
+    "text": "There are two main types of ___: cash and margin.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "be542830-1509-4746-8557-b4eadfc906d1",
+        "text": "investment strategies",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8179aaac-4978-4cf5-9094-8d456cbcae6b",
+        "text": "investments",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f089d11c-9103-4d78-989a-2ea3b352e2db",
+        "text": "stocks",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f3656ea4-b0a8-416c-9f8d-f431a34fd0ec",
+        "text": "brokerage accounts",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8092bc0a-cf48-4e02-948e-0a704d39314c",
+    "text": "In contrast to a cash account, a margin account enables you to borrow funds to begin trading.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_8092bc0a-cf48-4e02-948e-0a704d39314c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "27bacb79-0b72-42b0-a2c1-2615c3fac974",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "70b194ed-e29f-4608-beb1-a7201d4e1299",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "99f9923f-430d-4c07-91c9-25a86dc22d54",
+    "text": "What type of brokerage account is funded by linking your bank account to the brokerage account, mailing a check, or wiring funds?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "098551bc-20f0-4720-b396-41bdca70b1b7",
+        "text": "Savings account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2d71156f-6159-43ca-a3cb-3b94171230a9",
+        "text": "Cash account",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9b58d30a-a3ab-425e-a1f1-26794c211b6b",
+        "text": "Margin account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a172210c-3786-42b8-88d2-411ce9915d28",
+        "text": "Bank account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c049e65b-4412-44ca-87a2-43e92b1e6d51",
+    "text": "In a margin account, the broker takes on the role of a <label>0</label>, and the borrowed money enables more <label>1</label> trades.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1a616a42-3904-4657-9cee-6df3efa43d72",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd377efb-228d-4a36-90d2-fcf3632ccedc",
+        "text": "cash",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba574558-0c6d-46f4-98d8-208943cfd38a",
+        "text": "lender",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5d6cd7f8-e384-4630-9172-2fd1e19f4a75",
+        "text": "complex",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d9448589-947e-4c65-8f4a-43fb45c16ccb",
+    "text": "You can have access to the stock market, mutual funds, and other securities by opening a brokerage account.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_d9448589-947e-4c65-8f4a-43fb45c16ccb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f29c09d4-8e7e-49ac-a526-40db499ee97e",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dbcb810e-c7ec-456a-89e9-79c340569a90",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d9571c97-70e1-4c47-bb20-f23e1cceece9",
+    "text": "<label>0</label> accounts are funded with cash that is transferred to the <label>1</label> by linking your bank account to the brokerage account, mailing a check, or wiring funds.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "96487510-6b09-45ab-af5e-0fba9b5aba1c",
+        "text": "Margin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05d7f41c-35d4-4483-9064-c1acfe8930e7",
+        "text": "stock market",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dda58508-b43c-4f88-b335-42d60dc256c3",
+        "text": "Bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f4833466-be03-4e15-a2c9-c3fa9032bf0a",
+        "text": "Cash",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "19c0101a-15b6-4921-a33e-1f7e422dad49",
+        "text": "brokerage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ec737fc2-43e0-4871-965c-8e9f758c1225",
+    "text": "Who does take on the role of a lender in a margin account?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "32d701ce-d9ca-4233-b560-6d17d6553d56",
+        "text": "Broker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_ec737fc2-43e0-4871-965c-8e9f758c1225_32d701ce-d9ca-4233-b560-6d17d6553d56.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d4bd0053-bfad-470b-b972-571a3c07edc1",
+        "text": "Bank",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_ec737fc2-43e0-4871-965c-8e9f758c1225_d4bd0053-bfad-470b-b972-571a3c07edc1.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "02adaaf5-9371-44cb-a7d4-60109ddcb974",
+        "text": "Government",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_ec737fc2-43e0-4871-965c-8e9f758c1225_02adaaf5-9371-44cb-a7d4-60109ddcb974.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6ccf0534-4c72-4cb5-ae8a-d171efbe53b6",
+        "text": "Investor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_ec737fc2-43e0-4871-965c-8e9f758c1225_6ccf0534-4c72-4cb5-ae8a-d171efbe53b6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ecc3cf4c-2251-46d7-8632-7bf899ea83bd",
+    "text": "Margin account allows investors to do things like selling short and buying on margin compared to a cash account.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_ecc3cf4c-2251-46d7-8632-7bf899ea83bd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b074d323-e491-47ec-86e6-fd641198a8d2",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3b145e2a-73bf-4499-b29d-e06a1e7e9c28",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f7266251-ffd1-41e1-9232-bdd34228e15c",
+    "text": "Match pictures with words",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f59543c7-9758-4622-8e31-f72873c2b785",
+        "text": "Margin account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a7cfd36d-d077-4427-a0c0-191b89f216a6",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_f7266251-ffd1-41e1-9232-bdd34228e15c_f59543c7-9758-4622-8e31-f72873c2b785.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a087e663-33da-4bbf-a0e0-24e710a9864a",
+        "text": "Cash account",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c5073c5b-d928-4fc1-bb7b-c52349fb1286",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_f7266251-ffd1-41e1-9232-bdd34228e15c_a087e663-33da-4bbf-a0e0-24e710a9864a.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d0a63556-0721-4bf6-86df-a274829b27b8",
+        "text": "Broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4162eec5-21ad-41f8-be7f-a0f234449837",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_f7266251-ffd1-41e1-9232-bdd34228e15c_d0a63556-0721-4bf6-86df-a274829b27b8.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "dbacbe16-8f96-459c-8346-32f0d00151fc",
+        "text": "Bank",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "fc704ef0-0dbb-46dc-90b7-0bb928fba9c6",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_f7266251-ffd1-41e1-9232-bdd34228e15c_9215c4d3-91d2-449b-b399-6c240dd351ed.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "7315a7d4-9365-4379-828d-101bb364aec8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_787422a3-78ca-4ca5-8a1e-9988dc8c124a_f7266251-ffd1-41e1-9232-bdd34228e15c_dbacbe16-8f96-459c-8346-32f0d00151fc.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "9215c4d3-91d2-449b-b399-6c240dd351ed",
+        "text": "Paying interest",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  }
+]

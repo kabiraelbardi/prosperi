@@ -1,0 +1,513 @@
+[
+  {
+    "id": "2aa5b59e-df91-4f40-ac13-1fed06c03aec",
+    "text": "Un compte de courtage est un arrangement avec une société de courtage réglementée qui exécute des transactions au nom de l'investisseur.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_2aa5b59e-df91-4f40-ac13-1fed06c03aec.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "742a97b8-e59d-4cac-a739-6f0fd98cc818",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7201124c-655c-424f-8301-4ae9bddf1cfe",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4944497d-239c-4f72-97f4-d410697d90ea",
+    "text": "À quoi pouvez-vous avoir accès en ouvrant un compte de courtage?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "db47f635-3965-49cd-a451-b511a675c052",
+        "text": "Marché boursier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_4944497d-239c-4f72-97f4-d410697d90ea_db47f635-3965-49cd-a451-b511a675c052.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "73a286e3-6751-442c-96c0-10ba3f44a585",
+        "text": "Immobilier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_4944497d-239c-4f72-97f4-d410697d90ea_73a286e3-6751-442c-96c0-10ba3f44a585.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7b09acfa-059a-4495-84a0-8c75a84f1231",
+        "text": "Or",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_4944497d-239c-4f72-97f4-d410697d90ea_7b09acfa-059a-4495-84a0-8c75a84f1231.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c77492b4-c31b-4f5e-80bc-43c2811ac7be",
+        "text": "Voitures",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_4944497d-239c-4f72-97f4-d410697d90ea_c77492b4-c31b-4f5e-80bc-43c2811ac7be.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4ae0f5a6-bf51-4163-9629-9f8445b5a393",
+    "text": "Quel type de compte de courtage est financé en liant votre compte bancaire au compte de courtage, en envoyant un chèque ou en câblant les fonds?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92d18e5b-b31a-4125-83da-09461cd2bc5f",
+        "text": "Compte de marge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "df5394a3-5730-429e-9af4-d13b51f359c9",
+        "text": "Compte en espèces",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5afcf757-eaf8-4ba5-8a44-6c381d46f3f4",
+    "text": "Les comptes <label>0</label> sont financés en espèces qui sont transférées au <label>1</label> en reliant votre compte bancaire au compte de courtage, en envoyant un chèque ou en câbler des fonds.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e18734f-f256-41db-981b-827160f09248",
+        "text": "Banque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "35c5c76a-0fee-4d6b-8dc6-1b0f28159145",
+        "text": "Marge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a13e0704-067b-4ed4-bd96-208fe869baec",
+        "text": "marché boursier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a8981bb7-e63b-402f-8568-fca54175d46f",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "965411f9-175d-4d10-9b9b-cf2ac86345a1",
+        "text": "courtage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5fc29827-41fa-47a8-8050-5e7f0cc8deef",
+    "text": "Que devez-vous déposer pour commencer à négocier avec un courtage en espèces?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "686a7ee3-1988-4079-86d5-91dc3d5aafe1",
+        "text": "Espèces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_5fc29827-41fa-47a8-8050-5e7f0cc8deef_686a7ee3-1988-4079-86d5-91dc3d5aafe1.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f09b02ee-b431-46ee-9939-3b2de0e61ba6",
+        "text": "Marchandises",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_5fc29827-41fa-47a8-8050-5e7f0cc8deef_f09b02ee-b431-46ee-9939-3b2de0e61ba6.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "16729871-59d1-4167-bec3-eb0a0ed0f39d",
+        "text": "Or",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_5fc29827-41fa-47a8-8050-5e7f0cc8deef_16729871-59d1-4167-bec3-eb0a0ed0f39d.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "649d45b2-3169-4ce5-8674-707e012da5f5",
+        "text": "Immobilier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_5fc29827-41fa-47a8-8050-5e7f0cc8deef_649d45b2-3169-4ce5-8674-707e012da5f5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6942134a-9277-4507-ba55-2f28e2bad571",
+    "text": "Comment un arrangement dans lequel un investisseur dépose des fonds avec une entreprise de courtage réglementée est appelé?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f0587863-bce5-4155-9d62-252111652421",
+        "text": "Compte de courtage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "535f2e9e-c419-40f4-a566-55646b2ad595",
+        "text": "Marché boursier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a0d76085-e4b6-437f-b023-fe4d47b9e563",
+        "text": "Bourse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "dc725372-08e3-4c9f-a964-d42b8572be32",
+        "text": "Commerce",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6955b4c9-a518-4f81-8e62-e36b18393be9",
+    "text": "Dans un compte en espèces, le courtier assume le rôle d'un prêteur et l'argent emprunté permet des transactions plus complexes.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_6955b4c9-a518-4f81-8e62-e36b18393be9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dcc1abcf-5c8a-451d-99cc-ffaa79114772",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "39ada60e-ff25-4237-ae69-d132a3d2d216",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "79886756-dea0-4591-9f30-9e8a5e242a66",
+    "text": "Dans un compte de marge, le courtier assume le rôle d'un L<label>0</label>, et l'argent emprunté permet plus de transactions <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c6d293bc-18d9-4503-9dc0-ef675679a88f",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4b0b38d8-8718-4289-a164-513f7b68eab0",
+        "text": "espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d092ba55-4b6c-4c81-903f-569ae3bda228",
+        "text": "prêteuse",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1d00a7a3-4199-4d96-ba0f-2f1b34c6ff99",
+        "text": "complexe",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9349db33-acaa-4d20-8f77-398626760bc7",
+    "text": "Les comptes en espèces sont financés en espèces transférées à la maison de courtage.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_9349db33-acaa-4d20-8f77-398626760bc7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d969c3d2-799e-4703-80a8-ad27f5bfd991",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a1e77f53-3b49-429c-b5e7-fd78c348c02e",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a62a294b-7133-46c5-87d8-90706579548f",
+    "text": "Vous pouvez avoir accès au marché <label>0</label>, aux fonds communs de placement et à d'autres titres en ouvrant un compte L<label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c3f32b39-53aa-4628-a0a6-d19d59241672",
+        "text": "bancaire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "53729b45-35c1-49ef-ad25-16050d7425ac",
+        "text": "immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8245d726-1745-429b-bd83-7b35340a6c5d",
+        "text": "action",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "29b5cc3c-d0fe-4496-8c4d-c2a9bb1625b8",
+        "text": "courtage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b51d5251-4b68-4eb0-81a8-25a0c78b7ce3",
+    "text": "Contrairement à un compte en espèces, un compte L<label>0</label> vous permet de fonder L<label>1</label> pour commencer le trading.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c04020e-2822-41b4-bc9d-7127568eb7d1",
+        "text": "créer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ebaacfb6-76b7-4529-a66a-76add8b28cc0",
+        "text": "banque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "383b0c89-cd78-4af7-96d5-c62053d8de08",
+        "text": "marge",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0bb06fa4-471e-4d57-924c-8c82502839dc",
+        "text": "emprunter",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b97f313b-faa0-4aa8-98ff-60af3a4de5e8",
+    "text": "Dans quel type de courtage avez-vous besoin de déposer des espèces afin de commencer à négocier?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d2bc0d3b-fd0b-4aa5-b948-e5ff470f9b10",
+        "text": "Courtage immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a58b4f23-285a-420b-9c27-957e9e787962",
+        "text": "Courtage de marge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a7295207-d41a-4c84-b807-37e750cc9436",
+        "text": "Courtage en espèces",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "9284ea42-6888-42f0-b19c-7ed9c95e5874",
+        "text": "Courtage automobile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dfe17ff7-6957-440e-b112-258e0c439ad5",
+    "text": "Quel type de compte de courtage vous permet d'emprunter des fonds pour commencer le trading?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1351de44-709f-4708-bfae-708391d502e7",
+        "text": "Compte en espèces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_dfe17ff7-6957-440e-b112-258e0c439ad5_1351de44-709f-4708-bfae-708391d502e7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e19ca818-87e7-4b05-8f10-3503121ac89b",
+        "text": "Compte de marge",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_dfe17ff7-6957-440e-b112-258e0c439ad5_e19ca818-87e7-4b05-8f10-3503121ac89b.svg",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "eba77922-2bd3-4a3e-adef-c18f63b4a948",
+    "text": "Qui assume le rôle d'un prêteur dans un compte de marge?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4ce6adb7-81d2-4b14-9655-4fc20f1f255c",
+        "text": "Gouvernement",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_eba77922-2bd3-4a3e-adef-c18f63b4a948_4ce6adb7-81d2-4b14-9655-4fc20f1f255c.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5f0402ca-a630-4c65-9d2d-eb9c2a563339",
+        "text": "Banque",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_eba77922-2bd3-4a3e-adef-c18f63b4a948_5f0402ca-a630-4c65-9d2d-eb9c2a563339.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "aaadce6a-477b-412e-bb45-9e7ffc6f4526",
+        "text": "Courtière",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_eba77922-2bd3-4a3e-adef-c18f63b4a948_aaadce6a-477b-412e-bb45-9e7ffc6f4526.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f53aa96f-09ad-41e5-b9c7-9d28289f8d2f",
+        "text": "Investisseuse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_ae33bc38-3d46-4d11-b1f8-a8cd205e255b_9c17c2e1-13ab-4d55-a0ba-873c62d62541_eba77922-2bd3-4a3e-adef-c18f63b4a948_f53aa96f-09ad-41e5-b9c7-9d28289f8d2f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

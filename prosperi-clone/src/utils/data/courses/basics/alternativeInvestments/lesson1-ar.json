@@ -1,0 +1,548 @@
+[
+  {
+    "id": "1d8b9e78-81ec-4c21-ba0d-0e8b05c36722",
+    "text": "ومن الأمثلة على السلع النفط والذهب والنحاس و ...",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61afea6f-1ede-4b4d-b421-0831427994fc",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "95616cf3-51a6-46a4-84ab-73caec9cbd5b",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "09f4a6a0-e53f-4c9c-be8f-e24e3dfb07c3",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0cda9d74-02d6-4008-81dd-6281cec359b0",
+        "text": "سكر",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1da88117-d2c3-438d-972a-79c3d8f05c12",
+    "text": "يمكن أن تكون السلع وسيلة أساسية لحافظات <label>0</label> خارج الأصول التقليدية.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7e0ee804-3019-4d26-9299-90568bc32d59",
+        "text": "ينقص",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c38987d6-0476-4a19-94b4-d8b5c9c93cba",
+        "text": "يوضح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cebe7f46-ba27-4cae-9231-986b4114fba9",
+        "text": "يخسر",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3bfcb686-da62-486d-adb4-5a733786086d",
+        "text": "تنويع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "1fcd5e0f-82a8-45e5-a642-5dc4af22c8af",
+    "text": "ومن الأمثلة على السلع الزيت ، <label>0</label> والنحاس والسكر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cca376a1-443e-4402-9a60-39caf28c1813",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "606e0260-6006-41b5-9696-1779061d753f",
+        "text": "عقد العقود الآجلة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7c2a8849-6dd6-4292-b105-d1f8d512a95e",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9aa1d337-672c-496e-90a5-0eb4926495ed",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "545a0d4f-f393-45bc-a86a-b79d087a6a60",
+    "text": "السلع هي مواد خام هي <label>0</label> أو الملغومة.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f6b260e8-ca81-499f-acfc-4f31e8be69d3",
+        "text": "محاكاة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dcea43ff-ef7b-47b6-93ee-7d5f407cc0fa",
+        "text": "متطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b51a0e88-3a96-4e9c-b152-c0f7f62ce7cb",
+        "text": "زيادة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2e9bff35-4b08-414f-9d9e-7b147c52b342",
+        "text": "نابعة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5f772cf8-fc00-4677-a4af-e2eb4385df6f",
+    "text": "يمكن أن تكون السلع وسيلة أساسية لتنويع المحافظ خارج الأصول التقليدية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_5f772cf8-fc00-4677-a4af-e2eb4385df6f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e6b68675-b984-44d3-97bb-e22234562b11",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6d804c98-349a-46bf-9ec0-f18dd559487e",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "97c8f86e-9570-4dd9-86ab-aaf1348e14a4",
+    "text": "ومن الأمثلة على السلع الزيت والذهب والنحاس والسكر.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "81faf77e-2181-47f3-9489-74b645e4b587",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "053b1efe-b255-4e90-98ea-6c1e1eba52b4",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b9916b22-9dc9-4825-9117-44809b089adc",
+    "text": "حدد صورة لاستثمار السلع",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61a655ae-a2b3-414d-bb49-4b9a76ccb2d0",
+        "text": "السلعة (النفط)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_b9916b22-9dc9-4825-9117-44809b089adc_61a655ae-a2b3-414d-bb49-4b9a76ccb2d0.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b799f1e5-6f8f-4cab-a2f7-7f35c2994b37",
+        "text": "عملة مشفرة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_b9916b22-9dc9-4825-9117-44809b089adc_b799f1e5-6f8f-4cab-a2f7-7f35c2994b37.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "897de841-1524-4ccb-81db-fddab5f3f910",
+        "text": "ذهب",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_b9916b22-9dc9-4825-9117-44809b089adc_897de841-1524-4ccb-81db-fddab5f3f910.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bc935ed8-10f3-4288-8585-7f7cacb11fab",
+        "text": "مخزون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_b9916b22-9dc9-4825-9117-44809b089adc_bc935ed8-10f3-4288-8585-7f7cacb11fab.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c3f8aba4-065b-467f-a181-9007b463e060",
+    "text": "السلع هي المواد الخام التي تزرع أو ملغى.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_c3f8aba4-065b-467f-a181-9007b463e060.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bfefe656-dbc9-4053-af06-aeedfa841e32",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d9a693a6-d06d-4c70-8fd7-f412f24bc71c",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d10a3abb-7e85-4cd3-b075-0b79812f6184",
+    "text": "<label>0</label> هي مواد خام نمت أو ملغى.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_d10a3abb-7e85-4cd3-b075-0b79812f6184.svg",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e53d7996-53e4-4555-bad5-d23158dc958e",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "98d32a66-4b18-4cbd-a6f4-a727bbabc9b6",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "837a8439-5267-4741-a39c-e03ac7d4aee3",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dedb497b-cb43-44f5-aa85-4ee558818b2d",
+        "text": "السلع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d81d8e88-6b2d-4091-bdfa-d570cc1bf8b5",
+    "text": "<label>0</label> هي مواد خام هي <label>1</label> أو ملغى.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6d6bf325-68da-4ecd-8e1a-03c34db099cd",
+        "text": "زيادة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "405158df-e97a-499a-95f8-415705ddd713",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8d2fb9ab-1fe8-4093-868a-4ab8cf84efee",
+        "text": "متطور",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e9b2edef-37cc-44eb-82cb-f979d7529457",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "58a7df42-7765-4730-b51b-d0ee4f7341cd",
+        "text": "السلع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "add39c67-9135-4404-8b74-470bf42ba69a",
+        "text": "نابعة",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "eb86f18b-9716-449b-9470-75245c0fcc79",
+    "text": "حدد صورة لاستثمار السلع",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b9bea85d-34c5-408b-bc17-f297fc9fffcc",
+        "text": "السلعة (السكر)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_eb86f18b-9716-449b-9470-75245c0fcc79_b9bea85d-34c5-408b-bc17-f297fc9fffcc.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "47215370-661e-486d-b7e5-1f82f1f2fa2a",
+        "text": "مخزون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_eb86f18b-9716-449b-9470-75245c0fcc79_47215370-661e-486d-b7e5-1f82f1f2fa2a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "88b6d849-24a8-423a-88a0-0d2c9a3782ba",
+        "text": "العقارات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_eb86f18b-9716-449b-9470-75245c0fcc79_88b6d849-24a8-423a-88a0-0d2c9a3782ba.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f902c2c7-7417-45a3-b5b0-5207bdfcd1ab",
+        "text": "عملة مشفرة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_eb86f18b-9716-449b-9470-75245c0fcc79_f902c2c7-7417-45a3-b5b0-5207bdfcd1ab.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f0257899-feaa-4cee-973c-70f53cc5073c",
+    "text": "تشمل أمثلة السلع <label>0</label> والذهب والنحاس والسكر.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1f587416-73d2-4ffa-918e-8c87b23cae7a",
+        "text": "ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d5bc85f7-415b-47c8-b497-a3ef3710b79c",
+        "text": "يشارك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1337d196-ec71-45a3-a794-43f3eedba08f",
+        "text": "خيارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "35f22b8e-f8c4-43e3-8835-092800fa4ad8",
+        "text": "زيت",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fcc4ca14-2b2e-4888-9910-ee12cf8a1829",
+    "text": "حدد صورة لاستثمار السلع",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "582134e3-14f3-4ad2-8854-d987660c2db6",
+        "text": "مخزون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_fcc4ca14-2b2e-4888-9910-ee12cf8a1829_582134e3-14f3-4ad2-8854-d987660c2db6.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "81510c72-208b-4acd-9ac1-6e9cafbac660",
+        "text": "رابطة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_fcc4ca14-2b2e-4888-9910-ee12cf8a1829_81510c72-208b-4acd-9ac1-6e9cafbac660.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3954e06d-c07e-4415-b7a4-0107a3ef318c",
+        "text": "السلعة (القمح)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_fcc4ca14-2b2e-4888-9910-ee12cf8a1829_3954e06d-c07e-4415-b7a4-0107a3ef318c.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "cf7cdc9d-802f-4c7d-b082-6fafd3c6ffa4",
+        "text": "نقدي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_55fabea1-1d85-4f6b-84c2-6a16790d7ee9_ce783ea7-2eb7-485d-91cd-fd6cac321e03_fcc4ca14-2b2e-4888-9910-ee12cf8a1829_cf7cdc9d-802f-4c7d-b082-6fafd3c6ffa4.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ffe0a467-b3bb-4d0f-89f7-ccf274781134",
+    "text": "يمكن أن تكون السلع وسيلة أساسية ل ... محافظ تتجاوز الأصول التقليدية.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8331ed57-a782-4e00-8aec-8eead04f8e33",
+        "text": "يوضح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "38270224-3a48-48d8-b106-a5671fbab0db",
+        "text": "تنويع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "994e8e3a-9969-4ee7-9fb1-7f02962dcf37",
+        "text": "يخسر",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a0a83a50-7fad-4bd1-91b7-77b02bc309aa",
+        "text": "ينقص",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "4224a2d0-7e46-497e-8e37-435332f517a7",
+    "text": "Seleccione un corredor",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1bbf8f92-05ea-4862-9764-a7d4ab2ccbb5",
+        "text": "Conductora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4224a2d0-7e46-497e-8e37-435332f517a7_1bbf8f92-05ea-4862-9764-a7d4ab2ccbb5.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5bfac3ba-335c-4935-a9f2-f78ced836e1c",
+        "text": "Desarrolladora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4224a2d0-7e46-497e-8e37-435332f517a7_5bfac3ba-335c-4935-a9f2-f78ced836e1c.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bb7b152a-ada5-436c-8971-96ef08688ce7",
+        "text": "Piloto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4224a2d0-7e46-497e-8e37-435332f517a7_bb7b152a-ada5-436c-8971-96ef08688ce7.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c1a246b8-a857-4d0a-9fab-0232661e1ac9",
+        "text": "Corredora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4224a2d0-7e46-497e-8e37-435332f517a7_c1a246b8-a857-4d0a-9fab-0232661e1ac9.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4a646276-1956-429c-bb6c-015f91bd6efc",
+    "text": "Algunos corredores cobran una tarifa por cada transacción",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4a646276-1956-429c-bb6c-015f91bd6efc.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1c0bb5b-3079-4022-84ba-993b29e26a24",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1a4d83e7-efb2-43a4-83c2-b9db1f23d522",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4a949774-fb79-454d-ad7a-d3ae0d064dc4",
+    "text": "Puede obtener información de antecedentes en un corredor en el sitio web de FINRA.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_4a949774-fb79-454d-ad7a-d3ae0d064dc4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ce6f3303-192c-4bfa-b0b2-7100a8f00c24",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6e2eba82-bef8-46b7-ad71-8a32b3dc2dda",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5551bee7-0971-446e-b781-7d5f480cc16e",
+    "text": "¿Qué sitio web proporciona información de antecedentes sobre un corredor?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fab67551-bce2-43b3-965f-64a6e1a9e08d",
+        "text": "Naciones Unidas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "54f856a1-4982-4a1e-8fa4-cbd0c4997736",
+        "text": "UE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "07804353-0d30-4344-a1b4-23c071adbdf3",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8e10b33a-b779-4a1f-8a9e-a4ea43356f85",
+        "text": "NASA",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "57dccd6b-2a8e-48b8-b46e-6c745a9a312f",
+    "text": "Algunos lll000 cobran un lll111 por cada lll222.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f7b0ecdf-e8ec-42d5-b6ba-f509185c8583",
+        "text": "Inversoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8401bd4f-bac1-4d40-a56e-4e9292b0278a",
+        "text": "Mensaje",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a55f1049-5c4b-4248-b5dd-4b88388ecb64",
+        "text": "Multa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "729a58d3-a96c-4dd7-98ef-4855dbf7a862",
+        "text": "Corredoras",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3053f63e-0843-4e10-8545-b8f3b25fbb60",
+        "text": "Tarifa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "136fe7d4-ae03-41d9-9d3c-4f10c77c5ced",
+        "text": "Transacción",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "590473f4-15de-45ad-ab04-751f7d8ad6ac",
+    "text": "Puede obtener información de antecedentes en un corredor en el sitio web de <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8b5b8a80-149c-43a5-9663-996a212ac435",
+        "text": "Naciones Unidas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c9dc0a10-f367-40d4-aca6-3690e04c83b6",
+        "text": "NASA",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d8309fb3-3dad-47a9-9c6f-281a08e5fed1",
+        "text": "UE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f28f0151-6d6b-4331-81e3-5060a673353f",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5e359ed5-4c02-48eb-90ad-500927dcd17c",
+    "text": "<label>0</label> es la organización que supervisa la industria financiera en nombre del gobierno.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dcdf65e4-3a85-4d74-8ed8-72420be41af0",
+        "text": "Naciones Unidas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc20e504-e095-4990-a653-f4a80656ad2e",
+        "text": "UE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "08731510-bf39-40a2-b4fb-7a596a68ae74",
+        "text": "NASA",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ef6f3f93-0973-42c9-a830-59b05d1238a5",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "62d2041a-ef3d-4d34-8d3b-a95c8c28c9cd",
+    "text": "Algunos corredores cobran un <label>0</label> por cada transacción.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4dd5d2b2-56d4-4970-83f4-801e61719178",
+        "text": "Multa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d7f5100a-64a9-4bec-9ec3-585a33382edb",
+        "text": "Batería",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "91eca6cd-c844-4ed0-a70a-76d462ca45cc",
+        "text": "Tarjeta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9b7021fd-bc6d-4090-95fb-d5e60d9c4410",
+        "text": "Tarifa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a0289143-c91c-41d7-8a1c-ccdd410f7cda",
+    "text": "FINRA es la organización que supervisa la industria financiera en nombre del gobierno.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_a0289143-c91c-41d7-8a1c-ccdd410f7cda.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "00f050c4-e159-4f38-91ba-761e010a9463",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "de64245f-a198-4e9b-9d34-25bc54af9fbd",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b05394d0-4838-42c6-b0c8-e21dda430720",
+    "text": "Seleccione un corredor",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7df32f56-8ea4-4c13-854e-1dcb3bae945e",
+        "text": "Conductora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b05394d0-4838-42c6-b0c8-e21dda430720_7df32f56-8ea4-4c13-854e-1dcb3bae945e.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "38781de2-8d8d-4639-b708-d51691c87862",
+        "text": "Cocinar",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b05394d0-4838-42c6-b0c8-e21dda430720_38781de2-8d8d-4639-b708-d51691c87862.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fc80bea8-73fa-4bd2-9fc4-1a3e52e8219c",
+        "text": "Desarrolladora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b05394d0-4838-42c6-b0c8-e21dda430720_fc80bea8-73fa-4bd2-9fc4-1a3e52e8219c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3eb7b14d-ba2b-4209-b2c8-2b1825fbe205",
+        "text": "Corredora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b05394d0-4838-42c6-b0c8-e21dda430720_3eb7b14d-ba2b-4209-b2c8-2b1825fbe205.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b44d9da4-9db9-48d4-9a8e-9be6406b4ee8",
+    "text": "Seleccione un corredor",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "843bebbb-9143-4186-830d-398b2d26be6a",
+        "text": "Desarrolladora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b44d9da4-9db9-48d4-9a8e-9be6406b4ee8_843bebbb-9143-4186-830d-398b2d26be6a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7185faab-dbf4-452b-b2bb-6d3e4d5a30d0",
+        "text": "Obrero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b44d9da4-9db9-48d4-9a8e-9be6406b4ee8_7185faab-dbf4-452b-b2bb-6d3e4d5a30d0.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e8177d01-721d-42e5-a196-a82052f18a36",
+        "text": "Piloto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b44d9da4-9db9-48d4-9a8e-9be6406b4ee8_e8177d01-721d-42e5-a196-a82052f18a36.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8487a18b-7299-41b6-84c6-5a5ea95e1909",
+        "text": "Corredora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_b44d9da4-9db9-48d4-9a8e-9be6406b4ee8_8487a18b-7299-41b6-84c6-5a5ea95e1909.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c7deabc6-0d85-4868-a86b-f4030c0ce8c6",
+    "text": "Algunos corredores cobran una tarifa por cada <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "efee27ce-6d6a-41bb-b867-4930fd1fc9a1",
+        "text": "Lección",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7d01024c-287b-4ced-98a2-8efd649d62cb",
+        "text": "Día",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1c0393bc-a3a6-49e0-b39e-5c8b39e783f7",
+        "text": "Mensaje",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "62c661ab-7518-4028-8fdf-ca596f3f5d79",
+        "text": "Transacción",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ca9a7b47-caaa-4f1d-a75d-1ed7dba81595",
+    "text": "<label>0</label> es la organización que <label>1</label> la industria financiera en el nombre <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b7977f8-19dd-42e0-9330-3b4425ace8de",
+        "text": "De la empresa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4cb1396f-9947-4ad8-9e3a-fafbb58cf784",
+        "text": "Certifica",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "21eb674d-d4dd-4de1-bed7-da8111fc493b",
+        "text": "Naciones Unidas",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "85de5c02-421e-47e5-9ef3-467a3b0afeb8",
+        "text": "Finra",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dc7da6ee-a712-45bd-856b-885651e5375d",
+        "text": "Supervisión",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7c3c9941-71e4-48c4-bba5-d6f836500d51",
+        "text": "Del gobierno",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "fa26be1d-ac8e-4e01-b7f4-092fedb5dd68",
+    "text": "FINRA significa Autoridad Reguladora de la Industria Financiera",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_52f482e7-9ca4-4cc9-8559-131f5d8136a1_583ba5b9-cc14-424b-8cce-a2bb4fb4d1e2_fa26be1d-ac8e-4e01-b7f4-092fedb5dd68.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "224fd7fc-a00d-4195-9662-16181e19c900",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8794d54d-28f1-492b-ab2e-e9b5703475d8",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

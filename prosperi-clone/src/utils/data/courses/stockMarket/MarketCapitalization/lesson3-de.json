@@ -1,0 +1,534 @@
+[
+  {
+    "id": "1031a2f2-5c7d-4d5b-9916-c526a3c428eb",
+    "text": "Stellen Sie sich vor, der Aktienkurs der X Company beträgt 50 USD.Der Aktienkurs des Unternehmens beträgt 100 USD.Dies bedeutet, dass die Y -Firma doppelt so groß ist wie die X -Firma.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_1031a2f2-5c7d-4d5b-9916-c526a3c428eb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b622d2ba-97c8-4bcf-97b8-9d1c5b853d60",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b0982122-0091-4dff-9e70-78e6a403786e",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1b64a565-49f6-411b-81f4-90dd8c01a1c5",
+    "text": "Market Cap = ___ * Gesamtzahl der ausstehenden Aktien",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ea286964-354a-460e-8685-446908628db7",
+        "text": "Zukünftiger Aktienkurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "77b6971a-daee-48fd-9912-77257286f99e",
+        "text": "Aktueller Aktienkurs",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2f227959-3af2-4add-84d4-adafc1ab41a4",
+        "text": "Zinsrate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1dbb7511-9419-4b3d-8027-5c48fdc44e3c",
+        "text": "Wachstumsrate",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "46cdce00-a596-436f-811d-9ba922a44f37",
+    "text": "Was ist diese Formel für: aktueller Aktienkurs * Gesamtzahl der ausstehenden Aktien?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d6f40413-d0fe-4ee9-8a85-9e579f48e798",
+        "text": "Zinsrate",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_46cdce00-a596-436f-811d-9ba922a44f37_d6f40413-d0fe-4ee9-8a85-9e579f48e798.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9e2aef47-31a0-4f36-b521-ad03f730101f",
+        "text": "Marktkapitalisierung",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_46cdce00-a596-436f-811d-9ba922a44f37_9e2aef47-31a0-4f36-b521-ad03f730101f.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d240d808-07db-49e5-80a5-4593696ddd3c",
+        "text": "Energie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_46cdce00-a596-436f-811d-9ba922a44f37_d240d808-07db-49e5-80a5-4593696ddd3c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "ff8f4761-2cf6-4b76-b450-4f04751dc51a",
+        "text": "Gewalt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_46cdce00-a596-436f-811d-9ba922a44f37_ff8f4761-2cf6-4b76-b450-4f04751dc51a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "78c10cc0-fcae-4640-a2fe-aab1716dd0c6",
+    "text": "Stellen Sie sich ein Unternehmen X mit 20 Millionen Aktien mit 100 USD pro Aktie vor.Eine zweite Firma Y mit einem Aktienkurs von 1.000 USD, aber nur 10.000 ausstehende Aktien.Welches Unternehmen hat eine größere Marktkapitalisierung?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bd50ea57-50e7-4de1-a441-6d3bc73c3351",
+        "text": "X",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3ece02c8-50ca-43cf-aa7a-cded074f6254",
+        "text": "Y",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8aa29a2a-b2df-45d4-89f2-c2f45885238a",
+    "text": "Der Markt ___ ist definiert als der Gesamtmarktwert aller ausstehenden Aktien.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "84139cb1-ea10-4cf6-9d6e-4218d3654e6e",
+        "text": "Kapitalisierung",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ddcee9ca-3b69-484b-84b2-a54904ca6419",
+        "text": "Popularität",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f14afcb5-accd-460b-82ce-e413028732cf",
+        "text": "Rangfolge",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "402b2fac-93b5-4ce5-8db9-9d16b51ef672",
+        "text": "Volatilität",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "8fee92a0-d885-45b4-b154-ea04ff602c2f",
+    "text": "Sie müssen die Anzahl der ausstehenden Aktien nach dem aktuellen Marktwert einer Aktie <label>0</label> zur Berechnung des Marktes <label>1</label> des Unternehmens berechnen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c3b107ff-ee6a-4cb3-9c54-48366b759cca",
+        "text": "hinzufügen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4a7738f0-ba8f-41de-9a74-6ec6b339a96d",
+        "text": "multiplizieren",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "50251ad9-9f8d-463d-9c4a-256613b9ab6f",
+        "text": "Deckel",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ab15db68-2158-480d-9beb-be5c5fae3685",
+    "text": "<label>0</label> -Unternehmen können jünger sein und/oder sie können bestimmte Märkte und <label>1</label> -Industrien gerecht werden.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e1926604-96eb-4fec-9f24-d057a33f7aa9",
+        "text": "Große Kappe",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f22329cb-e7ba-41df-b23e-be0fd068069b",
+        "text": "alt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0795b023-891b-47c9-a9bb-6387fa8fac26",
+        "text": "Kleine Mütze",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "60e87d16-568b-44f9-8c90-303b33490f2e",
+        "text": "entstehenden",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b8e74b1d-32f9-4382-84f2-17bba113ef24",
+    "text": "Unternehmen sind in der Regel nach Marktkapitalisierung unterteilt: Großkapital, Mitte des Caps und Small-Cap.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_b8e74b1d-32f9-4382-84f2-17bba113ef24.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c40dec1-0aa7-456f-8167-19eca7c22c1b",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5b0a6f58-8288-461a-832b-9abb1f6ce07e",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "caefc79c-f181-4ea4-9f48-b2fe8226ea51",
+    "text": "Wählen Sie ein Unternehmen mit großer Kapsel aus",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "00357aa5-234f-4534-aa91-bffe0794f6e5",
+        "text": "Apple Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_caefc79c-f181-4ea4-9f48-b2fe8226ea51_00357aa5-234f-4534-aa91-bffe0794f6e5.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "72c8ecdb-cacf-4087-8302-7fcda0c27764",
+        "text": "Polaris Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_caefc79c-f181-4ea4-9f48-b2fe8226ea51_72c8ecdb-cacf-4087-8302-7fcda0c27764.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "01792c8b-93e0-4cf7-a755-5f3fbc7a4499",
+        "text": "Calix Inc.",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_caefc79c-f181-4ea4-9f48-b2fe8226ea51_01792c8b-93e0-4cf7-a755-5f3fbc7a4499.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "be393a3b-49e8-4ef7-8e64-c637e3aa155e",
+        "text": "Mindtree Ltd",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_caefc79c-f181-4ea4-9f48-b2fe8226ea51_be393a3b-49e8-4ef7-8e64-c637e3aa155e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dcc70772-f142-4294-83ea-b0babc38b6b7",
+    "text": "Mid-Cap-Unternehmen sind riskanter als <label>0</label>-Unternehmen, da sie weniger etabliert sind, aber ihr <label>1</label>-Potenzial macht sie ansprechend.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4829d4b3-af7f-44db-847f-7cae27651810",
+        "text": "Abfall",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3090dd8b-f6cd-4a7b-8e88-094e8e4b1ba5",
+        "text": "große Kappe",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7384937d-8f18-45af-b8bb-7dd2995371d6",
+        "text": "Wachstum",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e19ea082-4dc0-4565-82e7-b4a95cd0ffbe",
+    "text": "Die Investment -Community verwendet die Marktkapitalisierung, um die Größe eines Unternehmens anstelle von Umsätzen oder Gesamtvermögen zu bestimmen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_e19ea082-4dc0-4565-82e7-b4a95cd0ffbe.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6a91e1a4-8f56-4fd8-82cf-0093accab48a",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b21a6ace-ee55-41d0-bf05-25080170ca74",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e4fe8577-5fa6-4b82-88f6-eec29d02888f",
+    "text": "Large-Cap-Unternehmen können jünger sein und/oder sie können bestimmte Märkte und aufstrebende Branchen eingehen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_e4fe8577-5fa6-4b82-88f6-eec29d02888f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f98fd2af-ecfc-422e-ab0c-78936cf9583c",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "40057162-ed15-4a20-9618-06d690b4a35e",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f057030d-e15a-4471-8c87-87f4d6e61732",
+    "text": "Small-Cap-Unternehmen können ___ sein und/oder sie können bestimmte Märkte und aufstrebende Branchen eingehen.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "854724a4-0f4b-4c96-8cb2-85519f6d965c",
+        "text": "jünger",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "61da7041-ea18-4238-9d33-a362edd32647",
+        "text": "größer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2289c84a-115d-457c-8005-0c9376888027",
+        "text": "älter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "6d61f65f-b0ee-481e-b26b-e3d6660b8bcc",
+        "text": "sehr bekannt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "f6864e8e-a763-4549-a6f3-fc745c0b9a70",
+    "text": "Passen Sie Wörter mit Bildern an",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6d7b76e3-600a-4701-9de7-a9ae060ad9e4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_f6864e8e-a763-4549-a6f3-fc745c0b9a70_1b5ab5e0-e34a-4fe0-8451-2d74b9c8a403.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1b5ab5e0-e34a-4fe0-8451-2d74b9c8a403",
+        "text": "Eagle Materials Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "225438a8-bcf0-4efd-bc40-7ca5cb2cc64b",
+        "text": "Apple Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e041b9fb-f4fe-42e7-956e-c0474f25ff14",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_f6864e8e-a763-4549-a6f3-fc745c0b9a70_225438a8-bcf0-4efd-bc40-7ca5cb2cc64b.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "783685bd-0416-4c1b-8455-c262edcf713a",
+        "text": "Microsoft Corp.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "08266f01-85f6-42d5-8109-0830a573d7a3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_f6864e8e-a763-4549-a6f3-fc745c0b9a70_783685bd-0416-4c1b-8455-c262edcf713a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "7166d25a-b2c5-4cb1-bbca-41f4fe92e922",
+        "text": "Amazon.com Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "cf7dd4fb-ff85-4b7e-95e0-9426a431877e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_f6864e8e-a763-4549-a6f3-fc745c0b9a70_7166d25a-b2c5-4cb1-bbca-41f4fe92e922.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "b9beb750-5d74-4f2f-9215-914435f80de7",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_6e0fb1aa-21a8-4b1f-b156-7f4f7150b97e_ec362f0e-c5fb-40ab-80fa-041882e522bd_f6864e8e-a763-4549-a6f3-fc745c0b9a70_8c87566d-2b2f-4bec-95b0-465022e9e427.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "8c87566d-2b2f-4bec-95b0-465022e9e427",
+        "text": "Tesla Inc.",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  }
+]

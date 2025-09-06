@@ -1,0 +1,534 @@
+[
+  {
+    "id": "0bdefa6d-595a-4020-a4c3-14ae159b2334",
+    "text": "NASDAQ is the world’s second-largest ___ by total securities value.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f071b484-4d0f-4bf7-a137-b399acd9dfa4",
+        "text": "store",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_0bdefa6d-595a-4020-a4c3-14ae159b2334_f071b484-4d0f-4bf7-a137-b399acd9dfa4.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "479827ff-b3d7-491d-82d3-9521b06cc91a",
+        "text": "stock exchange",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_0bdefa6d-595a-4020-a4c3-14ae159b2334_479827ff-b3d7-491d-82d3-9521b06cc91a.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c2d223ac-b44d-4712-8587-c4d5b21f9bdb",
+        "text": "stock",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_0bdefa6d-595a-4020-a4c3-14ae159b2334_c2d223ac-b44d-4712-8587-c4d5b21f9bdb.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "042c0b73-74f3-4c42-b011-d3ef61742a3c",
+        "text": "computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_0bdefa6d-595a-4020-a4c3-14ae159b2334_042c0b73-74f3-4c42-b011-d3ef61742a3c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "18826cce-6bae-4ef4-9038-df6c2e533bde",
+    "text": "NASDAQ is the world's first electronic exchange.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_18826cce-6bae-4ef4-9038-df6c2e533bde.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7a8ebe0c-62e7-4241-bd2f-0287aa50bc75",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "626a430b-73da-4347-ba57-a09e99c8ea13",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "205b2e49-8e59-4379-a1b1-670ec2c39da8",
+    "text": "NASDAQ is an example of a ___ market.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "70b0b309-b3c5-4f1b-9a8a-13b32d87ab2a",
+        "text": "dealer",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a8841527-ef1b-49ba-bd52-7aca31cd743e",
+        "text": "clothing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f7f2c1d9-afda-4c57-a06e-81b3100dc816",
+        "text": "computer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "c05a2b4a-064a-416b-ae8c-d5fe9ee57342",
+        "text": "grocery",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "5705bbff-4131-43e6-b5f5-1e7a41c6c40d",
+    "text": "<label>0</label> is an example of a dealer <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3b66751f-5424-4450-afa6-78dcd9f00244",
+        "text": "house",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "624ed9da-ffae-4ef9-aa39-b7b7ab91909e",
+        "text": "store",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e34e5bcc-6504-4aec-8204-24873649654b",
+        "text": "NASDAQ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b31ffbb0-41dc-4635-a9f1-37a826b2b34a",
+        "text": "market",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6e428dea-fe64-4021-a6e1-30b75a393a07",
+    "text": "NASDAQ is the world's first electronic ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5f6e4005-f096-4ea0-ab01-0367f413c01f",
+        "text": "car",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "55e5f679-015f-4948-8284-a5cf90efaa23",
+        "text": "exchange",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9d1898f4-f7df-4caf-95fd-3fcfab5037af",
+        "text": "computer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "f2e59903-e98d-44d3-88b9-8f5d0153b8a0",
+        "text": "robot",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "792f4186-2117-4d31-953b-0f3b535be714",
+    "text": "NASDAQ is a global <label>0</label> marketplace for buying and selling <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7b681ccd-17b7-449d-84a7-c38ce0ba18f4",
+        "text": "clothing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1e0cd6a3-3527-4775-96ed-69ddd4887a6b",
+        "text": "cars",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a2cd4288-e2c5-4003-824b-ba9a8d4ee7a5",
+        "text": "cryptocurrency",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d2171536-a2b2-4f46-af44-d06580aaee51",
+        "text": "electronic",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a196b834-6d74-45a7-b7ac-947bb6fc8df4",
+        "text": "securities",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7ee082ce-8c23-468b-90a7-75e2384c5701",
+    "text": "What is an example of a dealer market?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8980b8b8-86c9-4675-bf03-d91894b4e47f",
+        "text": "NASDAQ",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_7ee082ce-8c23-468b-90a7-75e2384c5701_8980b8b8-86c9-4675-bf03-d91894b4e47f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "84ee5f5f-42b9-482d-9d92-736e8904ef52",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_7ee082ce-8c23-468b-90a7-75e2384c5701_84ee5f5f-42b9-482d-9d92-736e8904ef52.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b96bbd83-adec-4258-a301-7caca2bd4d9e",
+        "text": "London Stock Exchange (LSE)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_7ee082ce-8c23-468b-90a7-75e2384c5701_b96bbd83-adec-4258-a301-7caca2bd4d9e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7cde7820-e42b-4817-b3a6-794bfcf1fe8b",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_7ee082ce-8c23-468b-90a7-75e2384c5701_7cde7820-e42b-4817-b3a6-794bfcf1fe8b.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "873b4cd4-daab-4194-b199-d311d4d246c9",
+    "text": "Which one is the first US electronic stock exchange?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bb69bcc2-d845-438b-8252-c36bd8d9dd0e",
+        "text": "NASDAQ",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_873b4cd4-daab-4194-b199-d311d4d246c9_bb69bcc2-d845-438b-8252-c36bd8d9dd0e.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7e156687-29f3-4ee4-8e56-638dad35fa9c",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_873b4cd4-daab-4194-b199-d311d4d246c9_7e156687-29f3-4ee4-8e56-638dad35fa9c.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5f80466e-fdb6-4739-8cbb-44a87e2a3c0e",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_873b4cd4-daab-4194-b199-d311d4d246c9_5f80466e-fdb6-4739-8cbb-44a87e2a3c0e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d9990b3d-0bae-42a5-bc11-c77c590f537f",
+        "text": "London Stock Exchange (LSE)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_873b4cd4-daab-4194-b199-d311d4d246c9_d9990b3d-0bae-42a5-bc11-c77c590f537f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9ae67b37-8a71-4501-8d4f-236a94d3125f",
+    "text": "NASDAQ opened for business on Feb. 8, 1971.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_9ae67b37-8a71-4501-8d4f-236a94d3125f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0179f134-33aa-4611-8163-ffd612dd0054",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1abda680-daf9-4909-b93b-31a8d0e4eef0",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b00e99fb-777c-476d-ba4e-d5de36c307fa",
+    "text": "NASDAQ is a global electronic marketplace for buying and selling securities.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_b00e99fb-777c-476d-ba4e-d5de36c307fa.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6e65ffb-65b0-4416-844f-73f28daa5357",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "49c24322-32ae-453f-b5e0-4259c5abcdc6",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c5b5577c-9a14-423f-aae6-d778b80a20d5",
+    "text": "<label>0</label> is the world's first <label>1</label> exchange.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "03dea327-ae2d-41a7-b17f-8fad8e4dcd8b",
+        "text": "currency",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aeb23f16-f526-439b-b477-145a0a96685f",
+        "text": "crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ce8c40b8-a145-470c-980b-8de710c39a0f",
+        "text": "NASDAQ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "852af20e-96d8-41f6-8dd5-a24216c3b0ac",
+        "text": "electronic",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "efcc9b96-5943-48b2-9be1-c6a84a776330",
+    "text": "NYSE is the world’s second-largest stock exchange by total securities value.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_7a5bb4e9-0b80-4d14-922b-dc133c0db4e9_efcc9b96-5943-48b2-9be1-c6a84a776330.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d29a08f5-8e0f-4309-bdbb-d24cc5ab260b",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ec1624aa-e66b-4b74-908d-864031d8064a",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f7431a69-415e-4a77-903e-1b1506f5a9e0",
+    "text": "NASDAQ is the world’s <label>0</label>-largest stock exchange by total <label>1</label> value.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "202d4a1e-5704-4180-9ad9-8a460225fcd6",
+        "text": "third",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9154f790-95d6-43cc-bced-f8206f486436",
+        "text": "fourth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3ee13e54-2f48-4133-a928-7b38da17dd08",
+        "text": "crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d03d8e95-4c10-42d7-98c2-f3e299c703ae",
+        "text": "second",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d105ac9f-de62-4f01-9832-aa1edcb0292d",
+        "text": "securities",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f7ad6751-9672-4c96-8c28-924ff0afa5b5",
+    "text": "NASDAQ opened for business on Feb. 8, ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d7ba940c-7dc3-4e6c-877a-d2f405e43894",
+        "text": "1971",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5ea36a3b-fdc2-4d43-9bac-82f825d97e4c",
+        "text": "1999",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9aaa3377-76e3-4966-acf9-351fbb4a06f5",
+        "text": "1817",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7702ca65-eb98-4fe0-88e1-464b93dbe00d",
+        "text": "2022",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,555 @@
+[
+  {
+    "id": "12bc6c8e-ea25-43df-9ec9-02a0e866615e",
+    "text": "De <label>0</label> wordt soms <label>1</label> genoemd omdat kopers en verkopers alleen zijn verbonden door <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "578a6117-e2ca-440f-96a2-812a24462c75",
+        "text": "effecten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "55b0c7f0-0a89-456f-a7c0-899692390ec9",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e53eb821-55cd-4716-8cce-1d7ec79aec4c",
+        "text": "op scherm gebaseerd",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "b7b82d1d-7550-41fa-9fcf-fdb904cad210",
+        "text": "computers",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "274e0dc3-3a6f-4228-a56c-00baea8fbeff",
+    "text": "De prijs van aandelen op NASDAQ is over het algemeen ...",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "40fe1680-6c2d-4496-a92a-84c1d8cb96c7",
+        "text": "goedkoop",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_274e0dc3-3a6f-4228-a56c-00baea8fbeff_40fe1680-6c2d-4496-a92a-84c1d8cb96c7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f01261c3-daff-46a5-ab3e-71ab7f890c31",
+        "text": "riskant",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_274e0dc3-3a6f-4228-a56c-00baea8fbeff_f01261c3-daff-46a5-ab3e-71ab7f890c31.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "67e0c95e-2fdf-45be-a951-e0587a9c4826",
+        "text": "vluchtig",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_274e0dc3-3a6f-4228-a56c-00baea8fbeff_67e0c95e-2fdf-45be-a951-e0587a9c4826.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "bc8d90ae-c97d-460a-85b8-203824f5f63c",
+        "text": "populair",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_274e0dc3-3a6f-4228-a56c-00baea8fbeff_bc8d90ae-c97d-460a-85b8-203824f5f63c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "282f12ad-952c-4963-8ed5-614346e02b92",
+    "text": "In welke uitwisseling worden de meeste technologische reuzen verhandeld?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "beedbb05-d83d-4fd7-ac55-2d35d69ccd4d",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_282f12ad-952c-4963-8ed5-614346e02b92_beedbb05-d83d-4fd7-ac55-2d35d69ccd4d.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ed3aaa75-1582-4067-ae17-f4a8a1534cb0",
+        "text": "Forbes",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_282f12ad-952c-4963-8ed5-614346e02b92_ed3aaa75-1582-4067-ae17-f4a8a1534cb0.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "74fa77d0-9d0f-45a9-9809-744380e607a1",
+        "text": "Groot bord",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_282f12ad-952c-4963-8ed5-614346e02b92_74fa77d0-9d0f-45a9-9809-744380e607a1.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "1190844f-d0a7-4d13-99a5-fd3a1f7527a5",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_282f12ad-952c-4963-8ed5-614346e02b92_1190844f-d0a7-4d13-99a5-fd3a1f7527a5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "65911c97-9835-4d04-8f06-01d025489f5e",
+    "text": "De NASDAQ wordt soms schermgebaseerd genoemd omdat kopers en verkopers alleen worden verbonden door computers.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_65911c97-9835-4d04-8f06-01d025489f5e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "95626a3e-91c9-4f96-a101-d6e63c42af9a",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2d7d260b-3990-4825-9464-4294c6a45985",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "66b4780a-6136-4f57-ac8b-7ba0ec6ee5a0",
+    "text": "Meer dan 5 miljoen transacties worden gemiddeld via de NASDAQ uitgevoerd.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_66b4780a-6136-4f57-ac8b-7ba0ec6ee5a0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d2b78dca-e6fc-416d-9fe4-cee9268ee8af",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7395f838-6f94-446f-ac49-5923a5592a25",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "729cf371-3e38-4895-9cf2-b0e6aab91bbd",
+    "text": "Welke bedrijven worden voornamelijk verhandeld op NASDAQ?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7ebecb5-92cb-4b8a-93ec-c084a5589f39",
+        "text": "kleding",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f1bdadd4-486d-4c01-8e16-e74efeb8be70",
+        "text": "publicatie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "04f6dcbe-d790-4893-a094-478233d1251f",
+        "text": "film",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "d2c018a9-5b46-4e7e-9a56-fdaa7b3a779c",
+        "text": "high Tech",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "7bc2eed0-93de-4cf8-b2d4-0c5fe3446e1c",
+    "text": "Wat zijn de \"Nasdaq Composite\" en de \"Nasdaq 100\"?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d9023051-c9b5-4427-8455-e92d8f443227",
+        "text": "indices",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_7bc2eed0-93de-4cf8-b2d4-0c5fe3446e1c_d9023051-c9b5-4427-8455-e92d8f443227.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "abdd1828-5175-4287-9ac7-e735f036ec48",
+        "text": "aandelen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_7bc2eed0-93de-4cf8-b2d4-0c5fe3446e1c_abdd1828-5175-4287-9ac7-e735f036ec48.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3930661d-45c7-4027-8ae2-d000c7c6d719",
+        "text": "auto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_7bc2eed0-93de-4cf8-b2d4-0c5fe3446e1c_3930661d-45c7-4027-8ae2-d000c7c6d719.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7383deae-13e7-40ea-9568-428c54384abe",
+        "text": "boeken",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_7bc2eed0-93de-4cf8-b2d4-0c5fe3446e1c_7383deae-13e7-40ea-9568-428c54384abe.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "83baaa4f-c7d8-44bd-b4fc-f850062e7073",
+    "text": "Om effecten op NASDAQ te verhandelen, hebt u een brokerage -account nodig.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_83baaa4f-c7d8-44bd-b4fc-f850062e7073.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ba9d0da9-4797-4fb6-8d1a-1cbbac3443fb",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fc384f5d-e9a8-402f-bdfc-00fab0f273a1",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8675270c-e528-46d0-8b4c-e2654e686e6a",
+    "text": "Om <label>0</label> op NASDAQ te verhandelen, hebt u een <label>1</label> -account nodig.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e06f06e7-d608-49dc-883f-69b6322550d5",
+        "text": "e -mail",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b62b9db6-1410-4bf1-ae96-7f9e9ca4a702",
+        "text": "effecten",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7ad9c683-92b2-4cec-8add-58fbcf3dccf5",
+        "text": "makelaardij",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8ad6dd90-eafb-4b34-80c4-2e529a4d8ab8",
+    "text": "De prijs van aandelen op NASDAQ is over het algemeen stabiel.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_8ad6dd90-eafb-4b34-80c4-2e529a4d8ab8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b367cf66-cef8-454a-a766-cdac7e269a5e",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fe26071c-093e-4723-ab71-39f6dbdaa8ae",
+        "text": "Vals",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8ece713c-498a-417b-a1a5-3600e788eef6",
+    "text": "De prijs van aandelen op NASDAQ is over het algemeen ...",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4328db2d-6425-4b6e-91b4-319ec2cd133b",
+        "text": "vrij",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ba59622f-68e2-4b01-9e19-d904c4a6a82a",
+        "text": "nieuw",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "858956f3-a74d-438c-a249-c0ef6858214e",
+        "text": "vluchtig",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "0f0ef15f-319a-4465-a008-c0eb4ab69166",
+        "text": "stal",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "b5c55be3-9ff1-4b3e-9e2b-c6b4f2b02e27",
+    "text": "NASDAQ biedt de \"NASDAQ <label>0</label>\" en de \"NASDAQ 100\" -indices aan.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8021fb6b-34a4-4dc7-a19c-edf0c02cdd79",
+        "text": "Aandelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05a48fb4-61b4-4843-83bf-953bc95a4a5c",
+        "text": "500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0c09dbfd-4ee4-4184-b993-b2bf91180f7d",
+        "text": "Technisch",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ac2ed195-9c10-4d46-b5f4-260c14a88eec",
+        "text": "Samengesteld",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "d1a55191-9490-427a-99b3-cfa37fd659a8",
+    "text": "Match woorden met afbeeldingen",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "876f9e06-ed2a-4256-895f-feb6b1943ba7",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "69307e95-e286-4c96-a8f9-74351e8b0147",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_d1a55191-9490-427a-99b3-cfa37fd659a8_876f9e06-ed2a-4256-895f-feb6b1943ba7.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7d5c64dc-740f-42d9-ba51-d8ea9b17e431",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_d1a55191-9490-427a-99b3-cfa37fd659a8_7132a9d9-5892-4c4a-976d-4b2d69dcd212.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7132a9d9-5892-4c4a-976d-4b2d69dcd212",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a64be3bb-2059-4c3c-9c0c-55831c003d9b",
+        "text": "beurs",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "caff99a8-a2cb-41fc-b4c4-f7c7f1dc52ce",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_d1a55191-9490-427a-99b3-cfa37fd659a8_a64be3bb-2059-4c3c-9c0c-55831c003d9b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "76da34f4-2d00-4341-b2f3-3975ac9a630c",
+        "text": "high Tech",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "6f0e5dab-5f94-4152-86d5-2096f6b89592",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_d1a55191-9490-427a-99b3-cfa37fd659a8_76da34f4-2d00-4341-b2f3-3975ac9a630c.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "7e6801d2-3603-4234-bf29-48dbd8190533",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_0a5b12ac-03ca-47b9-81f5-8ed5be4c25d2_3facdacd-2143-400f-9e90-c994bdc40e8b_d1a55191-9490-427a-99b3-cfa37fd659a8_701366da-d7fa-4479-bbdb-044eac86c716.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "701366da-d7fa-4479-bbdb-044eac86c716",
+        "text": "voorraad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "dcd8c9bd-c693-41a7-868d-bb927f1e0a41",
+    "text": "NASDAQ biedt de \"Nasdaq Composite\" en de \"Nasdaq 100\" ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a8883b8a-3a3c-497c-a34b-8467fc80589b",
+        "text": "auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "cea3dd01-3244-46b2-938e-ce1d0145ba18",
+        "text": "valuta",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "168908bb-0358-4d44-a437-1cd786d8189a",
+        "text": "boeken",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2efe7524-2aef-4173-925b-97f75e8f7256",
+        "text": "indices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  }
+]

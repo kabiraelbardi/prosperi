@@ -1,0 +1,500 @@
+[
+  {
+    "id": "00d2b194-2216-4300-a8a0-5a3823ecefa8",
+    "text": "I principali tipi di broker includono broker a servizio completo, sconto e robo-advisor.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_00d2b194-2216-4300-a8a0-5a3823ecefa8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6bfc1787-c04b-4b3f-95ea-4140ef1be5d5",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "50bc342c-5db9-48f7-a213-67a190be8d22",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "31704f2a-d20d-4966-a98c-ec167894012c",
+    "text": "L'importo che paghi per un broker viene effettuato dal livello di servizio che ricevi.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_31704f2a-d20d-4966-a98c-ec167894012c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f52d58e7-417d-4d75-9da8-777cb96fafe4",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e6f0306d-4f75-464f-ae88-c01d3465f256",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "62a8730d-7519-4cc6-a28f-e5e408bb1485",
+    "text": "Full-Service, sconto e robo-advisor sono i principali tipi di cosa?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "15012b33-8ac8-4958-8111-87878cd5704b",
+        "text": "Mercato azionario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_62a8730d-7519-4cc6-a28f-e5e408bb1485_15012b33-8ac8-4958-8111-87878cd5704b.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "62070246-9508-4d12-8139-939557485ba9",
+        "text": "Banche",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_62a8730d-7519-4cc6-a28f-e5e408bb1485_62070246-9508-4d12-8139-939557485ba9.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "91b73f1a-d4b9-422e-b13f-a72a6355bb7b",
+        "text": "Investitrici",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_62a8730d-7519-4cc6-a28f-e5e408bb1485_91b73f1a-d4b9-422e-b13f-a72a6355bb7b.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7ab75b48-fad0-41c3-b5e7-c483e20a543b",
+        "text": "Broker",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_62a8730d-7519-4cc6-a28f-e5e408bb1485_7ab75b48-fad0-41c3-b5e7-c483e20a543b.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "888ea2e0-8f7a-497d-9457-ccc9fd881a07",
+    "text": "Che tipo di broker ha commissioni più elevate ma una vasta gamma di servizi?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "52d40944-1ad8-44f8-a64b-204511d1e9ae",
+        "text": "Sconto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_888ea2e0-8f7a-497d-9457-ccc9fd881a07_52d40944-1ad8-44f8-a64b-204511d1e9ae.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "174e462d-d2be-4450-a553-75bfe1022c87",
+        "text": "I broker non forniscono questi servizi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_888ea2e0-8f7a-497d-9457-ccc9fd881a07_174e462d-d2be-4450-a553-75bfe1022c87.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ee1ce4b9-1116-4025-9bd9-fb9165aff559",
+        "text": "Robo-Advisors",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_888ea2e0-8f7a-497d-9457-ccc9fd881a07_ee1ce4b9-1116-4025-9bd9-fb9165aff559.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "73b30fae-1e2f-4a46-bc90-889dc5212198",
+        "text": "Servizio completo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_888ea2e0-8f7a-497d-9457-ccc9fd881a07_73b30fae-1e2f-4a46-bc90-889dc5212198.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8fe536ea-7ed2-4af8-8adb-1939654b561c",
+    "text": "I broker a servizio completo forniscono una vasta gamma di servizi.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_8fe536ea-7ed2-4af8-8adb-1939654b561c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "244e20da-e3a4-44f9-8cb5-a85d2542dacd",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "df3d3318-fb50-4181-8326-4380f8e4430b",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9024dce3-13ef-484a-9edb-9baea8456323",
+    "text": "Che tipo di broker offre commissioni basse ma una gamma limitata di servizi?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bb846900-ff22-4f2a-8189-6f3a7c997f41",
+        "text": "Immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "484bc4c0-58e8-4ab9-aa41-3b36206d055d",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1c148ac9-6124-44d1-82a1-5c8a37861e91",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ada6be1c-5519-4c32-b702-d6660e1d3471",
+        "text": "Robo-advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9e8dde2b-fa36-4dd9-8d9f-f2f57198230e",
+    "text": "I broker di sconto sono più adatti agli investitori che richiedono assistenza approfondita.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_9e8dde2b-fa36-4dd9-8d9f-f2f57198230e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "85a30704-1e5a-4191-87ee-6304b344a9ce",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fd6a6355-513e-4a5a-8ee7-280ffa893cab",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a8046d3e-ec45-4dbf-a68d-103550998435",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "10d77254-0b7b-4f6b-9ee7-eb45317b6321",
+        "text": "Broker a servizio completo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "baebb017-bff2-451a-a135-0ed0c2a44d3c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_a8046d3e-ec45-4dbf-a68d-103550998435_10d77254-0b7b-4f6b-9ee7-eb45317b6321.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a5e75095-4fea-4f66-b4eb-cd93ca402f93",
+        "text": "Broker di sconto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9f713912-11c2-43e4-be84-08e60b18ca0b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_a8046d3e-ec45-4dbf-a68d-103550998435_a5e75095-4fea-4f66-b4eb-cd93ca402f93.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "77e7f7f4-5176-47aa-bf7e-8736c0113466",
+        "text": "Robo-Advisors",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "f618a92f-7285-4f3c-82b3-60b67a0dbfa4",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_a8046d3e-ec45-4dbf-a68d-103550998435_77e7f7f4-5176-47aa-bf7e-8736c0113466.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "f34c2ffd-7590-410c-84d7-a3786113d4f8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_2dbb9124-4c55-4e5e-9019-0de92ea87de4_a8046d3e-ec45-4dbf-a68d-103550998435_a0cbae51-ee38-4e9b-aa9e-6d4684846846.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "a0cbae51-ee38-4e9b-aa9e-6d4684846846",
+        "text": "Mercato azionario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "afa9f250-f1c8-4350-87ca-1e91efb07d70",
+    "text": "I broker <label>0</label> forniscono una vasta gamma di servizi: gestione del denaro, assistenza fiscale, pianificazione pensionistica, ricerca e analisi di mercato.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80a74708-f88f-411b-92f2-d0b45234758f",
+        "text": "vecchia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0b6d8e01-8847-4d25-8c43-95adf503118b",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a18f1eac-3efb-4077-9d8c-a487e5d2e215",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "bfc98c2c-91cc-4788-ae24-355f5ff3a25f",
+    "text": "I principali tipi di <label>0</label> includono broker a servizio completo, <label>1</label> e robo-advisor.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2f637a68-8e12-4003-943d-4733affbf925",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ed3f86bc-0559-4603-a178-1c26d2672fd8",
+        "text": "investitrici",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e946b746-9433-4ef1-a560-4a3ee196cfdb",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "70e86f1a-cfd9-429c-8019-0f29aad1107c",
+        "text": "broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b312cfd1-5beb-430e-8d13-3c3e9fe573e7",
+        "text": "sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "dba3a120-75ad-48b7-a4a6-831bfbf8aacd",
+    "text": "I broker <label>0</label> offrono tassi di commissione bassi ma forniscono servizi aggiuntivi limitati.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c5c4d2e8-2704-43cf-a1a7-b395dee42146",
+        "text": "le tasse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "72454e94-2c96-480a-84ef-06a2ff3c5bac",
+        "text": "Servizio completo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ae00e56-4d57-4c7f-aa3b-33359cc6b017",
+        "text": "Sconto",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4cd2e12b-d6f7-4bbb-8455-459423695e1c",
+        "text": "commissioni",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e07181d6-2942-45e3-9d42-f11526b7e07f",
+    "text": "Le tariffe della commissione di una <label>0</label> sono interessate dal livello di servizio che ricevi.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "38d352b8-5654-4b56-884a-bcf8e190d165",
+        "text": "investimento",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ca1e670c-c593-4a01-a96b-e13412cc64b7",
+        "text": "azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b1afae93-3a60-4418-8aba-9d42757e0501",
+        "text": "broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e8083a11-d977-41af-b279-b512e97e149a",
+    "text": "Cosa non influisce sull'importo che paghi per un broker?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f6e07c9f-4e5e-4d3f-b71e-842852db00d2",
+        "text": "Grado di personalizzazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0d38b26a-4289-4452-9d20-cc7f1d0ab12e",
+        "text": "Livello di servizio che ricevi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bd272548-9870-4a7e-afa6-d15d81bbc117",
+        "text": "Nome del broker",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b83d17c5-d1a6-4eb0-ad11-8ccd317bf3a7",
+        "text": "Interazione direttamente con un essere umano",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

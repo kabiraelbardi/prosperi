@@ -1,0 +1,29 @@
+[{
+  "_id": {
+    "$oid": "642623f63bd005b6c4abc566"
+  },
+  "user_id": "642483974f679be6959c566b",
+  "click_count": 3,
+  "last_click_time": "Thu Apr 06 2023 13:31:17 GMT+0000 (UTC)"
+},{
+  "_id": {
+    "$oid": "6426f7045507fdeeb64b851a"
+  },
+  "user_id": "6422b87608a7cdf398726d9a",
+  "click_count": 10,
+  "last_click_time": "Fri Mar 31 2023 00:06:41 GMT+0000 (UTC)"
+},{
+  "_id": {
+    "$oid": "644869664579e6be28709a03"
+  },
+  "user_id": "642393def51e6af5c74c1dc0",
+  "click_count": 1,
+  "last_click_time": "Tue Apr 25 2023 23:59:34 GMT+0000 (Coordinated Universal Time)"
+},{
+  "_id": {
+    "$oid": "64516638619cc8a983e69645"
+  },
+  "user_id": "645165cd619cc8a983e69643",
+  "click_count": 2,
+  "last_click_time": "Tue May 02 2023 20:36:27 GMT+0100 (UTC+01:00)"
+}]

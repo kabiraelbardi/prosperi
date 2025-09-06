@@ -1,0 +1,513 @@
+[
+  {
+    "id": "0268cc63-7ee9-498c-9dd8-e03748c58b55",
+    "text": "L'allocation précise du capital par le commerce fractionnaire aide à le portefeuille L<label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3e7657b9-a8a3-41ba-b3ed-bc021e3b7d73",
+        "text": "développer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "974996e4-04c4-4a3a-82c2-f91e927de9a2",
+        "text": "augmenter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "94cff6bf-ba97-4416-be3f-d2a49c42e4c9",
+        "text": "grandir",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8bf5256c-a36f-44a6-b15c-dd9103ea224e",
+        "text": "diversifier",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "042d40fb-929d-4578-b8ab-93d6a15586bf",
+    "text": "150 des actions Amazon sont une part L<label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b3c976b6-616a-449b-ad0d-f1953c615b84",
+        "text": "fractionnaire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c3879b01-23f9-44c8-a04c-da4b3363fffb",
+        "text": "préférée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "962b71e5-4ad7-43e8-939b-c94d0a5c04d8",
+        "text": "ensemble",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "05f3df52-58bc-40ad-8b2e-8162917375ab",
+    "text": "Sélectionnez une part fractionnelle",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "698b7bcf-add2-4768-adbd-7ec36e4e254d",
+        "text": "20 $ en espèces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_05f3df52-58bc-40ad-8b2e-8162917375ab_698b7bcf-add2-4768-adbd-7ec36e4e254d.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2f39e5b7-2824-4ca6-9904-01f1806405ee",
+        "text": "100 stock de pomme",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_05f3df52-58bc-40ad-8b2e-8162917375ab_2f39e5b7-2824-4ca6-9904-01f1806405ee.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d41d82c5-c4c3-40b9-a93e-3e023601f5da",
+        "text": "15,5 $ en espèces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_05f3df52-58bc-40ad-8b2e-8162917375ab_d41d82c5-c4c3-40b9-a93e-3e023601f5da.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "30ca2aac-c7da-4088-bdf0-44265e92216f",
+        "text": "0,25 du stock Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_05f3df52-58bc-40ad-8b2e-8162917375ab_30ca2aac-c7da-4088-bdf0-44265e92216f.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "08dadd98-7cfd-48bb-aef1-96f93a5020cd",
+    "text": "Pourquoi envisageriez-vous d'acheter une part fractionnée?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "809df647-dd61-4f93-832e-a8d1b4cc5445",
+        "text": "Réduire le risque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7a75ecb1-51a1-40b5-87e8-544d1280d3f9",
+        "text": "Acheter un stock coûteux",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "0bcd5d5e-8079-4d38-b4a1-524f87bb8ec0",
+        "text": "Un revenu plus élevé",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9385cc55-b518-47e0-b14d-94b18aa75c40",
+        "text": "Commissions inférieures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "382956e9-8aa6-4592-9ecb-6529e51368c3",
+    "text": "Comment pouvez-vous acheter une action avec un prix de 150 $ pour seulement 5 $?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "956cd9bf-3e41-41af-8a3c-4121ebe98ed8",
+        "text": "Immobilier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_382956e9-8aa6-4592-9ecb-6529e51368c3_956cd9bf-3e41-41af-8a3c-4121ebe98ed8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0895ef29-2e81-4c21-8354-1f7ecf8121c3",
+        "text": "Actions fractionnées",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_382956e9-8aa6-4592-9ecb-6529e51368c3_0895ef29-2e81-4c21-8354-1f7ecf8121c3.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "edf3ddad-119d-48fb-b35e-e1e237600216",
+        "text": "Espèces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_382956e9-8aa6-4592-9ecb-6529e51368c3_edf3ddad-119d-48fb-b35e-e1e237600216.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "32070723-d906-46d8-a5a8-9153d2d83547",
+        "text": "Or",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_382956e9-8aa6-4592-9ecb-6529e51368c3_32070723-d906-46d8-a5a8-9153d2d83547.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "689df8ff-aca0-40a4-890b-543cf79c9dd3",
+    "text": "Les actions fractionnées sont un bon outil pour investir un montant L<label>0</label> spécifique.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "26c91b48-4d7a-49b8-ad55-5ccbb5546153",
+        "text": "actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9dd91ccb-acc7-41b4-8c51-7545e131a953",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6d4a477a-7c3e-46c2-8ab9-fc0176af4c87",
+        "text": "dollar",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "6ba10523-15fd-4afa-94dd-0b6e0e8f2c4c",
+    "text": "Qu'est-ce qu'une part fractionnée?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f9b9a199-0a20-455b-b213-6d6b9466823f",
+        "text": "Moins d'une part de capitaux propres",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e7415154-8dcf-4122-af2f-3d7d977f953d",
+        "text": "Faisant partie d'une entreprise",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "706af609-4e35-411a-bd45-2c095db30088",
+    "text": "Êtes-vous admissible à un versement de dividendes si vous tenez une part fractionnée?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "38f9ea11-65fe-4431-a65f-3572a0b0a5d5",
+        "text": "Oui",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f8ef9a08-7caf-4376-96cf-f24dc979c2a8",
+        "text": "Non",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "7f50b42a-3288-4949-bfa8-7ef6203f54c3",
+        "text": "Peut être",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "8f82f412-4de7-4c5c-b0fc-1208dd191d3f",
+    "text": "Une part fractionnée est inférieure à une part des capitaux propres.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_8f82f412-4de7-4c5c-b0fc-1208dd191d3f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e86374a2-8636-4541-af53-fadac772368d",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "71ae8bc4-8e87-4aa3-9c34-04d06dbcce21",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9f92adb5-1fe3-4a73-990f-1533490e2595",
+    "text": "Le trading d'actions fractionnel est une stratégie illégale et très risquée.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_1dbad39e-8624-44f1-8d5a-3640dd7a6347_7b8bac28-75d3-4ea1-a163-3a4a2c290b60_9f92adb5-1fe3-4a73-990f-1533490e2595.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4f0a56c4-351a-495e-bfea-a962b417caba",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d4565faf-6af4-4274-8137-473955a0eaa0",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "be23e42c-1a44-43e3-82f3-5c3a113fc8ce",
+    "text": "Chaque courtier propose-t-il des actions fractionnées qui se négocient?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eceb8740-9d55-4243-af9a-fac6919800b2",
+        "text": "Peut être",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9139b7d7-6245-4ccf-9ca1-25d1d49e405e",
+        "text": "Non",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4dcbf5eb-e141-436a-b1c2-f9d9ef85f24f",
+        "text": "Oui",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "e8627aae-f29f-4666-af65-3516efc7506b",
+    "text": "Le trading fractionnaire vous permet d'acheter des actions LLLR000 avec de l'argent <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "81f15657-f224-46fb-b584-47eeedd8a639",
+        "text": "abordable",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d6904468-f302-436a-ad7b-bc5de3ebcd27",
+        "text": "bon marché",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5714b8b-a8d5-4e05-8e98-d532ae7270d0",
+        "text": "risquée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8aef275c-a0fd-4455-b06e-cbc497585bf1",
+        "text": "coûteuse",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f6a82071-0030-457a-b6c3-36f17dc1153c",
+        "text": "petite",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f69f8c17-ffdf-460e-bd78-6101bfa7fdab",
+    "text": "Les actions de négociation L<label>0</label> vous permettent d'investir dans des sociétés que vous ne pourrez peut-être pas vous permettre le cours de l'action L<label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8616d7e6-79e8-4dc1-a83f-3b70127b686b",
+        "text": "partie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9396e5f1-e853-48ee-b7ed-3caa0cafa395",
+        "text": "ensemble",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "01bb233e-3347-4efb-bfa7-ff0166b4d04a",
+        "text": "fractionnaire",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "57778d87-9e0e-46c9-bcd8-fbb9d440c3f1",
+        "text": "complète",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fdaf97d1-bb28-492a-a57a-8edfaf78dfee",
+    "text": "Une part fractionnée est comme un <label>0</label> de pizza.Vous n'en possédez qu'une partie.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d89bb9c3-6914-4c5c-96df-abbd1a84a1a3",
+        "text": "Garniture",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0e37bdcf-abb6-48e4-ae30-8555ed0da4b7",
+        "text": "ensemble",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "43ebc47f-516c-4fa5-8f56-509997e9c92f",
+        "text": "sauce",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "907baf09-a5f3-4de0-9ec9-8f11549cdef9",
+        "text": "tranche",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

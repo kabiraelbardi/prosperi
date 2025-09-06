@@ -1,0 +1,34 @@
+{
+  "name": "prosperi-clone-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3001",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@chakra-ui/icons": "^2.0.17",
+    "@chakra-ui/react": "^2.5.1",
+    "@emotion/react": "^11.10.6",
+    "@emotion/styled": "^11.10.6",
+    "animate.css": "^4.1.1",
+    "bcryptjs": "^2.4.3",
+    "eslint": "8.36.0",
+    "eslint-config-next": "13.2.4",
+    "formik": "^2.2.9",
+    "framer-motion": "^10.3.2",
+    "mongodb": "^5.0.1",
+    "next": "13.2.4",
+    "next-auth": "^4.20.1",
+    "pigeon-maps": "^0.21.3",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-icons": "^4.8.0",
+    "react-query": "^3.39.3",
+    "react-select": "^5.7.2",
+    "recharts": "^2.5.0",
+    "yup": "^1.0.2"
+  }
+}

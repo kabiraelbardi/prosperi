@@ -1,0 +1,541 @@
+[
+  {
+    "id": "06de86ff-c516-472b-b1e8-a1c5d2cd4646",
+    "text": "Un portefeuille est une collection d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_7c21f38c-e7d7-46b1-b4d3-29066745cc1c_06de86ff-c516-472b-b1e8-a1c5d2cd4646.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "55180983-519c-4ca5-a271-758c93b78cd7",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "26f5c736-0978-41be-9e7e-f5a30a3f4330",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0ab72a39-9494-4d8f-96c8-bd57be0a77a1",
+    "text": "Le rééquilibrage est de restaurer un équilibre entre les actifs dans un portefeuille.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_7c21f38c-e7d7-46b1-b4d3-29066745cc1c_0ab72a39-9494-4d8f-96c8-bd57be0a77a1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "995f51f7-49f9-4280-9ca8-a1a8a02e3510",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7b8cfc5d-14b3-4701-a214-a243e774e3df",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2eaf9323-6517-44e9-bbfc-25d169d50ae5",
+    "text": "<label>0</label> restaure un solde entre les actifs dans un portefeuille.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "177f2598-6633-455e-b5c9-0d8f3cde528a",
+        "text": "Diversification",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e58be920-3f04-46ba-b221-7edbb7f795f0",
+        "text": "Allocation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5dbe29cb-0569-470e-ab69-4d7c72fec087",
+        "text": "Développement",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c62b0574-0455-4f4a-a54a-232f6b318180",
+        "text": "Rééquilibrage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3067e5f5-f154-4907-83d1-c9162f6f78b3",
+    "text": "Un <label>0</label> est un <label>1</label> des actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d21d3aed-0f2f-4c1a-95ff-d81f0bea7b60",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a7f1eaa5-b146-402e-9c61-2266d88b9fee",
+        "text": "Marché",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "59a8a90e-8d36-4393-bb29-d061477942c1",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "87e9fb40-4dee-4f48-85d7-38fd09d4b988",
+        "text": "Magasin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4fc7e600-6fe0-4b28-ac25-1c26eef5d187",
+        "text": "Portefeuille",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b341ad30-3211-44f4-b47d-b20f6e82d164",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5a53d184-0f26-403e-a032-ee5767374afa",
+    "text": "… Est une stratégie qui mélange une grande variété d'actifs pour réduire le risque de portefeuille.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1ccb795b-0e81-475c-b9eb-e65fae4e6c25",
+        "text": "Codage",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6ff83c17-345b-4d38-a0ef-f423acf541be",
+        "text": "Développement",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "16e7b474-376e-44ac-a405-7619ed297e71",
+        "text": "Procrastination",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a689a2a5-4067-4475-aee0-135489a510c8",
+        "text": "Diversification",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "64998963-501f-452f-95e2-8145804a7135",
+    "text": "La diversification est un <label>0</label> qui mélange une grande variété d'actifs pour réduire le risque de portefeuille.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0cc0ee61-e783-480f-a36e-602eedb824f3",
+        "text": "Clé",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b78dd14e-3cf1-41a5-85bb-a73801d62160",
+        "text": "Outil",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ec59817a-4d1b-4f71-906e-e72413d275d5",
+        "text": "Personne",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "138f7a1e-b421-4278-a460-ac7110cac868",
+        "text": "Objet",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c6e20275-f1aa-44f1-bed3-43be6b2c74ae",
+        "text": "Stratégie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9bb1e53b-b305-40b2-931a-8e93de0f61ed",
+    "text": "Le rééquilibrage est de restaurer un <label>0</label> entre les actifs dans un portefeuille.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5930437a-86c7-4d65-bd81-2d671ceba4e3",
+        "text": "Nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8e66a114-7d72-4466-a335-cbf82b7a7caf",
+        "text": "Amitié",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c4b98744-7d55-43b9-a978-f5f829f50355",
+        "text": "Frais",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "415bdaf5-1863-4da3-8473-e72958ef6187",
+        "text": "Équilibre",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a340386a-afc5-4186-9b9c-67b8cdff6e40",
+    "text": "Un <label>0</label> est une collection d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6bd05614-542e-4d92-b3c5-955e1e175534",
+        "text": "Espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f0e33c01-e934-4be4-abb2-dd6ba5c361e4",
+        "text": "Action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9108e4af-d216-4246-b52c-e3420bc95186",
+        "text": "Immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4a13711a-6ec0-4b5e-a04f-05560753e3ed",
+        "text": "Portefeuille",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "aec8f236-8fda-473a-8dd6-722a72980285",
+    "text": "La diversification est une stratégie qui mélange une grande variété d'actifs pour réduire le risque de portefeuille.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_7c21f38c-e7d7-46b1-b4d3-29066745cc1c_aec8f236-8fda-473a-8dd6-722a72980285.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "68b8b459-db51-4beb-9a74-6165c26a846b",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6ded49d0-2e79-4f50-a1e7-b9496951d106",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "afde76ee-5745-4787-b8b2-b5b5bca31ac5",
+    "text": "Un portefeuille équilibré et diversifié peut avoir 35% en <label>0</label>, 40% en obligations et 25% en actions étrangères.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc4c46e5-bd6b-4175-b7a5-005e5808ca0a",
+        "text": "Obligations",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "66cbcb0c-2f06-40b8-b8aa-2281bd8d3d99",
+        "text": "Actions étrangères",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e23821d0-a35d-419d-8b6d-71f309bc967c",
+        "text": "Stocks américains",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "b4f0078e-dfe9-491e-9a0e-8414258a5699",
+    "text": "Un portefeuille équilibré et diversifié peut avoir 35% des actions américaines, 40% des obligations et 25% en actions étrangères.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_7f4705d7-e180-4a20-93eb-87deddfdecd7_7c21f38c-e7d7-46b1-b4d3-29066745cc1c_b4f0078e-dfe9-491e-9a0e-8414258a5699.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d0b014ed-da51-4288-8d93-cdfdabdd6b44",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1e558798-8753-4f1c-a48e-c5f403634064",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c7bc5237-5e74-4c80-a4d4-bf2b0a521182",
+    "text": "Un portefeuille est un LLLR000 d'actifs financiers, tels que les actions, les obligations, les espèces et l'immobilier.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "63682a58-e5c3-44d2-b495-d142c8fb22d8",
+        "text": "Document",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba790234-cc9d-4233-87bc-2a6aedc0c0b0",
+        "text": "Magasin",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d06a0f70-6638-4f29-a2ad-fce1d2054b19",
+        "text": "Marché",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9e81a029-f376-4f18-a454-fd0d2045cb86",
+        "text": "Collection",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "dde4a3c5-9c16-4c2d-aa9e-e4deddd42713",
+    "text": "La diversification est une stratégie qui mélange une grande variété d'actifs au portefeuille <label>0</label> <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2749dc19-45eb-42b6-8d1b-d130ce2179f0",
+        "text": "Profit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "02903788-e862-47b1-bab4-9013a44fc8f6",
+        "text": "Maintient",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e0314852-258b-4113-974a-271445175e9d",
+        "text": "Augmentation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8cfe920a-01e4-4982-9f13-859605e42f30",
+        "text": "Réduire",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "edac7766-4018-4a9f-ba66-2f6f6130c489",
+        "text": "Risque",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f4c98682-b953-48cf-aec1-43a0f8244fa6",
+    "text": "Un portefeuille équilibré et diversifié peut avoir 35% des actions américaines, 40% en… et 25% en actions étrangères.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7d1d1137-8188-4cbf-be1f-e5bde1561af1",
+        "text": "Obligations",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "782cc6f3-c588-444b-8f86-3f9039ed7aff",
+        "text": "Stocks américains",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "faf8a683-48ee-4079-97f4-ad55d2fe012a",
+        "text": "Actions étrangères",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2b9cbcba-2ec9-4861-862b-7e1c41512214",
+        "text": "Aucune de ces réponses",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

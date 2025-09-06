@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  # mongodb service
+  mongodb:
+    image: mongo
+    container_name: Investor Academy-db-container
+    restart: unless-stopped
+    environment:
+      - PUID=1000
+      - PGID=1000
+    ports:
+      - 27017:27017
+    volumes:
+      - ./db:/data/db

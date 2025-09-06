@@ -1,0 +1,569 @@
+[
+  {
+    "id": "5ef8ca2f-b1c9-4a39-968c-8c2f0f209f52",
+    "text": "Aandelen, obligaties, ___, derivaten en beursgenoteerde fondsen alle handel op het grote bestuur.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8c66c518-5203-4810-a898-aa8d6aca88f0",
+        "text": "auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "08f9afca-9ab2-40a4-bc24-2f9d82e7fc4e",
+        "text": "beleggingsfondsen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "59bb92e2-1c83-46bd-a92f-c6a5caff6451",
+        "text": "cryptocurrencies",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "5fc31e13-08a8-46e0-827c-aa3d2a4a8aa7",
+    "text": "Aandelen, obligaties, beleggingsfondsen, derivaten en beursgenoteerde fondsen alle handel in het grote bestuur.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_5fc31e13-08a8-46e0-827c-aa3d2a4a8aa7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1a19a759-5805-4bf8-9349-7c9a7a5f0d49",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "943b9b29-a689-4ab6-bc21-a95d069c3fe4",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "84097c5f-cb22-4020-848c-fad288124666",
+    "text": "De opening van de <label>0</label> Stock Exchange maakte Wall Street synoniem met <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "18a82f20-6839-4d4a-a68b-a9a795a36dfe",
+        "text": "aandelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e2bfecfc-31a4-443e-b997-a2185c9338c1",
+        "text": "Empire State Building",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "96a98ae0-de47-4e13-ba58-0025b9bf7d03",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "70174ebc-023c-48f6-a798-ea95222b8934",
+        "text": "geld",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "8c076a92-94ca-42e1-910b-902068f0a9dc",
+    "text": "NYSE werd een openbare entiteit op 8 maart ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c1aa2129-3188-40fb-8106-b263f8c910b2",
+        "text": "2006",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b0c69923-cc10-484a-9fd7-e55b17bac588",
+        "text": "1906",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b93a0e64-3b81-4bd1-b5da-91b4e160611c",
+        "text": "2022",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "91dfdb8a-53b3-4a2d-b626-65062e2f4cac",
+    "text": "<label>0</label>, obligaties, beleggingsfondsen, derivaten en beursgenoteerde fondsen alle handel op de <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b18ff03f-c2a2-40dc-b0a8-8183cc5ed8b3",
+        "text": "Crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a7ebab77-53c2-40c5-8033-568464041fe8",
+        "text": "Auto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a6f7340-e00a-4215-a522-ee8db484c973",
+        "text": "Crypto -uitwisseling",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2c4f8581-17e2-492f-933c-0f37de5d2bd9",
+        "text": "Aandelen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c0dbead0-cfde-4f10-9307-6aafb4550692",
+        "text": "Groot bord",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9510fb3e-6a34-4f1f-9c3e-2f609ffc455c",
+    "text": "De term \"Big Board\" is afkomstig van de vroege dagen van NYSE toen handelsactiviteit handmatig op een groot bord werd bijgewerkt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_9510fb3e-6a34-4f1f-9c3e-2f609ffc455c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5aa63942-aade-4556-bae8-739e92c52cb5",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6ba2aaef-e004-4022-9e2f-2e17a32a064f",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a1d6036c-1b6e-4760-9e85-95eabd3c1d5c",
+    "text": "Match woorden met afbeeldingen",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "02235bfc-b120-4fea-be70-467cafa66e8a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a1d6036c-1b6e-4760-9e85-95eabd3c1d5c_37ad3af2-bf66-4350-a45f-46c38b30a345.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "37ad3af2-bf66-4350-a45f-46c38b30a345",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c8e7185d-c815-466e-832b-b8e9469470f8",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "413f8b3e-cec6-47da-8bb0-1d8f4b2db2e2",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a1d6036c-1b6e-4760-9e85-95eabd3c1d5c_c8e7185d-c815-466e-832b-b8e9469470f8.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "7a3612ed-2a00-40cd-ad83-fdaea342cb1d",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c1b775f4-f1dc-4554-a498-3c807768f47f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a1d6036c-1b6e-4760-9e85-95eabd3c1d5c_7a3612ed-2a00-40cd-ad83-fdaea342cb1d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3fe2f0b1-abed-4f1f-8798-70c5676c5acf",
+        "text": "London Stock Exchange (LSE)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "9e2ada9d-127e-4c94-b916-4dc44fbe00b3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a1d6036c-1b6e-4760-9e85-95eabd3c1d5c_3fe2f0b1-abed-4f1f-8798-70c5676c5acf.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f99e7c93-902c-49cc-8ed7-fd4411f38731",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a1d6036c-1b6e-4760-9e85-95eabd3c1d5c_53458ba0-4e38-4596-bb1c-9d406e6ca8f7.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "53458ba0-4e38-4596-bb1c-9d406e6ca8f7",
+        "text": "Shanghai Stock Exchange (SSE)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "a55c2e2b-6da7-457b-b34f-ed18f5ae3bab",
+    "text": "De term \"Big Board\" is afkomstig van de vroege dagen van NYSE toen handelsactiviteit handmatig op een grote ___ werd bijgewerkt.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a1685b63-e478-4d58-9554-cc95ce34e69a",
+        "text": "computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a55c2e2b-6da7-457b-b34f-ed18f5ae3bab_a1685b63-e478-4d58-9554-cc95ce34e69a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "39f18c7b-4388-4c98-8e03-21f4224b6815",
+        "text": "bureau",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a55c2e2b-6da7-457b-b34f-ed18f5ae3bab_39f18c7b-4388-4c98-8e03-21f4224b6815.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a1a44101-c199-4350-84dc-4040f1d90f1f",
+        "text": "bord",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a55c2e2b-6da7-457b-b34f-ed18f5ae3bab_a1a44101-c199-4350-84dc-4040f1d90f1f.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d0e25047-6b4d-45e6-ac38-df20c4df2dbb",
+        "text": "papier",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_a55c2e2b-6da7-457b-b34f-ed18f5ae3bab_d0e25047-6b4d-45e6-ac38-df20c4df2dbb.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b08d7c9d-6fa4-4f9c-97c7-af5ef5fd3a36",
+    "text": "Wat kun je kopen bij de NYSE?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "440fd8aa-32f0-4825-a126-d162fca6b9c2",
+        "text": "Appartementen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b08d7c9d-6fa4-4f9c-97c7-af5ef5fd3a36_440fd8aa-32f0-4825-a126-d162fca6b9c2.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "60405579-b858-48dd-af5a-cbb5b3baff79",
+        "text": "Aandelen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b08d7c9d-6fa4-4f9c-97c7-af5ef5fd3a36_60405579-b858-48dd-af5a-cbb5b3baff79.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "64232415-089c-4701-a1b8-bc6d7d6156b3",
+        "text": "Auto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b08d7c9d-6fa4-4f9c-97c7-af5ef5fd3a36_64232415-089c-4701-a1b8-bc6d7d6156b3.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6a428c78-e0e2-4cf7-9951-b160d59d21ca",
+        "text": "Crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b08d7c9d-6fa4-4f9c-97c7-af5ef5fd3a36_6a428c78-e0e2-4cf7-9951-b160d59d21ca.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b4a6cea6-e0f3-4c03-9588-f8fc5cd45310",
+    "text": "NYSE is een beurs in ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "921eed73-1ba5-4805-971c-5e5b1e3c55f4",
+        "text": "Tokyo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b4a6cea6-e0f3-4c03-9588-f8fc5cd45310_921eed73-1ba5-4805-971c-5e5b1e3c55f4.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a7f18cbc-3c36-4ac8-b4f1-da8bf0a97c37",
+        "text": "New York City",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b4a6cea6-e0f3-4c03-9588-f8fc5cd45310_a7f18cbc-3c36-4ac8-b4f1-da8bf0a97c37.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fd06ddda-ab1b-4974-9d11-2c13d10cf27e",
+        "text": "Amsterdam",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b4a6cea6-e0f3-4c03-9588-f8fc5cd45310_fd06ddda-ab1b-4974-9d11-2c13d10cf27e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "bd5e2ea7-2103-44af-8776-4cf6ae55fdad",
+        "text": "Londen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_b4a6cea6-e0f3-4c03-9588-f8fc5cd45310_bd5e2ea7-2103-44af-8776-4cf6ae55fdad.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "bb0f3756-8b81-49c6-9fb8-851956cca12a",
+    "text": "\"Lll000\" is de bijnaam voor de <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "edad0f79-1370-45cf-aef7-8a39bcdc9924",
+        "text": "Oerknal",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c87b5ddb-8766-46d3-bf33-599675091908",
+        "text": "Big Ben",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e904cbd4-60cf-4baa-944e-77fd0e426c39",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dc66ff59-bd04-4286-b429-38c59f400884",
+        "text": "Groot bord",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bbb95ab7-47d8-4e89-98da-74587a7f87e1",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e5ccea03-4981-491e-bd41-9957771c0af2",
+    "text": "De term \"___\" is afkomstig van de vroege dagen van NYSE toen handelsactiviteit handmatig op een groot bord werd bijgewerkt.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b6af536-7795-4a38-913f-a62414454fd6",
+        "text": "investeren",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "7b80001c-2973-4b43-9d7d-b76e75f9b1a9",
+        "text": "Groot bord",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9781b621-009a-4a5a-af8d-1e6f92395cb9",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "f2ebc127-cdbe-4172-9630-f55638ea7701",
+    "text": "NYSE is de grootste op aandelen gebaseerde uitwisseling ter wereld.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_f2ebc127-cdbe-4172-9630-f55638ea7701.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3a30869a-4a73-4549-9727-08aab26a2d58",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3bfc0fcf-264f-4433-8e5c-23dca7030275",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f531c2d7-c19b-45dc-8a3e-74df9e0ae67b",
+    "text": "Wat is de grootste op aandelen gebaseerde uitwisseling ter wereld?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d6ec663c-913f-46ff-8071-95b6426b9346",
+        "text": "Tokyo Stock Exchange (JPX)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_f531c2d7-c19b-45dc-8a3e-74df9e0ae67b_d6ec663c-913f-46ff-8071-95b6426b9346.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "80d57f70-977a-4141-83d1-b7632b8f65e7",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_f531c2d7-c19b-45dc-8a3e-74df9e0ae67b_80d57f70-977a-4141-83d1-b7632b8f65e7.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c74b2ca5-5e62-4327-b343-e136ce3869aa",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_f531c2d7-c19b-45dc-8a3e-74df9e0ae67b_c74b2ca5-5e62-4327-b343-e136ce3869aa.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "660b48bc-57d2-45f3-909a-6a9d6e76b8fc",
+        "text": "London Stock Exchange (LSE)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_97667804-a209-4efd-acfc-d3ebc940ab46_f531c2d7-c19b-45dc-8a3e-74df9e0ae67b_660b48bc-57d2-45f3-909a-6a9d6e76b8fc.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

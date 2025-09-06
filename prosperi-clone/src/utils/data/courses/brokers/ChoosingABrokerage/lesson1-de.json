@@ -1,0 +1,485 @@
+[
+  {
+    "id": "06ed2dc4-c2ea-4dde-803e-1b1837402aec",
+    "text": "Was müssen Sie wissen, um einen Broker zu wählen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e220a8b3-f78c-4660-bb9d-058e1ffa5f6c",
+        "text": "Ihre Lebensziele",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_06ed2dc4-c2ea-4dde-803e-1b1837402aec_e220a8b3-f78c-4660-bb9d-058e1ffa5f6c.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ba8b220b-af0f-4e23-ad3a-d08d32511a22",
+        "text": "Sein Name",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_06ed2dc4-c2ea-4dde-803e-1b1837402aec_ba8b220b-af0f-4e23-ad3a-d08d32511a22.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3382d567-ecb6-4a96-abdc-8c570a051419",
+        "text": "Seine Adresse",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_06ed2dc4-c2ea-4dde-803e-1b1837402aec_3382d567-ecb6-4a96-abdc-8c570a051419.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3ef83c88-ffae-4c82-a9c7-fede597294a4",
+        "text": "Ihre Investitionsziele",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_06ed2dc4-c2ea-4dde-803e-1b1837402aec_3ef83c88-ffae-4c82-a9c7-fede597294a4.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1f4c7d86-4bf5-4ff6-b7f4-0cca601426b3",
+    "text": "Überprüfen Sie immer, ob der Broker Ihnen es ermöglicht, Wertpapiere zu tauschen, die Sie handeln möchten.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_1f4c7d86-4bf5-4ff6-b7f4-0cca601426b3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "49095226-4cc1-410e-a66c-f6829042e809",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f2a4f98f-6ac1-416c-ada1-1d810e3ef567",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "419428eb-eaef-46e5-b89c-e1d9bc4870a7",
+    "text": "Makler sollten Versicherungen und Garantien von <label>0</label> haben, um Sie im Falle eines Unternehmensversagens und des Betrugs zu schützen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6e50a680-8433-4265-8425-b1a3d7d356a1",
+        "text": "Erfolg",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5eee1cd8-f9bc-4cd8-81b3-ff6653d12436",
+        "text": "Geld",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1873d2f4-4f9b-424a-8c00-031cb90014fb",
+        "text": "Schutz",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "605092ea-e5c6-4d44-98a6-76b362817b19",
+    "text": "Warum müssen Sie den am besten geeigneten Broker wählen, der auf Ihre Interessen zugeschnitten ist?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b54e793e-d236-4112-a300-8d876af9f9a3",
+        "text": "Freunde werden",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "82fd6381-b59c-4c64-b906-208dfa3332db",
+        "text": "Um den größten Teil Ihres Geldes zu bekommen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "3f629a14-4e12-48cb-a390-f77ccb5b8d63",
+        "text": "Ihn/sie zu heiraten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "428d51ba-a75a-4dcb-95de-ac1d21c3ae50",
+        "text": "Nichts des oben Genannten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "62d6de89-fd7d-4879-9bda-0f7616997d40",
+    "text": "Welche der folgenden Fragen ist nicht relevant, um vor der Auswahl eines Brokers zu beantworten?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cd110f59-6ecc-4e45-8a5f-3eebb6cf05ea",
+        "text": "Was ist dein Sternzeichen?",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "cfc5577c-b2e5-4722-a8e9-095e66a92d84",
+        "text": "Möchten Sie ein aktiver oder passiver Investor sein?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "730cc675-0c9b-48c2-b191-c486e06ad527",
+        "text": "Auf welche Art von Wertpapieren möchten Sie sich konzentrieren?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "457d2e4f-c660-4a4d-af6e-7c8ede76d71e",
+        "text": "Was sind Ihre Investitionsziele?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6631eef5-cf9d-4998-aa23-738b7dc99ebe",
+    "text": "Sie müssen einen geeigneten Broker basierend auf Ihren Zielen und Erfahrungen auswählen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_6631eef5-cf9d-4998-aa23-738b7dc99ebe.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aa16b1df-98c5-4819-a41f-45de79aa0903",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "89efba92-9f87-45b6-815e-a2c37e4d6be8",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "82a573ae-b93c-46e4-af76-eb361445a71f",
+    "text": "Um das meiste <label>0</label> für Ihr Geld zu erhalten, müssen Sie den meisten <label>1</label> -Broker wählen, der auf Ihre Interessen zugeschnitten ist.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "20faf04d-eba4-476f-8dbc-42582d522d45",
+        "text": "Persönlichkeit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d203e222-f363-4c41-b18f-68de4a3b3c3d",
+        "text": "teuer",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1d30fcaa-6b75-45fa-b1b5-b0f29f0c22eb",
+        "text": "Wert",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7847b4f5-d894-4fbe-98b4-d43f7df78741",
+        "text": "geeignet",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "84cb3610-c693-43cf-9995-5d0370f1fe40",
+    "text": "Sie müssen einen geeigneten Broker basierend auf Ihrem <label>0</label> und Ihrer Erfahrung auswählen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "55062ddc-b87b-47e7-aab4-6466e2884ced",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fd893745-b52b-4bd2-9e55-80fb6765dff6",
+        "text": "Persönlichkeit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "43a530c8-e22f-4144-b00f-dd6e16595109",
+        "text": "Ziele",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "976dbae1-bb25-4ebc-ae01-415754f10c25",
+    "text": "Welche der folgenden Fragen ist nicht relevant, um vor der Auswahl eines Brokers zu beantworten?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "44aeaf6c-38ce-45d7-a8c4-584790a54887",
+        "text": "Möchten Sie ein aktiver oder passiver Investor sein?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5bb0a84a-9a93-45f0-aad6-e8d921401c33",
+        "text": "Auf welche Art von Wertpapieren möchten Sie sich konzentrieren?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3c32e917-32d6-41f7-bd71-db6a738a3c1e",
+        "text": "Was sind Ihre Investitionsziele?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "dec133a7-abf4-4e24-ae3b-ef5081d5afac",
+        "text": "Was ist dein Sternzeichen?",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "97c6a678-d8e1-455e-83d2-aefb4eb0bb2e",
+    "text": "Makler sollten Versicherungen und Schutzgarantien haben, um Sie im Falle eines Unternehmensversagens und des Betrugs zu schützen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_97c6a678-d8e1-455e-83d2-aefb4eb0bb2e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3305b16a-2282-4451-ab99-feab53240eeb",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "840a0d27-a4cc-4e8d-8897-9bb5664bea8a",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ac979d81-5c75-4f14-b276-3a04a8a6a2e3",
+    "text": "Um das meiste Wert für Ihr Geld zu erhalten, müssen Sie den am besten geeigneten Broker wählen, der auf Ihre Interessen zugeschnitten ist.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_ac979d81-5c75-4f14-b276-3a04a8a6a2e3.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7ca4853b-bc0a-447d-b294-3cb8bb8100b0",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "95867c24-eace-4a7c-a048-cd61bfd8960e",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b6c6678b-0c1a-4cfe-9041-5a349693bced",
+    "text": "Überprüfen Sie immer, ob das <label>0</label> es Ihnen ermöglicht, Wertpapiere zu tauschen, die Sie handeln möchten.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "752bc5e3-622a-463b-a8da-8ffd42ee1d99",
+        "text": "Standort",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "580c06c8-35bd-4b7f-b314-0aa31caa0375",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "48031e55-a950-4760-a8bb-695a6e881583",
+        "text": "Maklerin",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c27d1bfc-3472-42e5-a3fd-d3a1cd6ac720",
+    "text": "Was sollten Sie überprüfen, um im Falle eines Unternehmensversagens und eines Betrugs geschützt zu werden?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cba6403f-9ebe-428e-b924-5093da4834da",
+        "text": "Nichts",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_c27d1bfc-3472-42e5-a3fd-d3a1cd6ac720_cba6403f-9ebe-428e-b924-5093da4834da.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9debb1b5-4f2e-461f-91a4-efba01db52f4",
+        "text": "Büro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_c27d1bfc-3472-42e5-a3fd-d3a1cd6ac720_9debb1b5-4f2e-461f-91a4-efba01db52f4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "13c86726-0dc0-4674-add2-697117e9c8e1",
+        "text": "Versicherung",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_c27d1bfc-3472-42e5-a3fd-d3a1cd6ac720_13c86726-0dc0-4674-add2-697117e9c8e1.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "841698a0-1393-404d-8901-9c56e3687c53",
+        "text": "Maklerausbildung",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_c27d1bfc-3472-42e5-a3fd-d3a1cd6ac720_841698a0-1393-404d-8901-9c56e3687c53.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fbcbbf1c-c7ea-4e49-ab6b-bd750e43c291",
+    "text": "Entscheiden Sie, ob Sie ein aktiver oder passiver Investor sein möchten und auf welche Art von Wertpapieren Sie sich konzentrieren möchten.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_4e9542dc-b2b0-4bdd-a69e-ad430e459a35_fbcbbf1c-c7ea-4e49-ab6b-bd750e43c291.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "118da423-e90c-4a8b-9093-2f5b43b45228",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "4c93f158-ec9f-499f-b962-cd6d234064f1",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

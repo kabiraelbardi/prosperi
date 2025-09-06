@@ -1,0 +1,520 @@
+[
+  {
+    "id": "018d1a35-ab90-4155-9848-02cc2094431b",
+    "text": "Lequel des énoncés suivants n'est pas sur laquelle est une redevance de courtage?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0eb3f918-153b-4206-9dae-5fcee6329987",
+        "text": "Charge fixe",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_018d1a35-ab90-4155-9848-02cc2094431b_0eb3f918-153b-4206-9dae-5fcee6329987.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "45a3cfb1-5935-4971-b9c5-9152949457c3",
+        "text": "Pourcentage de la transaction",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_018d1a35-ab90-4155-9848-02cc2094431b_45a3cfb1-5935-4971-b9c5-9152949457c3.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "39bccfbb-7836-4fd1-9e5a-0060908a0b2b",
+        "text": "Nom de stock",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_018d1a35-ab90-4155-9848-02cc2094431b_39bccfbb-7836-4fd1-9e5a-0060908a0b2b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "a216f6c3-ba4e-4193-ada5-2f638b7384dd",
+        "text": "Combinaison de deux",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_018d1a35-ab90-4155-9848-02cc2094431b_a216f6c3-ba4e-4193-ada5-2f638b7384dd.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0748827a-4e2d-4ea3-b74f-d98ed054d9ad",
+    "text": "Quelle est la valeur marchande totale des investissements qu'un courtier gère au nom des clients?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3c5eff95-05ab-46b0-bfa0-ff3e4c5b6d7a",
+        "text": "Stocks préférés",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ff6ca2be-7335-4291-a0aa-f1d102dcf23f",
+        "text": "Actifs sous gestion (AUM)",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "71e42974-15f6-42f6-87b8-adbc17bd873f",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "7d1eb8eb-ec18-449a-adde-abf84f6e2be5",
+        "text": "ETF",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "08e545c0-7691-42cc-acca-c9915acae7c4",
+    "text": "Les courtiers facturent <label>0</label> pour <label>1</label>, comme l'achat, la vente, la consultation, la négociation et la livraison.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "407350c7-c152-43d8-a590-0b5a76f93d16",
+        "text": "taxes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "27088b2d-7bae-422e-a53a-637447699319",
+        "text": "ventes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba6d8db1-1c68-4957-81d4-a9b00973e825",
+        "text": "frais",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "af1ee5e7-f79c-4dfe-9186-2cf32cd7be54",
+        "text": "prestations de service",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "098436ed-e4c4-458e-a4db-6a724c2f5579",
+    "text": "Quel type de frais varie en fonction de l'industrie et du type de courtier?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ea4a4a46-da94-4ab6-8444-6d25c05aa127",
+        "text": "Entretien",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "66188264-66fc-468f-9be1-f748f39c2afa",
+        "text": "Ventes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0a3261d6-9b95-4f9a-8d0d-f407355e7770",
+        "text": "Impôt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c880dca2-4ba0-40b5-836e-863dce8feb68",
+        "text": "Courtage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "284706a5-dfb4-4a12-afa4-bf7d2ec402e9",
+    "text": "Quelle est la valeur marchande totale des investissements qu'un courtier gère au nom des clients?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8514c411-99f7-4152-897f-7c0ac9f94c61",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_284706a5-dfb4-4a12-afa4-bf7d2ec402e9_8514c411-99f7-4152-897f-7c0ac9f94c61.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ca131a0b-c544-4ce2-9b43-ea777627d635",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_284706a5-dfb4-4a12-afa4-bf7d2ec402e9_ca131a0b-c544-4ce2-9b43-ea777627d635.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "af26dddd-7481-411d-a8df-de2a67ce7a0a",
+        "text": "Actifs sous gestion (AUM)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_284706a5-dfb4-4a12-afa4-bf7d2ec402e9_af26dddd-7481-411d-a8df-de2a67ce7a0a.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "29c4a163-ba5c-44e5-add7-0895139d454f",
+        "text": "Stocks préférés",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_284706a5-dfb4-4a12-afa4-bf7d2ec402e9_29c4a163-ba5c-44e5-add7-0895139d454f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3225b542-1510-4022-a1f6-2d2bea4e700d",
+    "text": "Les courtiers facturent des frais pour des services tels que l'achat, la vente, la consultation, la négociation et la livraison.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_3225b542-1510-4022-a1f6-2d2bea4e700d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c1f66924-b936-4626-a730-211cc12899fd",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5e616fdb-fcee-4605-b00a-545d51808a01",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5a52e842-3868-4108-aaba-251ba970e2aa",
+    "text": "La valeur marchande totale des investissements qu'un courtier gère au nom des clients est connue sous le nom d'actifs sous gestion (AUM).",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_5a52e842-3868-4108-aaba-251ba970e2aa.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "93eb501f-fae0-4e21-96ca-26acfe45abfe",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ad87aafb-dba7-4e14-949e-77d9b38749e9",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5e7bfadc-f767-4daf-a409-cffe8e13239d",
+    "text": "Des frais de courtage sont des frais ou des commissions qu'un courtier facture aux clients pour exécuter des transactions ou offrir des services spécialisés.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_5e7bfadc-f767-4daf-a409-cffe8e13239d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "564e49c5-4ceb-4cfb-839b-0265a70fbaff",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "30307bcf-6533-43f4-bc7d-fdb2df46aa21",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "632c886c-9717-43a4-9c72-6442b5d1bdea",
+    "text": "Lequel des services suivants n'est pas inclus dans les frais du courtier?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a1bc5dd1-4cd3-4880-bb2b-68d2fe519846",
+        "text": "Réunion",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_632c886c-9717-43a4-9c72-6442b5d1bdea_a1bc5dd1-4cd3-4880-bb2b-68d2fe519846.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5bb26c13-0f78-4cdf-9b2a-3d239fe42522",
+        "text": "Consultante",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_632c886c-9717-43a4-9c72-6442b5d1bdea_5bb26c13-0f78-4cdf-9b2a-3d239fe42522.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "5444179a-d46b-4710-8805-a26db8932b61",
+        "text": "Vente",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_632c886c-9717-43a4-9c72-6442b5d1bdea_5444179a-d46b-4710-8805-a26db8932b61.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "37ac3c17-777f-420c-b885-1179860990c6",
+        "text": "Achat",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_632c886c-9717-43a4-9c72-6442b5d1bdea_37ac3c17-777f-420c-b885-1179860990c6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8e00d8a0-31b7-4bd3-810a-7047420594e7",
+    "text": "Des frais de courtage sont des frais ou <label>0</label> qu'un courtier facture aux clients pour exécuter L<label>1</label> ou offrir des services spécialisés.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0e0bf464-4ab6-47fe-9842-a31d613093fd",
+        "text": "actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "47448b2f-edf7-4f80-aa6d-3e15a4ea9788",
+        "text": "impôt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "96fd4fe0-cdb6-4b11-86d5-9660441dbad7",
+        "text": "commission",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dc0af25b-b80d-445c-be2f-3748d48cc8e4",
+        "text": "transactions",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a0ea79c8-285e-4bfa-9f82-5fef3df0780b",
+    "text": "Les frais de courtage varient en fonction du <label>0</label> et du type de <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61197f85-313f-4be4-8b80-e518d040086b",
+        "text": "investisseuse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3fa53106-0c3b-4328-be2e-2ca2c13c9156",
+        "text": "qualité",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3dae0a7b-c5ed-4de4-853a-5143875e1aa0",
+        "text": "industrie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "06c13766-04ca-4532-91b0-3e1be2e77b65",
+        "text": "courtière",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "aef3dfc0-e46d-449e-820d-9019507ef284",
+    "text": "Les frais de courtage sont basés sur un pourcentage de la transaction, une charge fixe ou une combinaison des deux.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_9da069bf-5c76-4ed3-9090-cfb044a76176_aef3dfc0-e46d-449e-820d-9019507ef284.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5813b50a-2bdb-445d-9708-324a21b54822",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0e705f4d-52ae-4f4c-a4cd-36621bce9a36",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d10783b8-8e7b-4acd-8826-441b99458a88",
+    "text": "Les frais de courtage sont basés sur une <label>0</label> de la transaction, une charge L<label>1</label> ou une combinaison des deux.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "40cdb4b4-9f27-4a55-8190-ca33dcb4e870",
+        "text": "moitié",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "510cdd13-3c10-4a76-b9d3-7efd3e19e8d1",
+        "text": "portion",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a8cd04f-881d-4eff-95b0-1d422f0a3aa5",
+        "text": "pourcentage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "517c3cad-f600-43d0-96f2-997c7ee9f13f",
+        "text": "fixée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ef1902b6-3fdf-4d17-8eb3-678f3e666c03",
+    "text": "Qu'est-ce qu'un frais ou une commission qu'un courtier facture aux clients pour exécuter des transactions ou offrir des services spécialisés?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80f74b3c-9ffc-4dcf-b154-f758e45eed2a",
+        "text": "Frais de vente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e4be93c2-3741-4c72-9a42-b275930bb514",
+        "text": "Frais de maintenance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "13bd9c93-0b2f-4f5b-bb32-077d7226fd2f",
+        "text": "Frais de courtage",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "13d5da20-d561-4171-bc9e-231b36315f4a",
+        "text": "Frais de taxe",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

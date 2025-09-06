@@ -1,0 +1,534 @@
+[
+  {
+    "id": "06cf5e2d-e83a-407f-a31e-8060e508d4f0",
+    "text": "___ es un tema de las acciones de la compañía para una persona, entidad corporativa o un pequeño grupo de inversores.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2ace9308-6b9f-46fa-bcb0-87fc273984ca",
+        "text": "Colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/06cf5e2d-e83a-407f-a31e-8060e508d4f0_2ace9308-6b9f-46fa-bcb0-87fc273984ca.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e929b2e4-3570-4762-80b9-16eefda29dfa",
+        "text": "Problema de derechos",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/06cf5e2d-e83a-407f-a31e-8060e508d4f0_e929b2e4-3570-4762-80b9-16eefda29dfa.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d5dd3172-19a9-42f2-bc98-c55432178f6c",
+        "text": "Asignación preferida",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/06cf5e2d-e83a-407f-a31e-8060e508d4f0_d5dd3172-19a9-42f2-bc98-c55432178f6c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "72e163a3-ca9c-47b9-9047-848ecd029f75",
+        "text": "OPI",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/06cf5e2d-e83a-407f-a31e-8060e508d4f0_72e163a3-ca9c-47b9-9047-848ecd029f75.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "06f46012-7c9b-4129-b300-9f928a9bc639",
+    "text": "Una OPI ocurre cuando una empresa privada vende acciones al público por primera vez, un proceso conocido como \"ir público\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_06f46012-7c9b-4129-b300-9f928a9bc639.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bf69342d-8e14-477b-907b-d7c476e74150",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f290f4e0-7b57-436d-aa4c-2b07d00fd8a6",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "148b1643-ce99-4341-9c9b-af917b9c8e6a",
+    "text": "___ debe presentar declaraciones con la SEC y otras agencias.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1742edb6-3b19-439f-9f6e-5da698f0a988",
+        "text": "Mineras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "00ae8ac1-7269-4fe9-b60d-727c018b0095",
+        "text": "Fumadoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a110c662-c47c-4052-a5c5-e590bbb93d13",
+        "text": "Compañías",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "4ed15081-a683-4b58-968c-e25bee522c3b",
+        "text": "Bolsa de Valores",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1fbea1fb-3e4b-46a8-9d89-8806b307d46d",
+    "text": "Las empresas públicas deben presentar declaraciones con el <label>0</label> y otras agencias.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "25daa0a1-f126-4db8-95af-0bf7c2f86556",
+        "text": "cerrada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "07485602-64af-4c00-b617-43addb221089",
+        "text": "aprobada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "038ddf12-ada7-4442-841c-b3bc9d5e9260",
+        "text": "inversoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4beabd68-8e1f-457b-ac73-fa94d549b962",
+        "text": "SEGUNDA",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "534d7e34-5daf-4408-9c62-7720c0708f77",
+    "text": "La colocación privada es un tema de las acciones de la compañía para una persona, entidad corporativa o un pequeño grupo de inversores.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b63ab8e2-4a0a-47fb-aa9d-75204efbb954",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0001f92f-0b12-4a37-aa4c-bfa212188f7b",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5f9b4bbb-3092-4b07-8056-c3f331ef2a6f",
+    "text": "Después de completar el <label>0</label>, es decir, se venden todas las acciones o bonos, que se cierra <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "20d3cb13-eac2-4b13-bdb6-87bcdd672180",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8bf87c78-adb8-4cb9-af26-22ab62804c7a",
+        "text": "oferta pública inicial",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2cc037ed-ad25-4ed1-8782-1f5d12920f8c",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "631eeb3d-4dea-4a99-976d-2aa75609c4ae",
+    "text": "Las empresas públicas deben presentar declaraciones ante la SEC y otras agencias.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_631eeb3d-4dea-4a99-976d-2aa75609c4ae.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "97afdcee-25de-4706-a7d4-f879ad69ed23",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2640ab41-ea23-48a4-af3e-c5d85d3fb041",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "63a16af2-af23-4f63-b4c9-1e1501fb7637",
+    "text": "La oferta pública inicial (IPO) es cuando una empresa emite acciones de acciones al público por primera vez.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_63a16af2-af23-4f63-b4c9-1e1501fb7637.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2e252d8e-b24d-431d-b88f-124c41bba6ca",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1f1ee261-ef1b-490d-bb67-490eaea0a9ed",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "848cf7f8-1e1e-4ae9-b83c-e59905313fb9",
+    "text": "Palabras de combinación con imágenes",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d1015ede-11d2-40fe-8862-f4fa2cbb5543",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_848cf7f8-1e1e-4ae9-b83c-e59905313fb9_51b16f41-4c5e-4623-a922-8d2508289a62.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "51b16f41-4c5e-4623-a922-8d2508289a62",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4c71bb0c-f861-4ac4-b160-fca3bd20c32c",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bc7a9e61-ce49-462f-afbf-d9ccba84f81b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_848cf7f8-1e1e-4ae9-b83c-e59905313fb9_4c71bb0c-f861-4ac4-b160-fca3bd20c32c.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2d635800-15ff-40fc-a9c2-a899b01d450b",
+        "text": "colocación privada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "53ab129b-ff10-4331-b2f4-98f6c8f37b23",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_848cf7f8-1e1e-4ae9-b83c-e59905313fb9_2d635800-15ff-40fc-a9c2-a899b01d450b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "ffd5567d-947e-46f0-8452-1dd3d073adae",
+        "text": "OPI",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "51037b1b-c050-45ca-a2c6-3a507e3af877",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_848cf7f8-1e1e-4ae9-b83c-e59905313fb9_ffd5567d-947e-46f0-8452-1dd3d073adae.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "9f21d689-7334-4f77-b23b-c86f5549858a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_848cf7f8-1e1e-4ae9-b83c-e59905313fb9_7ea6eacd-0634-446b-895a-8ab98b2481b6.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "7ea6eacd-0634-446b-895a-8ab98b2481b6",
+        "text": "editora",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "9bf53a86-cbfc-43a7-af8c-9a40b1fbe503",
+    "text": "___ es un tema de las acciones de la compañía para una persona, entidad corporativa o un pequeño grupo de inversores.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4c930fd5-f77f-4532-befe-b2c2337b54a6",
+        "text": "Producto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3e182dd0-f03c-4302-a133-734d67d18be9",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "35d9ba0c-cdce-42c8-8082-1aff09941e78",
+        "text": "Colocación privada",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "57be7154-dd58-4d9f-b5e2-3ed3359df7f9",
+        "text": "Centro comercial",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c3694fe8-f86d-4746-88fa-9c53b1d85a59",
+    "text": "Los inversores generalmente pagan menos por valores en el mercado primario en comparación con el ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3776261-ceea-460a-ae4e-158dfc16c98f",
+        "text": "bolsa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_c3694fe8-f86d-4746-88fa-9c53b1d85a59_f3776261-ceea-460a-ae4e-158dfc16c98f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "04af2cdc-ba7c-4070-8cb3-667e560a2d4d",
+        "text": "mercado secundario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_c3694fe8-f86d-4746-88fa-9c53b1d85a59_04af2cdc-ba7c-4070-8cb3-667e560a2d4d.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "dd0e79da-2184-4e3c-a5e0-4b7f5f588859",
+        "text": "Oferta pública inicial (IPO)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_c3694fe8-f86d-4746-88fa-9c53b1d85a59_dd0e79da-2184-4e3c-a5e0-4b7f5f588859.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9467b23f-b825-4814-9b5a-83c073e793eb",
+        "text": "colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_c3694fe8-f86d-4746-88fa-9c53b1d85a59_9467b23f-b825-4814-9b5a-83c073e793eb.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "cdc82a1e-3a4d-446a-a973-46a040015567",
+    "text": "Una oferta pública inicial, o IPO, es un ejemplo de una seguridad emitida en un ___",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7b74ba28-0cf9-4b14-b833-7bd346407348",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "52def832-ff17-46b7-a36e-82749db48784",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5ce23c2f-4c5d-46d4-8d0b-89fa667b63aa",
+        "text": "minería",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "aa07339d-616b-49c2-86ac-ac92dd6d8fe7",
+        "text": "intercambio criptográfico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "e45fe3eb-a8fc-4256-972d-a212291195ba",
+    "text": "Los tipos de problemas de mercado primario incluyen un <label>0</label>, una colocación privada, un <label>1</label> y una asignación preferida.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9f1cb846-40a0-424a-85e6-1fe1597434eb",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3b09b1f5-80a0-4902-9a14-a38f8684fe5e",
+        "text": "OPI",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "15134586-6df3-4287-bbaf-222ffcc3dbb6",
+        "text": "problema de derechos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ffd1a29b-b94c-45a4-9c34-a1d2818598f0",
+    "text": "Una OPI ocurre cuando una empresa privada vende acciones al público por primera vez, un proceso conocido como ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5782c6b-16f8-479e-8f97-b095f8f77b55",
+        "text": "\"hacerlo público\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_ffd1a29b-b94c-45a4-9c34-a1d2818598f0_b5782c6b-16f8-479e-8f97-b095f8f77b55.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e2d164ef-c7ed-4dc9-9d17-a00e38dba98a",
+        "text": "\"Ir privado\"",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_91398cd6-5edc-4e91-a96e-050df79daa74_ffd1a29b-b94c-45a4-9c34-a1d2818598f0_e2d164ef-c7ed-4dc9-9d17-a00e38dba98a.svg",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

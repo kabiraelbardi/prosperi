@@ -1,0 +1,562 @@
+[
+  {
+    "id": "2ac9edbc-a679-404e-a196-7374894ac778",
+    "text": "Le borse di borsa, come la Borsa di New York (NYSE) e il ___, sono mercati secondari.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d271b99c-64cb-4b12-a8b0-a60bee0b2a49",
+        "text": "eBay",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_2ac9edbc-a679-404e-a196-7374894ac778_d271b99c-64cb-4b12-a8b0-a60bee0b2a49.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c123d6bf-c6f4-4614-b223-92b081c7cf06",
+        "text": "IPO",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_2ac9edbc-a679-404e-a196-7374894ac778_c123d6bf-c6f4-4614-b223-92b081c7cf06.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f85a82d8-4193-4835-aa42-7feddd32b297",
+        "text": "Nasdaq",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_2ac9edbc-a679-404e-a196-7374894ac778_f85a82d8-4193-4835-aa42-7feddd32b297.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5e171323-b0bc-4a8c-9d29-659a1596bc83",
+        "text": "Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_2ac9edbc-a679-404e-a196-7374894ac778_5e171323-b0bc-4a8c-9d29-659a1596bc83.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "32bd1d84-369a-42f7-9296-3dd8d104bee2",
+    "text": "Abbina le parole con le immagini",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d151960b-f766-4e33-88fc-02d06f1df81f",
+        "text": "Nyse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9f520be0-3635-49bb-83ce-7a4828cb8883",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_32bd1d84-369a-42f7-9296-3dd8d104bee2_d151960b-f766-4e33-88fc-02d06f1df81f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "23839f4e-bdc8-49cf-96f8-f83bf4b0c72d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_32bd1d84-369a-42f7-9296-3dd8d104bee2_78f362be-eab1-4210-8ce8-03569a952681.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "78f362be-eab1-4210-8ce8-03569a952681",
+        "text": "Nasdaq",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e27f2459-0190-4802-9396-1d1b8a053701",
+        "text": "stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "08aab0e2-5d12-4282-9be0-f93ded3e3fb3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_32bd1d84-369a-42f7-9296-3dd8d104bee2_e27f2459-0190-4802-9396-1d1b8a053701.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6096a289-dbaf-4dcf-bb86-4cff976365fa",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_32bd1d84-369a-42f7-9296-3dd8d104bee2_26337fe0-bcff-4592-b971-765e003a7f86.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "26337fe0-bcff-4592-b971-765e003a7f86",
+        "text": "investitrice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "49343903-bb21-4771-8602-8f991e58fc2c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_32bd1d84-369a-42f7-9296-3dd8d104bee2_4aa2b565-999e-4a6d-b302-226d4c147dd3.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "4aa2b565-999e-4a6d-b302-226d4c147dd3",
+        "text": "mercato secondario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "4792bc49-2c73-4d4b-a947-752f8b2b49e8",
+    "text": "Le borse di borsa, come la Borsa di New York (NYSE) e il NASDAQ, sono ___ mercati.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "58b7c78f-2ef0-4950-84da-c23beb18067b",
+        "text": "terziaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "98a0fefe-8d4d-4ba0-8080-4e7a7e6b9b71",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d5aa1373-687f-48a7-9e85-c03a096cc61d",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "99a6d3b5-cf0e-4c59-ae19-2fa93157921e",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4ec40c4f-6054-46dc-a3af-492702c58c4f",
+    "text": "Esistono diversi tipi di <label>0</label> secondari, ma <label>1</label> sono uno dei titoli più comunemente scambiati.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "38208c8d-c2e6-4b55-95f4-60d4850602f1",
+        "text": "automobili",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a7077871-90ba-4507-8f3f-d0315bd3e558",
+        "text": "mercati",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "06b0865b-b64a-4735-8271-a928d9609ee6",
+        "text": "stock",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5ccbf599-98b8-4881-8d6b-65ac1bea526b",
+    "text": "Il mercato ___ guida il prezzo di un'attività verso il suo valore effettivo attraverso la legge della domanda e dell'offerta.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e128aa5-0900-4417-897d-5c8984430d2b",
+        "text": "immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a25eee87-bc33-48af-b0c3-5ca208047802",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "bc09de9b-025f-4a2e-a9b1-574f763f9de2",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "24365748-e3a3-43d9-8b43-6345a72adf93",
+        "text": "drogheria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "8a7bff4f-6c23-4a04-aedc-275fc8e542fe",
+    "text": "Il mercato <label>0</label> guida il prezzo di un'attività verso il suo valore effettivo attraverso la legge di <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "837647cd-d2da-45fa-a587-ac8af588f886",
+        "text": "attrazione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "485d4cf3-9029-4df0-90fe-4bd9643a841b",
+        "text": "gravità",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6f74b747-12f3-48c5-8519-c67589ef625f",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "98412466-03ea-47b8-b784-98f857f1bbbe",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "8c8d5cb4-7f76-4924-b4a4-9ab41ecf43f6",
+        "text": "domanda e domanda",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "92c7f1cf-ea41-444b-a79b-2d93ea8a72ed",
+    "text": "Lo scambio di investitori con <label>0</label> anziché con gli emittenti nei mercati <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "27d8d110-79ef-4b58-b7d7-2bd41acf8776",
+        "text": "nessuno",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "620fa7b1-0e6c-4c69-955b-5fdacfad5a8d",
+        "text": "primaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "74713524-b073-4171-8f0d-bf2617cbf7a0",
+        "text": "l'un l'altro",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2eb53f87-9c85-4309-a558-d43c336a1ecb",
+        "text": "secondaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a04199aa-5194-483a-9d9b-f43c0359e2d0",
+    "text": "Gli investitori acquistano e vendono titoli che detengono già sul mercato secondario.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b8f95ee4-d6c5-4d60-b5bf-44336974099d",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5e45d6f8-8261-4682-950e-901ab76fc5e0",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ae1b2794-d0e0-4c46-b3cb-c02df9d0b61c",
+    "text": "L'utile di ogni vendita va al ___, non alla società che ha emesso il titolo.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b167bf3-4393-462f-bc7d-7a889bbf5e3d",
+        "text": "Acquisto di investitori",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d1e776ca-4756-4060-ad96-8a001c1ece05",
+        "text": "banca",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d9ca3b11-17ee-41f7-9791-d18576375ceb",
+        "text": "broker",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e8d68e2a-ac31-4319-adf9-d1d00b442918",
+        "text": "vendere investitore",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b5bcc958-95a2-4a82-9009-e9465e5c8d5f",
+    "text": "Il mercato secondario è quello comunemente indicato come \"mercato azionario\".",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_b5bcc958-95a2-4a82-9009-e9465e5c8d5f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f613d934-52f2-48fc-b31a-08087395cc8d",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "553c48c9-fcb6-47c9-993b-049a6666d2ff",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bb04181a-502a-4d7e-b5b6-415a9a7c4d20",
+    "text": "Chi trarrà profitto dalla vendita se vai a acquistare azioni Amazon (AMZN) da un investitore chiamato Sam nel mercato secondario?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ec2c2e03-536b-4ac6-8a1d-c7d807986c6e",
+        "text": "Amazon",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_bb04181a-502a-4d7e-b5b6-415a9a7c4d20_ec2c2e03-536b-4ac6-8a1d-c7d807986c6e.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6f6816cf-03d8-4709-ae97-57aa426bab73",
+        "text": "banca",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_bb04181a-502a-4d7e-b5b6-415a9a7c4d20_6f6816cf-03d8-4709-ae97-57aa426bab73.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "40019622-428c-46ab-8b26-4eb3892818b8",
+        "text": "Sam",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_bb04181a-502a-4d7e-b5b6-415a9a7c4d20_40019622-428c-46ab-8b26-4eb3892818b8.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "49a00295-41c0-4290-9bc2-4366dcabd687",
+        "text": "Voi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_bb04181a-502a-4d7e-b5b6-415a9a7c4d20_49a00295-41c0-4290-9bc2-4366dcabd687.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c4a27664-809c-42be-9a53-faa4a7f3ebc5",
+    "text": "Il mercato secondario guida il prezzo di un'attività verso il suo valore effettivo attraverso la legge della domanda e dell'offerta.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_c4a27664-809c-42be-9a53-faa4a7f3ebc5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f709706f-dcce-4ac6-9d4f-6efc84298614",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5895ba94-fc3e-4827-ab22-83c7b90fa2bc",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "da09ecde-0dc4-4852-b498-96cf35476b91",
+    "text": "Esistono diversi tipi di mercati secondari, ma le obbligazioni sono uno dei titoli più comunemente scambiati.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_da09ecde-0dc4-4852-b498-96cf35476b91.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "367b3758-8a61-4486-b46a-494254b49489",
+        "text": "Vera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b5f4d7fb-84f8-419f-970f-a9a07e4d0e49",
+        "text": "Falso",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e87b0fca-5913-43a0-9a5d-11f0dd250981",
+    "text": "Il mercato secondario è come acquistare ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac88cbc9-0c9c-4463-8c12-da4d92697bdf",
+        "text": "vestiti di seconda mano",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_e87b0fca-5913-43a0-9a5d-11f0dd250981_ac88cbc9-0c9c-4463-8c12-da4d92697bdf.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ff7b5d9a-3fdb-4b4f-bac6-2c405a9d278b",
+        "text": "un nuovo computer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_e87b0fca-5913-43a0-9a5d-11f0dd250981_ff7b5d9a-3fdb-4b4f-bac6-2c405a9d278b.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "53ea7052-7e55-40e3-8650-8f7a4ff81c3f",
+        "text": "un gattino",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_e87b0fca-5913-43a0-9a5d-11f0dd250981_53ea7052-7e55-40e3-8650-8f7a4ff81c3f.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "592c55a9-a092-40fe-9b68-2a1d2899ec38",
+        "text": "drogheria",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_72baa761-cfeb-41fd-ba25-2564af775f05_0cdc626e-7e01-4837-8941-eab71a7a269a_e87b0fca-5913-43a0-9a5d-11f0dd250981_592c55a9-a092-40fe-9b68-2a1d2899ec38.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

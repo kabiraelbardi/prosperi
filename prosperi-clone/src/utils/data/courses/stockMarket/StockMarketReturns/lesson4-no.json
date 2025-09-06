@@ -1,0 +1,555 @@
+[
+  {
+    "id": "1c7061f2-31ee-48c4-bc26-bd75d9aca179",
+    "text": "Det er ___ på plass for å unngå et aksjemarkedskrasj.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5664a131-3036-4e02-8ddf-242ff743e739",
+        "text": "sikkerhetstiltak",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_1c7061f2-31ee-48c4-bc26-bd75d9aca179_5664a131-3036-4e02-8ddf-242ff743e739.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "599ee2ee-801f-4748-beb7-a0cc73da0aa5",
+        "text": "Lover",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_1c7061f2-31ee-48c4-bc26-bd75d9aca179_599ee2ee-801f-4748-beb7-a0cc73da0aa5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "92d7600d-d764-410e-a856-af97423b7768",
+        "text": "papirer",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_1c7061f2-31ee-48c4-bc26-bd75d9aca179_92d7600d-d764-410e-a856-af97423b7768.svg",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "78c57895-f1f0-4223-8c07-4e25925a49db",
+        "text": "grenser",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_1c7061f2-31ee-48c4-bc26-bd75d9aca179_78c57895-f1f0-4223-8c07-4e25925a49db.svg",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "2b6989ba-4883-43cb-9aef-f1029f8d731e",
+    "text": "Det er beskyttelsesregler for å unngå et aksjemarkedskrasj.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_2b6989ba-4883-43cb-9aef-f1029f8d731e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a8d2cc4f-ff72-423f-91fc-54d5986a4821",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a2a8c586-b8bd-4923-a4ee-5c62f4569751",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2c208982-d0b8-4969-bf8b-3456716e338f",
+    "text": "Hvilke selskaper førte til Dotcom -boblen i 2001?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9e27df83-8f70-49d6-94bb-129db18c9264",
+        "text": "energi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_2c208982-d0b8-4969-bf8b-3456716e338f_9e27df83-8f70-49d6-94bb-129db18c9264.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8ca457c0-f0e9-45e6-8273-d2ab77864104",
+        "text": "eiendom",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_2c208982-d0b8-4969-bf8b-3456716e338f_8ca457c0-f0e9-45e6-8273-d2ab77864104.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ab363c9f-17d0-47cb-9204-7a94cbe709d6",
+        "text": "helsevesen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_2c208982-d0b8-4969-bf8b-3456716e338f_ab363c9f-17d0-47cb-9204-7a94cbe709d6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fa65a353-a136-4c6a-a6aa-8734864d83f1",
+        "text": "teknologi",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_2c208982-d0b8-4969-bf8b-3456716e338f_fa65a353-a136-4c6a-a6aa-8734864d83f1.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "45ad9386-a4ef-4966-b6cb-97ac3c6396d8",
+    "text": "<label>0</label> tapte over 500 milliarder dollar under Black <label>1</label> -krasjet i 1987.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b042913f-5f68-488c-96ee-61c966b5f801",
+        "text": "fredag",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5196ef89-01db-4036-ab93-c3e9e978504d",
+        "text": "DJIA -indeks",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a7204ca7-e545-45eb-8e06-f9ada30be552",
+        "text": "mandag",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4ef0b4f2-8442-465d-9002-aff4f26ec5f6",
+    "text": "Match ord med bilder",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3a3789a9-9a32-4f45-b569-ad0236d25b9e",
+        "text": "Den store depresjonen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b928ea93-aabb-4936-90eb-7fda0d3ad503",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_4ef0b4f2-8442-465d-9002-aff4f26ec5f6_3a3789a9-9a32-4f45-b569-ad0236d25b9e.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "2f76e0da-f024-4d9a-8d34-c89e6d82ed55",
+        "text": "Svart mandag",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1a41ceb6-d650-497c-9a11-ffb8a392693f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_4ef0b4f2-8442-465d-9002-aff4f26ec5f6_2f76e0da-f024-4d9a-8d34-c89e6d82ed55.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "13059384-682e-4c6d-9870-00f26fad38c0",
+        "text": "Dotcom Bubble",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3bd4b4a1-a417-4216-a72f-04d8c85a53fd",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_4ef0b4f2-8442-465d-9002-aff4f26ec5f6_13059384-682e-4c6d-9870-00f26fad38c0.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "1289ae74-99ed-4c1e-8ee7-76eceef81aca",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_4ef0b4f2-8442-465d-9002-aff4f26ec5f6_8b1039fe-f8e4-4c3f-859e-38e2d55cf14d.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "8b1039fe-f8e4-4c3f-859e-38e2d55cf14d",
+        "text": "2008 krise",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "d244da7c-4101-4883-9a0a-a1bf90f18f4b",
+        "text": "COVID-19",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "2d79f1b5-206c-4f76-8358-940d4c39bdb0",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_4ef0b4f2-8442-465d-9002-aff4f26ec5f6_d244da7c-4101-4883-9a0a-a1bf90f18f4b.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "62a8d2ab-23f4-4e71-8594-a6995ebc5819",
+    "text": "På grunn av økningen i investeringer i internett- og teknologiske aksjer, dannet ___ boblen.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "245d6903-b188-4f24-8dde-63ab5657a51f",
+        "text": "aksjemarked",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a553b632-6f01-4b4c-988a-76ca5224cd8a",
+        "text": "panikk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b565af16-7249-4305-9caf-0fd879d2507e",
+        "text": "dot-com",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "075390ff-9c9b-42c4-914b-fbf553961cc4",
+        "text": "teknologi",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6c0c00b0-514e-4daf-b353-d4a40a2ce994",
+    "text": "Det er <label>0</label> på plass for å unngå et aksjemarkedskrasj.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7dd987be-c57c-4da3-8e4a-e7885c08a0fa",
+        "text": "avslå",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "76991c4b-4bdc-4266-9876-de89e8b8910f",
+        "text": "krets",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0d17d4e6-82de-4758-81ec-6eb8d9ec5191",
+        "text": "sikkerhetstiltak",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "77a141ff-3871-4656-9c11-92b162575ac8",
+    "text": "På grunn av Covid-19 Coronavirus-pandemien i <label>0</label>, opplevde aksjemarkedene en nedgang i <label>1</label> Market-territoriet.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "992100ed-d183-4a72-94a8-adbafd4d96ac",
+        "text": "okse",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b265e0e4-ddc0-407b-8ab7-1575fed08153",
+        "text": "2020",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "074da1dc-c734-4add-9f76-153648dad921",
+        "text": "Bjørn",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "843fce28-ef31-48d9-9b7a-4f2341e43b6e",
+    "text": "Aksjemarkedet kom tilbake og 18. august 2020 traff ___ rekordhøyde.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "352aba5b-c09b-4ac1-a5d1-c209860a456d",
+        "text": "S&P 500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_843fce28-ef31-48d9-9b7a-4f2341e43b6e_352aba5b-c09b-4ac1-a5d1-c209860a456d.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "497f7bdb-5af4-4b9b-b18a-d4b8483290d5",
+        "text": "gullpriser",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_843fce28-ef31-48d9-9b7a-4f2341e43b6e_497f7bdb-5af4-4b9b-b18a-d4b8483290d5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b95792bf-d3df-4dad-86be-414804c6a0f8",
+        "text": "krypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_843fce28-ef31-48d9-9b7a-4f2341e43b6e_b95792bf-d3df-4dad-86be-414804c6a0f8.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6f9b14a1-c6b4-418c-9057-96a320edbc10",
+        "text": "oljepriser",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_843fce28-ef31-48d9-9b7a-4f2341e43b6e_6f9b14a1-c6b4-418c-9057-96a320edbc10.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "881e04ee-3823-418e-8ce4-9708d9c95b15",
+    "text": "På grunn av ___ pandemien opplevde aksjemarkedene en nedgang i markedet for bjørnemarkedet.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "07c2d0f7-fe11-4ed7-a8ec-8fe18b8129cf",
+        "text": "koronavirus",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "de600609-9577-45e0-92cd-136e7a16d6d0",
+        "text": "Svart død",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "360923ce-d1f5-45be-babb-ff455b8b9eb3",
+        "text": "kolera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6daae7f3-145b-46be-bd84-c02f12120b22",
+        "text": "influensa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9f6daed8-8125-4cfd-8d23-3671f7e59041",
+    "text": "Black Monday (1987) var også i stor grad forårsaket av investor Panic.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_9f6daed8-8125-4cfd-8d23-3671f7e59041.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8a4bd7b9-d285-4b00-8c08-bed705cc45de",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ca3c2112-56a8-4052-9a48-39b2f91d6221",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "bb091f0e-cb9f-4f82-ad55-99fc1913fc41",
+    "text": "16. mars 2020, på grunn av fremveksten av koronaviruspandemien, var fallet i aksjekursene så plutselig og dramatisk.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_c304c8fe-d316-480f-b90d-04e2e0b24649_e71d0a7b-40e4-4367-9673-53fc109500e7_bb091f0e-cb9f-4f82-ad55-99fc1913fc41.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a3d2f84a-ad4e-4990-add7-c43ac91ccc82",
+        "text": "Falsk",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1f9b344f-f249-4317-ba0f-e755dd4f47ec",
+        "text": "ekte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c5fff14c-dd3e-4399-8721-decd2eae2031",
+    "text": "Markedet ___ kom tilbake og 18. august 2020 traff S&P 500 rekordhøyder.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "84e0c04a-6600-4bf0-bb9d-363f002da7fe",
+        "text": "krypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "78e136dd-1c41-47e8-a4d3-1a4fd4140792",
+        "text": "dagligvare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "086ebd9d-8ee9-4047-b091-1836a2f32162",
+        "text": "lager",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8ec32b5e-dfeb-42c4-8532-6d47769737c6",
+        "text": "eiendom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c7b4eba3-e1bd-4ef4-bf92-d51ac366177e",
+    "text": "16. mars 2020, på grunn av fremveksten av ___ pandemien, var fallet i aksjekursene så plutselig og dramatisk.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b87ccabd-9200-4622-be73-a0e3dd18ca6a",
+        "text": "influensa",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bab57506-b625-4709-8962-3931fdd0e615",
+        "text": "kolera",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8002626b-feef-448d-8841-e20c6a0fcce6",
+        "text": "Svart død",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a7769ab5-51a9-41a5-b50c-5d9c7ff927db",
+        "text": "koronavirus",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,582 @@
+[
+  {
+    "id": "09955e3b-b5a1-40a9-90ce-3fbd80247255",
+    "text": "جزء من الملكية في الشركة هو الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_09955e3b-b5a1-40a9-90ce-3fbd80247255.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2095310a-7bd1-449b-bdd2-596c13bfa949",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f76744b1-9efd-4e1f-b90c-5ce78984d934",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0e81a0bc-1831-4dc8-a298-9f4903357565",
+    "text": "قطعة من <label>0</label> في الشركة هي <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aeaecf87-68c7-4f02-ba01-5d3f5e932d84",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6fb822d4-1b86-4249-a047-8ba5d1764451",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b82af4ba-1438-447c-805f-0afaf7f28cf3",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "cb859819-28f6-4e78-af92-2f7b6be7a374",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "1b94c678-b526-4014-9cf7-159fade6c236",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0f83c81e-9e5d-4734-99dd-c2e3d318fc22",
+    "text": "حدد أسهم/حصة من شركة عامة",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "712e6806-bb8f-4192-b1dd-f2ee7d7126d9",
+        "text": "عملة مشفرة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_712e6806-bb8f-4192-b1dd-f2ee7d7126d9.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "50eabbf0-6cc0-4564-a2bf-509ad2e28e64",
+        "text": "Netflix",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_50eabbf0-6cc0-4564-a2bf-509ad2e28e64.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "03c6381f-9af9-4eaa-a522-8af2264a1963",
+        "text": "زيت",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_03c6381f-9af9-4eaa-a522-8af2264a1963.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0a417981-3309-446d-b34e-9677d681ab6d",
+        "text": "العقارات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_0a417981-3309-446d-b34e-9677d681ab6d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "229c6c8a-0172-405a-a541-a770c8e014ce",
+    "text": "جزء من الملكية في الشركة هو <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "832905b0-6862-4b79-abfe-6f099bc5da36",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fc3aef6e-46dd-4f90-8e21-11c54595b5cf",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3839d6b1-c05e-4b6b-bde4-f41491dd396a",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "16dde4da-df3d-4da3-9f8f-d9cb5d6e5274",
+        "text": "ملكية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "82888810-71fd-4ed9-b51e-70e80c98f83f",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "283294cf-5809-4948-8917-d72187e0f088",
+    "text": "عندما ترغب شركة تجارية في التوسع وتتطلب أموالًا إضافية ، يمكن أن تصدر <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd1386eb-7c88-41dd-8d6e-2bd030b79f60",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d32b71f3-fa37-464d-b0f9-965940f32bf2",
+        "text": "تقرير مالي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d16ad4f7-9458-40c0-add6-6eea3a7bc9e3",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa8a06f9-6532-4cef-97bd-03890f14f76d",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "370811ed-b6cd-4641-b89e-5635bc0e952f",
+    "text": "يمكن للشركة إصدار <label>0</label> إذا كانت بحاجة إلى تمويل إضافي للتوسع.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "25162e4d-516d-4ec4-ac50-c64a5b73e601",
+        "text": "أرباح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6c2066d0-2ab6-4e06-89db-ba13301abc5f",
+        "text": "تقرير مالي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "51a04ea0-6054-4577-b7dc-68bf2149a55a",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "34727cc6-1281-40aa-93c6-277b2a2e1b9e",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5ef914bb-9d51-4766-acda-dbc9d83059de",
+    "text": "حدد أسهم/حصة من شركة عامة",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "07019808-ab79-407d-993d-af55d4df23bc",
+        "text": "نقدي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_07019808-ab79-407d-993d-af55d4df23bc.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "460d4ef4-b715-4658-8879-14270d3e7c54",
+        "text": "قمح",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_460d4ef4-b715-4658-8879-14270d3e7c54.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f9b4bd18-6136-4ae9-acfd-8f5bb8f55605",
+        "text": "تفاحة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_f9b4bd18-6136-4ae9-acfd-8f5bb8f55605.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "65de3f86-c5c7-4318-97ef-9857f884394e",
+        "text": "دَين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_65de3f86-c5c7-4318-97ef-9857f884394e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "673efbfe-f7d2-4aa4-869b-abd969129123",
+    "text": "<label>0</label> والأسهم هي شروط قابلة للتبديل.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2db08834-deb7-40b3-a780-f3d36ea18c38",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c098c749-f190-4956-968c-5c52a7a16f01",
+        "text": "صناديق الاستثمار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "38ae3ce8-7334-4ade-b7d8-4eaffcee339d",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "61b64ca8-1c03-4747-aa0f-85f2f2fdfbd1",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "694fdffd-d117-412a-90d3-2008727954c9",
+    "text": "عندما ترغب شركة تجارية في التوسع وتتطلب أموالًا إضافية ، يمكنها إصدار الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_694fdffd-d117-412a-90d3-2008727954c9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7529dc0-1450-4de3-ac96-2828b6c4b56d",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1873bb4d-24e3-4352-9976-1fdc322a2cb8",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "83288781-e6a5-432a-973b-eb16815452cd",
+    "text": "بوند هو جزء من الملكية في الشركة.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9d9598b4-6240-4221-af16-b504c27f9cf6",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5e2cac43-a041-4dfb-82cb-dd9c818e6404",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "84348040-cc80-4d52-8ae0-07efdeb29bb5",
+    "text": "الأسهم والأسهم شروط قابلة للتبديل",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_84348040-cc80-4d52-8ae0-07efdeb29bb5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ff3b8b1a-d7c7-4c1c-aa0e-7a55663f83a6",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c8874bdb-b4c1-4eeb-98cf-276aff7a36fe",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b2118492-34b4-4b1f-8815-e91c034a2cb1",
+    "text": "حدد أسهم/حصة من شركة عامة",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61e0c76a-96a4-41fe-8fd9-d7445a8fbacc",
+        "text": "ذهب",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_61e0c76a-96a4-41fe-8fd9-d7445a8fbacc.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "79ab70da-9bee-4f62-8328-26e41f2dc87d",
+        "text": "عملة مشفرة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_79ab70da-9bee-4f62-8328-26e41f2dc87d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2ffd5b73-824a-4cac-8712-12eeac6bcb01",
+        "text": "تسلا",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_2ffd5b73-824a-4cac-8712-12eeac6bcb01.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "cb21a93a-3277-4e72-86c0-9d115902443f",
+        "text": "نقدي",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_cb21a93a-3277-4e72-86c0-9d115902443f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c85d30d2-cf70-4e51-9dd3-3afeb0b0b460",
+    "text": "تسمى جزء من الملكية في الشركة:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b9c50e6-06f2-4b31-bbb0-0f235e3508f7",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c85583af-1717-4516-8c50-922e42cb93e8",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ebbbbd88-5968-49a0-800f-9d37b402252d",
+        "text": "دَين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9067380c-1569-4abc-a1e4-ce178687bd3d",
+        "text": "مخزون",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d21eeb6c-3e96-45f3-a204-7ff62c51c4eb",
+    "text": "عندما يريد شركة <label>0</label> وتتطلب <label>1</label> ، يمكن أن تصدر <label>2</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f3c70fbd-ebfa-44c8-a768-21c6cb8db51f",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5434d79d-ca06-453b-ae92-4d59e90ae052",
+        "text": "يغلق",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "46fbb718-9a74-4018-aac8-dd847f33e2d3",
+        "text": "يوسع",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "97ac1013-64bd-425d-9353-9c5909d60308",
+        "text": "أموال إضافية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "8776d7d4-6140-4162-9a94-812bd2f75bae",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "f7dc2502-ac6a-4d73-8b2f-5e7c595b8a31",
+    "text": "الأسهم و <label>0</label> هي مصطلحات قابلة للتبديل.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "944e7620-f710-494d-8e0e-e7216c2601ac",
+        "text": "ذهب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "abd7e8be-6023-4474-ba6c-3809e1882feb",
+        "text": "صناديق الاستثمار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ba478b08-ac32-46d1-ae06-fc6f682d94a1",
+        "text": "نقدي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c97e2a6b-4689-40d6-b707-e135f0237521",
+        "text": "تشارك",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

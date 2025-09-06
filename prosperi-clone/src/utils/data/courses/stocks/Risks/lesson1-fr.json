@@ -1,0 +1,576 @@
+[
+  {
+    "id": "30c24c43-2225-4689-83fb-7a004eab0e47",
+    "text": "Que devraient considérer les investisseurs lors de la sélection des actions?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7b897239-d2ca-46af-b9a7-a2c87a9c3ed1",
+        "text": "Risque",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_30c24c43-2225-4689-83fb-7a004eab0e47_7b897239-d2ca-46af-b9a7-a2c87a9c3ed1.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b3e2ac7f-3287-48e4-a419-e5e990810e5d",
+        "text": "Pomme",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_30c24c43-2225-4689-83fb-7a004eab0e47_b3e2ac7f-3287-48e4-a419-e5e990810e5d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "980f6fa7-ef22-4ef8-bf4d-3ee034f545bf",
+        "text": "Humeur",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_30c24c43-2225-4689-83fb-7a004eab0e47_980f6fa7-ef22-4ef8-bf4d-3ee034f545bf.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d4f82acb-83a1-4f27-bd6f-bc1416c7f6cc",
+        "text": "Température",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_30c24c43-2225-4689-83fb-7a004eab0e47_d4f82acb-83a1-4f27-bd6f-bc1416c7f6cc.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "385c4761-ccca-49fa-ac58-2919dbbaac13",
+    "text": "Il est important que les investisseurs débutants soient conscients du stock <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a6e78360-5e2a-4821-bf86-ae940713da26",
+        "text": "stratégie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a9cea4a-18b5-4200-8344-42d88c540f65",
+        "text": "lier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8dcb431c-7bcc-4f50-82ca-223eabbd660e",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "63b0e220-a8d6-4c4f-8616-0e14abe7cdbe",
+        "text": "climat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dc362075-c1ab-452d-b1ae-e4bd3835038c",
+        "text": "des risques",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "4684094f-0bac-426c-a38e-593f05d45c49",
+    "text": "Que devraient considérer les investisseurs lors de la sélection des actions?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6324ba51-0c3b-4adc-9981-487cef7c449e",
+        "text": "Risque",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_4684094f-0bac-426c-a38e-593f05d45c49_6324ba51-0c3b-4adc-9981-487cef7c449e.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fbe61487-7add-4fac-b4bd-f854475f61d4",
+        "text": "Nvidia",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_4684094f-0bac-426c-a38e-593f05d45c49_fbe61487-7add-4fac-b4bd-f854475f61d4.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ff47e1a7-599f-4a12-9724-1ce2f9ff43a6",
+        "text": "temps",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_4684094f-0bac-426c-a38e-593f05d45c49_ff47e1a7-599f-4a12-9724-1ce2f9ff43a6.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d32ca9ec-be79-410c-a262-9ebd6e22c275",
+        "text": "Position du soleil",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_4684094f-0bac-426c-a38e-593f05d45c49_d32ca9ec-be79-410c-a262-9ebd6e22c275.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4ed63737-6614-4880-80fb-de70270d0841",
+    "text": "La volatilité est la quantité de <label>0</label> d'un stock peut changer sur une période de temps.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "507ce260-ebe0-4274-ba69-aa24c931635e",
+        "text": "profit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "031413c6-f6be-4507-b070-174bdc7c466a",
+        "text": "nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8e8b4abe-b921-43c2-924a-10f6a531c3cc",
+        "text": "couleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ec928cdf-aa4a-43a0-bf4d-676013970a1d",
+        "text": "téléscripteur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "401d7737-8d67-4ff9-93b6-de442f9459d1",
+        "text": "prix",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "680555c4-7348-41d7-a216-5e00f9b60709",
+    "text": "C’est <label>0</label> que les investisseurs débutants sont conscients des risques.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "43527515-14d8-46ab-bb25-788808c653aa",
+        "text": "inutile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "95abd41b-a56d-4347-b132-ae126a2bdc33",
+        "text": "bouleversante",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "57a1552b-0ab8-4575-b75f-af4bc56e83c5",
+        "text": "neutre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd7f68fb-9c4b-46bb-bd8e-637afe29dd32",
+        "text": "intéressante",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aeb9ec7c-c241-44b3-a068-c60769c26075",
+        "text": "importante",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "8584d0e1-bc68-43de-9b57-20bf39c5aac3",
+    "text": "<label>0</label> est la quantité de prix d'un stock peut changer sur une période de temps.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5101c003-deaa-479e-b90c-93bae7036ef8",
+        "text": "Diversification",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "06819f4e-dc0f-44b6-8ff5-fb0327753843",
+        "text": "Prévision",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f7d53dbc-5192-419a-bd87-370302767b30",
+        "text": "Allocation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2173ee69-cb1d-42d1-8e3b-16ff45b3e3ca",
+        "text": "Volatilité",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "88e0d29b-d555-4b04-9709-ae17fe23c390",
+    "text": "Que devraient considérer les investisseurs lors de la sélection des actions?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4f718ed2-10cb-4660-afb3-c062a184a41b",
+        "text": "Tesla",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_88e0d29b-d555-4b04-9709-ae17fe23c390_4f718ed2-10cb-4660-afb3-c062a184a41b.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3ce21518-c5df-415d-9446-70ea80b504a5",
+        "text": "Temps",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_88e0d29b-d555-4b04-9709-ae17fe23c390_3ce21518-c5df-415d-9446-70ea80b504a5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b47282ba-2046-4527-bc62-ea8601e44eac",
+        "text": "Risque",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_88e0d29b-d555-4b04-9709-ae17fe23c390_b47282ba-2046-4527-bc62-ea8601e44eac.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "454772ed-d3fb-40a3-8b9f-bc009e0a1037",
+        "text": "Humeur",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_88e0d29b-d555-4b04-9709-ae17fe23c390_454772ed-d3fb-40a3-8b9f-bc009e0a1037.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9b6357bc-b220-4fba-a456-93140d569816",
+    "text": "Il est important que les investisseurs débutants soient conscients des risques de l'action.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_9b6357bc-b220-4fba-a456-93140d569816.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "19aeb5b7-7a96-441b-81ec-5d83af013da8",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b755a97a-dfbd-41ea-ab55-6e46145db3e7",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a0beb4f1-29e4-42c8-92d5-d683681615eb",
+    "text": "Il est important que les investisseurs débutants soient conscients du….",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ccd72fc4-3b8e-4ce6-acf6-79b9d6daf5ef",
+        "text": "stratégie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "976ffa5f-a276-4d0f-beca-d56bcf5c21cd",
+        "text": "lier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3592f6d1-08fd-4831-882e-65526b2a1595",
+        "text": "climat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "40bfd6ed-83f1-4191-8485-6ba4b273cc2a",
+        "text": "des risques",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "833a0e2f-9d28-4df2-b47e-303ed9f7389f",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "ad5bb454-50a5-4d23-9ce9-3feadcfd6874",
+    "text": "Lll000 est la quantité de lll111 d'un stock peut <label>2</label> sur une période de temps.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2618b9bb-81f7-40fe-ac12-a49d2915bf21",
+        "text": "nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a7513bd-4b60-48ea-89f8-9fa7dd171593",
+        "text": "rester",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "33be0774-4b61-4817-937f-82f8db6b34f4",
+        "text": "Diversification",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "887d7593-2181-4ff9-9c2c-09400c14fa10",
+        "text": "Volatilité",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b2e3c98d-c314-44f3-b8ad-223315e3ca44",
+        "text": "prix",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ba504b0b-dafb-4bc6-8891-1352bbd2942a",
+        "text": "changement",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "bfb8fc9f-3a8e-49e1-9567-a93c73099456",
+    "text": "La volatilité est la quantité que le prix d'un stock peut changer sur une période de temps.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_bfb8fc9f-3a8e-49e1-9567-a93c73099456.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "dd4627c6-8b77-4189-8456-f28606e733de",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f2e92068-0de9-441a-815c-3baf910bed5f",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c6d63b89-54cd-4234-87da-4d8aa5ad2190",
+    "text": "Si le prix d'une action ne change pas beaucoup, il y a une faible volatilité.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ff31ddab-cf41-47cb-bffb-37d5e1d4cbeb_7fad5afc-a558-417a-a8b4-fd654fe5d6f1_c6d63b89-54cd-4234-87da-4d8aa5ad2190.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d1bf47dd-b1cd-4315-8634-cddff9b9166a",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c708ce36-8018-4a95-b21a-0d834b18bf66",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e42341e8-7460-479c-81a4-3184b364070c",
+    "text": "Si le prix d'une action ne change pas beaucoup, on l'appelle:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c62c33eb-c9d3-4355-8178-1965deec8c1f",
+        "text": "la stabilité",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ad7a2e98-3c75-44ad-a6a6-103c57c8da28",
+        "text": "basse volatilité",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "d7dd2b0f-325f-4eca-92b8-dcaffa1b5535",
+        "text": "volatilité élevée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c8bff1c3-b1b0-494b-aaaa-46aef08c7154",
+        "text": "augmenter",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f5ab4e72-615f-4abc-868e-85723872b7d6",
+    "text": "Si le prix d'une action lll000 beaucoup, il y a une faible volatilité.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "31c8abfd-6dfa-4c3c-96be-c990b3132eef",
+        "text": "augmentation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9e2ae0cf-3d1c-4384-a074-99b7f7850cc2",
+        "text": "diminution",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6f305603-d3b8-432e-a6f4-4f30b1eabb24",
+        "text": "changements",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "be579385-8d64-4c15-9c29-af9894ea6c87",
+        "text": "ne change pas",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

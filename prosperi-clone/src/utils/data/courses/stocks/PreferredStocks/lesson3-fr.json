@@ -1,0 +1,632 @@
+[
+  {
+    "id": "041b5426-c627-4565-b40f-146dde9663e7",
+    "text": "Le stock préféré est généralement livré avec peu ou pas de droits de vote",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_041b5426-c627-4565-b40f-146dde9663e7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "74981886-f112-4f71-b150-59873b34b141",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1f1b2f8a-7b62-4bb4-bae4-86b9d4ddf378",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "09846d46-1095-4802-9a79-94cea4a4be7d",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d8961cfc-0e54-4015-b801-94da74b0cdde",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "fb20c2a8-61fb-47e3-be18-4cad50b4a74c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_09846d46-1095-4802-9a79-94cea4a4be7d_d8961cfc-0e54-4015-b801-94da74b0cdde.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "840d655a-ed89-4251-8f7e-e2181f0c82dc",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_09846d46-1095-4802-9a79-94cea4a4be7d_59578f38-4fbe-4b41-bdab-b501c0306aea.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "59578f38-4fbe-4b41-bdab-b501c0306aea",
+        "text": "crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3301797a-d76b-4272-9efd-705856126a51",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_09846d46-1095-4802-9a79-94cea4a4be7d_efb75e53-1083-4771-ab2c-0599d614d451.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "efb75e53-1083-4771-ab2c-0599d614d451",
+        "text": "immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "590822b3-e4c9-4a00-9739-924065a52221",
+        "text": "Actions / actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "f7583a6b-ec75-4333-8c02-965864ce36f3",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_09846d46-1095-4802-9a79-94cea4a4be7d_590822b3-e4c9-4a00-9739-924065a52221.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "27905e5c-7369-4576-a1a9-032ec4bf8f22",
+    "text": "Le stock préféré est généralement livré avec peu de… droits de vote",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "57ab394d-ac3e-412e-8213-c0e586bd3ed0",
+        "text": "Non",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0f73e6b9-205a-4d79-bfc3-9363986ea1c0",
+        "text": "illimitée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a2897315-6a25-44c6-9ee1-174d986f7407",
+        "text": "Ensemble",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3000fd8c-3c28-4d12-a60a-5ef1415ac7a8",
+        "text": "infinie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2a05896b-889f-4f7f-9d04-9d5881d5d994",
+    "text": "Les actions L<label>0</label> conviennent aux investisseurs à la recherche d'un revenu passif fiable.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ee0f95f7-e799-4ac7-9ca9-45a9adf278df",
+        "text": "Commune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b4ef2ba0-0045-4223-bf68-3cb26ff18665",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0aa3ec89-2d2a-48a7-b92f-0a7e4a45043a",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "63a1305e-05fc-4bb2-bd04-66e1019bdfec",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "351d6674-9a91-492c-b6ff-76420b2fddcf",
+    "text": "Les actions privilégiées sont moins… types de stock",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21227022-7ef9-4348-acf9-45ba5002d582",
+        "text": "répandue",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b27eba61-ab1b-4975-bb43-627568c6882b",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4e80c77b-aca4-488a-98aa-c47bfdef70ef",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "4bb9eeaf-1907-4ac9-847d-7860de0a4342",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3ee9b882-488b-4199-acf0-d37c48d01441",
+    "text": "Les actions privilégiées sont un type de stock moins courant",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_3ee9b882-488b-4199-acf0-d37c48d01441.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "476f7be9-834d-422f-8911-0d51453d0e69",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "961d18e9-4c01-453b-8998-0ebe064b3faf",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "81da15d5-7818-4799-a161-e7b8203a316f",
+    "text": "… Les actions conviennent aux investisseurs à la recherche d'un revenu passif fiable.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "012019c7-95c4-41a1-b739-b23a5d5635f6",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "8c2b189c-0345-42b6-9861-8c94932948c4",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "89c9d329-6dc9-4ae9-9047-02ee61f7a348",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "952b2b88-c19f-4b8a-a83d-393476e7bc5f",
+        "text": "Commune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "93a8f1d7-0ecc-438c-ae7a-44239e59eb78",
+    "text": "Les actions privilégiées conviennent aux investisseurs à la recherche d'un revenu passif fiable.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_93a8f1d7-0ecc-438c-ae7a-44239e59eb78.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "57465a1b-8557-4485-9615-271432d58fe4",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "a51b49f4-5da4-42d0-9f55-09abaa347a52",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9feb49e6-8152-4a68-a610-96f0a46cf62d",
+    "text": "Les actions privilégiées sont un type de stock moins <label>0</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0b7b39da-6e11-4e15-9e62-3a7ccc8be6b7",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e43dee3c-9d8a-48a9-a06c-f7605896cc1b",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1d77ca19-ce1d-4829-bdb6-9484f6d41cd5",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6bef9f3e-4e04-48f8-bf4e-18b2a9f71424",
+        "text": "répandue",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a5d6989b-f1b5-46b2-8c26-30d490b64303",
+    "text": "Les actions LLLR000 conviennent aux investisseurs à la recherche d'un revenu <label>1</label> fiable.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5de1719a-a008-473d-ac43-f603f5707f10",
+        "text": "active",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc8c3add-5d07-47a6-8a55-2f595e946582",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8d6dc038-3402-4ecc-ada8-bde9f757e9a7",
+        "text": "Commune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "51bb4780-faad-4b65-9ad5-30315ec6993e",
+        "text": "neutre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "db3bb2b6-7181-4364-9d66-372bbc351827",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dac4e01e-a3e7-4b8a-aa09-ae9422d5a781",
+        "text": "passive",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cdd52c29-bddd-441f-bc44-b8d2a627282c",
+    "text": "Les actions L<label>0</label> sont un type de stock moins répandu",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fbb96152-db2e-4a39-b915-dc087e319f1c",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "77a086a9-bd0c-460e-83c2-f020d0578539",
+        "text": "Commune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0bd61bc3-1b81-4a97-9ae7-59b585cfc631",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6203862b-8f40-40e6-aa38-8785068ae6af",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e59a372c-db0f-4f72-b772-5a6ebbf11e4e",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7caa0f08-4612-4d08-a751-83696c84f7e6",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "05c0f3e5-7331-4093-8bba-46c8d511e4ab",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_e59a372c-db0f-4f72-b772-5a6ebbf11e4e_7caa0f08-4612-4d08-a751-83696c84f7e6.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d4d6cc2c-bdf3-4b22-8bd5-c4ee5b300404",
+        "text": "huile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "aaf68252-33fb-4b4a-9621-a61a4a94ee82",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_e59a372c-db0f-4f72-b772-5a6ebbf11e4e_d4d6cc2c-bdf3-4b22-8bd5-c4ee5b300404.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c4778270-5d18-4241-9fbb-5155da2333c0",
+        "text": "espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fd9282a2-6076-418a-b2cd-55aef4d98f52",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_e59a372c-db0f-4f72-b772-5a6ebbf11e4e_c4778270-5d18-4241-9fbb-5155da2333c0.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3ea0a90c-eb48-4a20-b5eb-c9ff224368f7",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_e59a372c-db0f-4f72-b772-5a6ebbf11e4e_760f5b90-c354-4b7b-9788-c9c5737c6173.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "760f5b90-c354-4b7b-9788-c9c5737c6173",
+        "text": "Actions / actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e84be890-a1f0-4f34-94d7-bb28927bc05c",
+    "text": "Le stock <label>0</label> est généralement livré avec peu ou pas de droits de vote",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e4fb6bec-065c-4e0c-8a19-6f496585ea87",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "89d6e3c5-6a64-4f87-bbe0-7b90d2fff4a0",
+        "text": "Commune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ed8884de-5ed5-4b8d-a6a5-08a7d9e083b9",
+        "text": "croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "39242b32-376f-4cfe-a6c0-9e376266ed1c",
+        "text": "Préférée",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "fae41fa5-5530-4d82-8666-d88bd64f88c1",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "765b18da-c415-4c95-8e26-bf249b908675",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "21f5ce67-e0b9-4a1e-91f6-860933eeae15",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_fae41fa5-5530-4d82-8666-d88bd64f88c1_765b18da-c415-4c95-8e26-bf249b908675.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "48727164-4938-48c5-a90b-307d9efc3d83",
+        "text": "crypto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "81d445f7-ac82-42eb-9c1f-1ff0cee43480",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_fae41fa5-5530-4d82-8666-d88bd64f88c1_48727164-4938-48c5-a90b-307d9efc3d83.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4426bf82-fd8f-4118-81e1-1c1e8e7aa6b7",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_fae41fa5-5530-4d82-8666-d88bd64f88c1_935d6271-460a-4928-9b36-0b2e577f1adc.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "935d6271-460a-4928-9b36-0b2e577f1adc",
+        "text": "espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "83bf2118-16e2-4a22-9abb-1e798fd6e6d6",
+        "text": "Actions / actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "361906af-358c-47f8-97e7-8d9d693108d5",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_a89a826b-eabc-47a5-ba9b-e7cab3fc9a95_fae41fa5-5530-4d82-8666-d88bd64f88c1_83bf2118-16e2-4a22-9abb-1e798fd6e6d6.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

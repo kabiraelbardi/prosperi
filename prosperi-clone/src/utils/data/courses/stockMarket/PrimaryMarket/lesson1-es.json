@@ -1,0 +1,499 @@
+[
+  {
+    "id": "2002ddf2-5133-468c-9887-f47233ee4021",
+    "text": "En un mercado primario, ¿quién vende los valores a los inversores?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "378ef438-0eb0-4802-b59f-2e881aaade39",
+        "text": "mineros criptográficos",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2002ddf2-5133-468c-9887-f47233ee4021_378ef438-0eb0-4802-b59f-2e881aaade39.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6ae76c65-4ce6-4bba-b91f-e589eed7ffcd",
+        "text": "editora",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2002ddf2-5133-468c-9887-f47233ee4021_6ae76c65-4ce6-4bba-b91f-e589eed7ffcd.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4ab20496-f583-4f33-9da2-b37a0615e753",
+        "text": "inversoras",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2002ddf2-5133-468c-9887-f47233ee4021_4ab20496-f583-4f33-9da2-b37a0615e753.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "85e1340d-5b9c-460f-afa7-3d9bc3f98efa",
+        "text": "almacenar",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2002ddf2-5133-468c-9887-f47233ee4021_85e1340d-5b9c-460f-afa7-3d9bc3f98efa.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "219dd6c4-8bcb-42fc-97ca-333c3b9ed5bb",
+    "text": "Los valores se venden por primera vez en el mercado secundario y se negocian en el mercado primario.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_219dd6c4-8bcb-42fc-97ca-333c3b9ed5bb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ddca8519-fbbc-4cc9-bfce-0e53e9da1be7",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "22ee7dcc-3413-4949-8a77-a60eeb0bf00b",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2885c0bf-b823-4ceb-9a9c-ef5588069856",
+    "text": "Los inversores generalmente pagan más por los valores en el mercado primario en comparación con el mercado secundario.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2885c0bf-b823-4ceb-9a9c-ef5588069856.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "94dd1a0d-f878-48ef-a662-b042c6d0bea4",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "83474979-4093-41cd-bc0b-217e0a65d347",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2b17a509-a72f-4751-8f82-51bb9d637df2",
+    "text": "¿En qué mercado se crean los valores de mercado?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "66f5dac4-7bf4-4975-9333-943741984eef",
+        "text": "OPI",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2b17a509-a72f-4751-8f82-51bb9d637df2_66f5dac4-7bf4-4975-9333-943741984eef.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dfd6f856-d18a-44d5-84aa-d55eb5ee5e1e",
+        "text": "mercado secundario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2b17a509-a72f-4751-8f82-51bb9d637df2_dfd6f856-d18a-44d5-84aa-d55eb5ee5e1e.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "89e3abde-33a8-446b-82bf-8c9716b04bc5",
+        "text": "colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2b17a509-a72f-4751-8f82-51bb9d637df2_89e3abde-33a8-446b-82bf-8c9716b04bc5.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "44c620ec-6de4-48aa-9ffe-06af42d17b01",
+        "text": "mercado primario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_2b17a509-a72f-4751-8f82-51bb9d637df2_44c620ec-6de4-48aa-9ffe-06af42d17b01.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "3272a9af-d15c-4cee-9250-fd8a3889ca1b",
+    "text": "Los valores se venden por primera vez en el mercado <label>0</label> y se negocian en el mercado <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7e73003-a150-4fdc-9518-7ceabd40adce",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "01ca0ae1-509a-44d0-a492-8d4628dd65ad",
+        "text": "primaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "28cc2a4b-30c0-4dd3-86b5-845fe9d0367b",
+        "text": "secundaria",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "43c95a64-047b-46ba-8950-eb68896bdc92",
+    "text": "Los inversores generalmente pagan ___ por valores en el mercado primario en comparación con el mercado secundario.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "15f0aeeb-31f3-4b05-9776-63d2d43a5199",
+        "text": "igualmente",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2374f642-f6db-4dce-9691-27553c2909b5",
+        "text": "menos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "4ca6184b-8204-4fb2-a02a-d06dcb3a3dc2",
+        "text": "nada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9b725006-6136-4c86-933e-5c044bed1111",
+        "text": "más",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4cd3820e-5e7d-4045-8362-4ff78264680e",
+    "text": "En el mercado primario, los nuevos <label>0</label> se venden al <label>1</label> por primera vez.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ea8e081c-d3c2-4cdc-bbda-63723cf2f79d",
+        "text": "emisores",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a5498c6a-7fda-41fb-bcaa-177cd44cf6ef",
+        "text": "criptomoneda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f902d386-0f98-4708-b93f-44433eeb58a9",
+        "text": "corredoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f67f4e1c-e4cc-40be-8bd7-a0480917eb16",
+        "text": "acciones y bonos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c0a69c1f-ce08-49ed-b71b-f16670ff97f7",
+        "text": "pública",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5e8db10c-6586-4dc0-918b-1cea8a125e2e",
+    "text": "Los tipos de problemas de mercado primario incluyen una oferta pública inicial (IPO), una colocación privada, un problema de derechos y una asignación preferida.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_5e8db10c-6586-4dc0-918b-1cea8a125e2e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b34a0ffb-b319-4fdb-959f-d7b4212e48a8",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ebc71bd3-c904-432b-85cf-12bf1e875eda",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "acee8d52-f00b-41cc-81e2-aaafc331826b",
+    "text": "El <label>0</label> es donde se crean los valores.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d0aa8817-09ab-4547-8895-97ed3a16806b",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "686819c0-7076-4a7a-b2e9-34d90e0b23a6",
+        "text": "colocación privada",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "529fd4e9-204f-4b0f-91ec-43e50e59e9da",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "ba285046-0e97-4b96-8af8-927327f315bd",
+    "text": "En el mercado primario, las nuevas acciones y bonos se venden al público por primera vez.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_ba285046-0e97-4b96-8af8-927327f315bd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e55adcbf-aca3-4035-b32e-cbca0495582f",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9e8a9a86-dfc1-4c6c-bf58-a299377ebbd6",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c5b752e9-390a-4a41-af64-1c37a10002aa",
+    "text": "Los tipos de problemas de mercado primario incluyen un <label>0</label>, una colocación privada, un <label>1</label> y una asignación preferida.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "04c56d4e-dc59-4dc4-9f69-8df741a6f60f",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b0f627e3-1966-45c2-bdb3-6a8147f6fe72",
+        "text": "OPI",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d46dd47a-fbcb-496a-9f7a-58a8122f6574",
+        "text": "problema de derechos",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e3ec9c4c-07db-4db8-bd82-6337f6d587ca",
+    "text": "Los inversores generalmente pagan menos por valores en el mercado primario en comparación con el ___.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5ed09515-b7bd-40f3-9736-fa60717b2496",
+        "text": "colocación privada",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_e3ec9c4c-07db-4db8-bd82-6337f6d587ca_5ed09515-b7bd-40f3-9736-fa60717b2496.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f3a66c70-af65-4992-8d52-045a50fc02b1",
+        "text": "mercado secundario",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_e3ec9c4c-07db-4db8-bd82-6337f6d587ca_f3a66c70-af65-4992-8d52-045a50fc02b1.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "b0faf890-634b-4a99-8df6-f6a1b0cd98ba",
+        "text": "bolsa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_e3ec9c4c-07db-4db8-bd82-6337f6d587ca_b0faf890-634b-4a99-8df6-f6a1b0cd98ba.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e923fca5-e562-43ba-88ea-f17fa249418b",
+        "text": "Oferta pública inicial (IPO)",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_b86415b2-c844-40ff-a7ca-61fe786225dd_a323e31f-5c70-4912-aa30-66b93595f0a6_e3ec9c4c-07db-4db8-bd82-6337f6d587ca_e923fca5-e562-43ba-88ea-f17fa249418b.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e46ed997-5d01-47b1-831c-9eeddc5ee48d",
+    "text": "En un mercado primario, los inversores pueden comprar valores directamente de ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "64ae984a-fee3-4a15-8368-b2970133b6c5",
+        "text": "inversoras",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "dc171f6d-2d71-4797-9885-30650fb78a0c",
+        "text": "editora",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "785d3973-5d64-4b94-8acb-8773b31465cf",
+        "text": "intercambio criptográfico",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "715af260-3340-4494-b814-efc0ecd5193c",
+        "text": "centro comercial",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ed4fc953-a15c-428f-a02c-6970103b6fd5",
+    "text": "Los tipos de temas ___ incluyen una oferta pública inicial (IPO), una colocación privada, un problema de derechos y una asignación preferida.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6ba003ce-2ba1-4236-ac28-d8a1794638d2",
+        "text": "cepo",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "4454c4b3-30bd-470e-afb1-036996a1452a",
+        "text": "mercado primario",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f276e9cf-2227-4bf4-a306-390e691ae98a",
+        "text": "mercado secundario",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  }
+]

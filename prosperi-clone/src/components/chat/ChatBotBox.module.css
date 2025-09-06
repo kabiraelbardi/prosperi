@@ -1,0 +1,17 @@
+.container {
+    width: 400px;
+    height: 80vh;
+    z-index: 2000;
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    border: 1px solid #eee;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.sectionOne {
+    background-color: #2F4858;
+    border-radius: 8px 8px 0px 0px;
+    padding: 20px 20px 5px 20px;
+}

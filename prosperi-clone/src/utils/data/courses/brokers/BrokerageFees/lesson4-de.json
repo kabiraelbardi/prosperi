@@ -1,0 +1,520 @@
+[
+  {
+    "id": "13da34e7-a3a2-4925-b7db-b02bac5489dd",
+    "text": "Welche Art von Maklerplattformen berechnen jetzt keine Provisionen für gelistete Aktien und ETFs?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8a5f8e35-7013-4242-af25-5a9efd854a92",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4b6851ea-f6f1-47a2-8b01-8b8d6c7cacb6",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fd1f4211-440d-4c19-bfad-63c26cc6336b",
+        "text": "Online",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "355acb85-e91c-40f1-81a8-8d3293b0f408",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "452c795f-946c-49ea-b5bd-90fbaafb244c",
+    "text": "Die jährliche Gebühr eines Full-Service-Brokers liegt zwischen 1% und 3% der verwalteten Vermögenswerte (AUM).",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_452c795f-946c-49ea-b5bd-90fbaafb244c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "48921776-3388-4159-bfce-5e55f137cb36",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "360ae081-21eb-42a6-81ee-f6052d5c7822",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5baa4806-3f5b-464b-a840-9b67f91b2943",
+    "text": "Für reguläre Aktienbestellungen können Full-Service-Broker bis zu 10 bis 20 US-Dollar pro Handel berechnen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_5baa4806-3f5b-464b-a840-9b67f91b2943.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "db69cbdd-b116-415e-9fb2-09b52ddff186",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "defe242b-3575-45f2-a1e3-395e44568aa8",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "71d5132f-c6f8-4bc2-8c50-de936dec2ca0",
+    "text": "Welche Art von Broker berechnet normalerweise eine jährliche Gebühr von rund 0,5% basierend auf den gehaltenen Vermögenswerten?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cf1a7847-172e-4371-b56a-106e32f448ab",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_71d5132f-c6f8-4bc2-8c50-de936dec2ca0_cf1a7847-172e-4371-b56a-106e32f448ab.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d28f1ff2-0690-4f24-9db0-37d38947f7cf",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_71d5132f-c6f8-4bc2-8c50-de936dec2ca0_d28f1ff2-0690-4f24-9db0-37d38947f7cf.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ae3f8b37-fdd1-4e18-8a13-e70d3f41865e",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_71d5132f-c6f8-4bc2-8c50-de936dec2ca0_ae3f8b37-fdd1-4e18-8a13-e70d3f41865e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "38410107-7aa1-4a12-9f48-2d89fc1b0419",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_71d5132f-c6f8-4bc2-8c50-de936dec2ca0_38410107-7aa1-4a12-9f48-2d89fc1b0419.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "7646811d-e303-4007-b04e-209e77e85d02",
+    "text": "Stellen Sie sich vor, Jims Full-Service-Broker berechnet 1% der verwalteten Vermögenswerte.Jim möchte 100 Aktien von X zu 40 USD pro Aktie kaufen.Wie viel würde Jim insgesamt ausgeben?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4595511d-6278-46fb-9a4e-2d0948d8622c",
+        "text": "$ 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c9233bc8-95e3-42c2-9ecd-305cc2c3b0d3",
+        "text": "$ 2000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "622dcd4d-3a90-4475-9c24-5dee0c2eb450",
+        "text": "$ 400",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6b18d9a3-355e-4f3e-8074-4d66890a7d22",
+        "text": "$ 4040",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "92c6bbee-1843-47b7-8018-b1dd61f4cd3f",
+    "text": "Die jährliche Gebühr eines <label>0</label> -Brokers beträgt normalerweise rund 0,5% basierend auf <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "703dc00c-ff3b-497c-bfa2-c52a217a13a0",
+        "text": "täglich",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8763ea3d-d060-41ed-bd1f-f59da34879a8",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7a0c3590-d7c6-41cb-a9b6-8a1fc8c70340",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "22ae65e8-002a-4e28-9d95-aae46572033f",
+        "text": "Vermögenswerte",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9712872b-72c4-43bd-b0d9-838b36bdb369",
+    "text": "Eine wachsende Anzahl von Full-Service-Lll000 werden in eine Wrap-Fee umgewandelt, bei der alle Dienste durch eine einzige <label>1</label>-Gebühr abgedeckt werden.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a54221dc-5671-4d48-b968-d032884a7edb",
+        "text": "täglich",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d0b709cf-877e-4bdf-ad30-f3f119f455b1",
+        "text": "Investorinnen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "14a247f9-7b98-44f6-a6a0-a10f103d6b3c",
+        "text": "Maklerinnen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "15770499-7700-41f6-b264-180f653971eb",
+        "text": "jährlich",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "be865ea7-67d2-4515-891d-3335f9edbd41",
+    "text": "Eine jährliche Gebühr zwischen 0,25% und 0,5% des <label>0</label> wird üblicherweise für den Zugang zu einem <label>1</label> belastet.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "27556524-ad4f-432e-9f05-8b0e20ca4145",
+        "text": "Portfolio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c19ce0cc-cb2b-4a5c-a35e-9263561c5d68",
+        "text": "Aktienmarkt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "92cd0456-96a9-459c-98b9-bd92f6bfb826",
+        "text": "Aum",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e4fcbf19-beea-463e-8a53-a6d2f0bd7acd",
+        "text": "Robo-Berat",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c0736ec8-1c39-460f-b391-e0c87744aad3",
+    "text": "Welche Art von Broker erhebt normalerweise eine jährliche Gebühr zwischen 0,25% und 0,5% AUM?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "36d156a1-62af-492e-bfae-2cb7feb2d90b",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_c0736ec8-1c39-460f-b391-e0c87744aad3_36d156a1-62af-492e-bfae-2cb7feb2d90b.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "fdf04ad0-b6b6-442b-951a-00dc75248bef",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_c0736ec8-1c39-460f-b391-e0c87744aad3_fdf04ad0-b6b6-442b-951a-00dc75248bef.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d0d5398d-313c-4f62-801d-56785f3aa69c",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_c0736ec8-1c39-460f-b391-e0c87744aad3_d0d5398d-313c-4f62-801d-56785f3aa69c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "40790f37-6351-4601-ac7a-f2057b97d7f0",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_c0736ec8-1c39-460f-b391-e0c87744aad3_40790f37-6351-4601-ac7a-f2057b97d7f0.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c0d3ce53-ed55-466f-8b0a-f60b1fecda55",
+    "text": "Stellen Sie sich vor, Jims Full-Service-Broker berechnet 1% der verwalteten Vermögenswerte.Jim möchte 100 Aktien von X zu 40 USD pro Aktie kaufen.Was wäre Jims Broker -Gebühr?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "86f59751-6256-4ccf-aa20-5fdb2216f1bd",
+        "text": "$ 200",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5b4b6642-09dd-40cc-a948-cc256915f752",
+        "text": "$ 500",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "186ecb0a-4fe0-4e1f-a841-e5d95b50b42e",
+        "text": "$ 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "cd4b81e3-6383-44a5-a42d-513d4839a500",
+        "text": "$ 40",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "cd02a7f5-56bf-4e71-a9b5-b47255d60e1d",
+    "text": "Welche Art von Broker berechnet eine jährliche Gebühr von 1% bis 3% der verwalteten Vermögenswerte (AUM)?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7a9c1cfb-ea18-4a41-bbb4-5c773d68634a",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_cd02a7f5-56bf-4e71-a9b5-b47255d60e1d_7a9c1cfb-ea18-4a41-bbb4-5c773d68634a.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "718acdbc-16a2-4b27-979d-e7108eb5e196",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_cd02a7f5-56bf-4e71-a9b5-b47255d60e1d_718acdbc-16a2-4b27-979d-e7108eb5e196.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "cf84bfd3-9213-422f-a741-1d708d5a2272",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_cd02a7f5-56bf-4e71-a9b5-b47255d60e1d_cf84bfd3-9213-422f-a741-1d708d5a2272.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "40c4bf2d-6ef2-454e-a8d9-829d88842f74",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_cd02a7f5-56bf-4e71-a9b5-b47255d60e1d_40c4bf2d-6ef2-454e-a8d9-829d88842f74.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d4d0ade3-21d1-44ae-9795-f5e16e627248",
+    "text": "Welche Art von Maklerplattformen berechnen jetzt keine Provisionen für gelistete Aktien und ETFs?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ea75be24-9861-425e-9a93-d3fa8e8b6749",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_d4d0ade3-21d1-44ae-9795-f5e16e627248_ea75be24-9861-425e-9a93-d3fa8e8b6749.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bfbb0fbe-17e0-42f2-bdd3-cdb0267b2553",
+        "text": "Online",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_d4d0ade3-21d1-44ae-9795-f5e16e627248_bfbb0fbe-17e0-42f2-bdd3-cdb0267b2553.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "fa14a7f8-d6cc-4bfc-9e1f-1ef22f8d3bf4",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_d4d0ade3-21d1-44ae-9795-f5e16e627248_fa14a7f8-d6cc-4bfc-9e1f-1ef22f8d3bf4.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "44f70805-4ba0-4231-92aa-d5b58bef3cc6",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_d4d0ade3-21d1-44ae-9795-f5e16e627248_44f70805-4ba0-4231-92aa-d5b58bef3cc6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "e13d34b6-474c-4150-a108-73498baf0ffc",
+    "text": "Keiner der Online -Broker -Plattformen berechnet keine Provisionen auf gelisteten Aktien und ETFs.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_e13d34b6-474c-4150-a108-73498baf0ffc.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7d110220-b556-45f8-bb82-67bf992f27d2",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "494ee311-5585-486c-89b7-ac662cd8a178",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f88f80f6-d23a-4179-8f4a-188486f7ce60",
+    "text": "Die jährliche Gebühr eines Discount -Brokers beträgt normalerweise rund 0,5%, basierend auf den gehaltenen Vermögenswerten.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_43661742-6051-4f7e-a9f4-4aaa9c6f84b6_a235f25c-99d9-4890-ad27-607c4f31e43b_f88f80f6-d23a-4179-8f4a-188486f7ce60.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0736bc42-6dba-49f1-98cd-369111630e25",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "26c69f4a-e371-4d04-b5a5-b0768d85e10f",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

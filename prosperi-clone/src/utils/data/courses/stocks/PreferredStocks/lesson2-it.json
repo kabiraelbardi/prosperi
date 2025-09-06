@@ -1,0 +1,625 @@
+[
+  {
+    "id": "07a79a8c-bbf0-4d9d-892d-074a074a5d70",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ca8a45a9-ae44-4b45-8f16-5a84e743d247",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d2128409-87af-4897-822d-b29f99f85e8c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_07a79a8c-bbf0-4d9d-892d-074a074a5d70_ca8a45a9-ae44-4b45-8f16-5a84e743d247.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e576b28f-c206-493c-a2fd-e255ac4dd9ee",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cae29ea7-73a6-4a55-942f-10e7018a7eaa",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_07a79a8c-bbf0-4d9d-892d-074a074a5d70_e576b28f-c206-493c-a2fd-e255ac4dd9ee.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "145a0976-fa6a-40c4-a104-336abb79d342",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_07a79a8c-bbf0-4d9d-892d-074a074a5d70_70b0257e-422d-4710-bbc0-f39228e0fe21.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "70b0257e-422d-4710-bbc0-f39228e0fe21",
+        "text": "contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e7013766-1c5c-4241-8427-fc3fe9b0b7ee",
+        "text": "Stock/azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "e5593a0a-ea65-441c-a600-335e8221d064",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_07a79a8c-bbf0-4d9d-892d-074a074a5d70_e7013766-1c5c-4241-8427-fc3fe9b0b7ee.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0f6c0c87-0415-4f56-ba9c-b75383c3feeb",
+    "text": "Le azioni <label>0</label> sono anche chiamate azioni privilegiate.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c05fd924-ebee-49de-81cf-e566e12c2624",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "89737051-b91c-47f2-8cf8-2740944f0dc2",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "22cd3c30-cba8-41ea-9403-d7bbef077c51",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "63a5dd7d-f7f6-4484-b113-678c6c68ddd3",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "0f6feb58-b8df-49c0-b2bf-351408a46a89",
+    "text": "Lo stock preferito in genere viene fornito con poco a ... diritti di voto",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4a8fae97-74d5-4c7a-b784-db72eacf9c46",
+        "text": "Totale",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "64794215-f2e8-4fd9-a446-627835922553",
+        "text": "infinita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "9716be03-0a0c-451e-a6f2-823b9b339322",
+        "text": "illimitata",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fda5553b-5d6d-4bd6-9846-bbc57515fd63",
+        "text": "NO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1e5bb01e-f2c9-4f69-abf2-69cf44e2a17c",
+    "text": "Le azioni preferite sono un tipo meno comune di azioni",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_1e5bb01e-f2c9-4f69-abf2-69cf44e2a17c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "13348449-fe97-416e-aad0-1dad35fa70f0",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "da7e9296-744f-4b60-8f52-984f13d3d1c1",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "24b3aa92-7478-4356-804c-ecf217d605d1",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6ce06299-b3aa-4a3e-a14f-7cc4c90dafc9",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_24b3aa92-7478-4356-804c-ecf217d605d1_7b2b074d-af57-404d-8be1-44875496ce2f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7b2b074d-af57-404d-8be1-44875496ce2f",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5a63b75b-6495-4571-b3d4-2ed5992fa869",
+        "text": "cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d7662ad7-3441-4b9e-bd89-1350f2fa7f30",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_24b3aa92-7478-4356-804c-ecf217d605d1_5a63b75b-6495-4571-b3d4-2ed5992fa869.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "5d0f5b28-0419-41d0-9143-d1913da928e1",
+        "text": "immobiliare",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "190fabb4-eb8f-41b7-9d09-bddc38b793df",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_24b3aa92-7478-4356-804c-ecf217d605d1_5d0f5b28-0419-41d0-9143-d1913da928e1.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "1526a326-e5e9-4dba-b7f6-4b875ae87c96",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_24b3aa92-7478-4356-804c-ecf217d605d1_5c205a52-16ae-4a9a-9bdd-c9ec9af0482c.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "5c205a52-16ae-4a9a-9bdd-c9ec9af0482c",
+        "text": "Stock/azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6725987b-ee23-4f31-8d26-06d5ff831865",
+    "text": "Le azioni preferite sono un tipo di azioni meno <label>0</label>",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cdc75bce-a101-4d13-8a6e-3f4b9aad4531",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "30fd3588-74e9-492f-afe7-4074506c38b1",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a46070de-81c9-472e-9ba5-f8445b78815f",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9848563b-f004-4965-903d-50d2970bb8be",
+        "text": "estesa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "68b0615b-5f07-49c4-a2c5-ce5dcdd39958",
+    "text": "Lo stock <label>0</label> in genere viene fornito con diritti di voto poco o nessun",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4f3a80a9-1fa4-4752-88e1-9cb05424877e",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7fdeedae-5c7c-4d85-a17f-c6a23b44dc0d",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "b8ccab19-9cb2-49ff-9ef7-98711baaff6e",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9346a197-7fad-4050-b486-a2d81a83c3bd",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "87106f08-69b5-4a9b-a731-183c37057d11",
+    "text": "Abbina le immagini con le parole",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f67ea996-9086-45fe-a10b-61f74530de86",
+        "text": "Oro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "6f8c0020-0a22-40fb-848b-e9bd4fab44b8",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_87106f08-69b5-4a9b-a731-183c37057d11_f67ea996-9086-45fe-a10b-61f74530de86.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "58d174d8-b13c-4bcf-bcdf-5bf4f46f9a58",
+        "text": "olio",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ef3f95f7-4907-4a26-8f51-424ecda0c85a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_87106f08-69b5-4a9b-a731-183c37057d11_58d174d8-b13c-4bcf-bcdf-5bf4f46f9a58.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "cacd442e-2b15-4f8a-a223-637f1a3a4f07",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_87106f08-69b5-4a9b-a731-183c37057d11_21471be5-3083-445a-9ee8-f91c855f37f0.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "21471be5-3083-445a-9ee8-f91c855f37f0",
+        "text": "contanti",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b91a3c0c-93f0-47cc-991a-80f70e1ecc3d",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_87106f08-69b5-4a9b-a731-183c37057d11_7a42f455-df2c-4b24-b8eb-21ebec9f85ae.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "7a42f455-df2c-4b24-b8eb-21ebec9f85ae",
+        "text": "Stock/azione",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9f2daa57-990f-41dd-93cb-7d5c64ea6504",
+    "text": "Le azioni <label>0</label> sono un tipo di azioni meno prevalenti",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7d860581-7239-40f1-a40d-294f264389f3",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d81c8dd0-aac7-4299-b76b-73b197d119a5",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4aa1c2c9-4f18-4a29-a9cb-56e5bfce7f7f",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "acd6cd67-e3d8-4022-af4b-9ebf823aacde",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "b7e39fde-9411-420c-ba7f-14f09798f66e",
+    "text": "Le azioni <label>0</label> sono anche chiamate preferenze <label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2d464046-0411-41b0-8c90-cf6daa4fb44c",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f3297396-c917-4aad-be60-036203eab790",
+        "text": "ordinaria",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f8464ad0-e4b9-4672-80ae-e1feac0999d9",
+        "text": "valore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5d44f06c-8bbd-439d-aedc-07d9799cc778",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "dec93f1d-9fb3-412f-9c3b-aa95580eb606",
+        "text": "condivisioni",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "de9d9132-8e77-46f9-9ae7-26373f963beb",
+    "text": "Le azioni privilegiate sono anche chiamate azioni privilegiate.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_de9d9132-8e77-46f9-9ae7-26373f963beb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bc299571-05ce-450b-b7e2-d94eb0c2d8b7",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "70ab271f-c6bd-4fb1-9dbf-41f4c6a5f36e",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f12125d9-c62c-4ba5-a1a9-f571a41f630d",
+    "text": "Le azioni preferite sono anche chiamate azioni <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5b7f7e8-a0c5-4e43-afbe-92929b78c5fe",
+        "text": "valore",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5c41607d-7fe9-4014-8020-b1d96d138a1f",
+        "text": "Comune",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4794003d-05ec-4a1d-838c-241657823aa8",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9ea4ac37-71d4-4b21-8358-96eba2d4566c",
+        "text": "preferenza",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f48e78a2-dfc1-4b70-bd44-9bb09b75d27c",
+    "text": "Lo stock preferito in genere viene fornito con diritti di voto poco o nessun",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_27009476-7ada-4f92-a557-835a9035c0bf_2f4a8299-38c5-4186-a660-d3927f51dfba_f48e78a2-dfc1-4b70-bd44-9bb09b75d27c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2dba9018-4b78-429c-ba06-3ea719e6b462",
+        "text": "Falso",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "9d5029eb-5540-4697-a5ff-630c7aabb1b7",
+        "text": "Vera",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fe296138-eb17-46ac-b28c-bf47c2c56304",
+    "text": "Le azioni preferite sono un tipo meno ...",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "179f2349-d0a2-4d0a-b248-8179220b135c",
+        "text": "semplice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2e808220-1ea5-4fb9-bf37-0543104516ae",
+        "text": "crescita",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1726b1f8-5078-4e08-9474-bc69524d3303",
+        "text": "Preferito",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d725c822-3608-4b7b-bd2b-f14dfd49c352",
+        "text": "estesa",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

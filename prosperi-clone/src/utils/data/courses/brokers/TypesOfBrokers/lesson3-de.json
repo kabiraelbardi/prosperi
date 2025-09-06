@@ -1,0 +1,499 @@
+[
+  {
+    "id": "06c5ba69-5e3d-46da-a858-4bf3e22ecad2",
+    "text": "Welchen Broker würden Sie auswählen, um wenig Wartung und volle Unterstützung zu haben?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7131e9b-3de5-4c42-87bc-feac26d3f73c",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "eac70a47-c4fa-47ec-8857-5b2286cc8c15",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "265c5ec9-2623-4a3c-a360-d6a116567a19",
+        "text": "Robo-Advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9278c106-b1bc-4c58-9248-d92c665b914a",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3",
+    "text": "Welche Art von Makler automatisiert das Investieren und verwendet Technologie, um Ihr Portfolio zu verwalten?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1f9e94b7-fa5d-4679-a48f-91f5b28addf6",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_1f9e94b7-fa5d-4679-a48f-91f5b28addf6.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "817a84bb-5ae0-4610-9f61-c17fcbccd77b",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_817a84bb-5ae0-4610-9f61-c17fcbccd77b.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "989d96d0-798c-4cea-bfc3-6fc58c398af4",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_989d96d0-798c-4cea-bfc3-6fc58c398af4.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "db8c956a-2753-41af-aeab-efa1fe69a64f",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_1cb9cf52-9a4a-4683-b6c5-7802ab99dfc3_db8c956a-2753-41af-aeab-efa1fe69a64f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "33d006a2-f3e7-4f9c-91d1-c2e13be8a450",
+    "text": "<label>0</label> -Broker bieten eine breite Palette von Dienstleistungen an: Geldmanagement, Steuerhilfe, Altersvorsorge, Forschung und Marktanalyse.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "79fa6bd5-5230-4856-8a3c-3f52bf264d96",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "12260690-a0de-4e2d-abe3-c814e94fa183",
+        "text": "alt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1596bb56-3a8c-4612-b3ca-124edf589571",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "572cfdf2-d7fd-40e2-a4ba-e4d2490059c1",
+    "text": "Welche Art von Broker eignet sich besser für Anfänger oder junge Investoren, die nicht viel Geld haben, um zu investieren?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "92494bb6-ce5b-49b0-b72b-d0497d961d7f",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d20561fb-4ea2-404d-bfcd-14bfbd5e7aac",
+        "text": "Robo-Advisor",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c4477da0-2d36-4491-992f-0a4adb9ea91b",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "a9ffed17-751e-4fe4-9b25-fca1d7698a08",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "57d81836-2bf2-4152-b360-e73c4286c4a2",
+    "text": "Was verwenden Robo-Advisor-Makler, um Ihr Portfolio zu verwalten und investieren zu automatisieren?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "447528bf-f3f8-4784-b587-beaac0417e90",
+        "text": "Vorhersagen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b1e36268-63de-4712-a2d1-abded7351a91",
+        "text": "Erfahrung",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "0f7a0e6b-04a8-441f-bbe2-2ce8f33dafca",
+        "text": "Technologie",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c6800dc9-c2c7-4b91-9462-abcca9b3517d",
+        "text": "Wissenschaft",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5a82787d-86ee-4369-848e-0e91fe0e1257",
+    "text": "Die Provisionsquoten eines <label>0</label> sind von dem Serviceniveau betroffen, den Sie erhalten.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3feaf6b5-cf49-4593-b738-9da40847969b",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2f7390e8-163c-4295-8e81-7a92d259978a",
+        "text": "Investition",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a550ebeb-7fbc-4b25-ba09-e8a341725b10",
+        "text": "Maklerin",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "61246dc0-37fe-4b0f-8045-ad3d84339ddb",
+    "text": "Discount -Broker eignen sich am besten für Anleger, die umfangreiche Unterstützung benötigen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_61246dc0-37fe-4b0f-8045-ad3d84339ddb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d33723dc-a2c7-468a-8aa1-2ad4bf312fee",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "529f9e92-8144-48c5-92e8-20bb8cc6dc3c",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "749bba59-adf4-458b-a32a-3ac8a0f1f0b0",
+    "text": "<label>0</label> -Makler bieten in der Regel keine Anlageberatung, bieten jedoch möglicherweise Zugang zu Ressourcen für das Lernen und die Durchführung von Forschungen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1c731edd-d95f-4823-bdc6-e63de48e7568",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2dab5f11-8fd0-4d57-9c27-7283283688ef",
+        "text": "Antworten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "05240051-6e57-4bed-a1bc-df80d1e51645",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "780057a2-a397-49dc-9f29-411de76dcc36",
+    "text": "Full-Service-Makler berechnen immer weniger als Rabattmakler, aber sie bieten viel weniger Beratung und Forschung.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_780057a2-a397-49dc-9f29-411de76dcc36.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a5deae38-7acf-4f55-ae7b-eea9698b6dde",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "94c1f508-b874-40ce-a847-8368777cba49",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a105273a-473e-4cad-a996-b3c9f03c142a",
+    "text": "Welche Art von Makler erheben feste Gebühren für ihre Dienste oder Provisionen für die Geschäfte, die sie je nach Größe des Kontos ausführen?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cd485d3f-81bb-4766-ac1e-cac8c443f542",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_cd485d3f-81bb-4766-ac1e-cac8c443f542.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c3a5200d-e0fb-408a-84e4-5874d04cbbf5",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_c3a5200d-e0fb-408a-84e4-5874d04cbbf5.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "37e04c1b-ead0-4412-9b7b-70eed2fc7b33",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_37e04c1b-ead0-4412-9b7b-70eed2fc7b33.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "31443df4-290b-42a0-98eb-93af38495cb6",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_a105273a-473e-4cad-a996-b3c9f03c142a_31443df4-290b-42a0-98eb-93af38495cb6.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b70b1206-2f73-4e4e-8f35-101094e15f2e",
+    "text": "Welche Art von Broker eignet sich besser für Anfänger oder junge Investoren, die nicht viel Geld haben, um zu investieren?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7b7ec0b-45af-4e1d-aca3-7da729464dde",
+        "text": "Rundumservice",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_b7b7ec0b-45af-4e1d-aca3-7da729464dde.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ced739fe-7e11-48df-9f5d-43c3989a6a43",
+        "text": "Robo-Advisor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_ced739fe-7e11-48df-9f5d-43c3989a6a43.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "aec58580-f717-4a88-bc0a-a97a083bfa8c",
+        "text": "Rabatt",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_aec58580-f717-4a88-bc0a-a97a083bfa8c.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "42f01834-5f34-4740-a51f-cb607a690532",
+        "text": "Immobilie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_b70b1206-2f73-4e4e-8f35-101094e15f2e_42f01834-5f34-4740-a51f-cb607a690532.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b94876d2-89a0-4ccc-9588-f5544188f3aa",
+    "text": "Welche Art von Makler erheben feste Gebühren für ihre Dienste oder Provisionen für die Geschäfte, die sie je nach Größe des Kontos ausführen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "687a025a-741e-4e70-ab18-71c5bf2e8f24",
+        "text": "Immobilie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d435744b-8a8c-4b7e-b5ac-f432ba11f020",
+        "text": "Robo-Advisor",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "204959f2-e7f2-4d19-8fa3-84386c63b39d",
+        "text": "Rundumservice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "2b2885c8-6053-45fc-8ac4-8bf7c34cf794",
+        "text": "Rabatt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "dc7771b7-0a7a-4107-9e60-6d261e3e92bb",
+    "text": "Ein Robo-Advisor automatisiert das Investieren und verwendet Technologie, um Ihr Portfolio zu verwalten.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_dc7771b7-0a7a-4107-9e60-6d261e3e92bb.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b463ef43-c3aa-42e6-8e83-5ae94f5f5b19",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b2851475-668d-4885-8e5f-5fe01ece9b54",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "fa7aae80-ff17-45c1-aa8d-827d2c7ce73c",
+    "text": "Zu den Haupttypen von Brokern gehören Full-Service-, Rabatt- und Robo-Advisor-Makler.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_9102967d-6984-4f57-a031-f54ab6072d30_1bcbaa8a-d4f8-4098-bd7b-b6a5dfc6fe16_fa7aae80-ff17-45c1-aa8d-827d2c7ce73c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cddc10ad-eb05-4315-9607-8d47a06a6cfc",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2123bc80-e9af-44b0-bfd2-66c054666939",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

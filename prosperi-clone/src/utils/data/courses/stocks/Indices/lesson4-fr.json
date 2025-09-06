@@ -1,0 +1,730 @@
+[
+  {
+    "id": "1c56cf09-a688-496b-8301-49af2925430c",
+    "text": "Les investisseurs utilisent L<label>0</label> pour évaluer les performances d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "48cd997a-1689-4e00-9dfd-ac08e4a3e5af",
+        "text": "café",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ef243345-7052-46cb-9841-524907f3721c",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c132c8a3-9a90-41e6-b4c9-a5931fc2f925",
+        "text": "chance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1af58cb1-61a7-4c5f-9a95-8d461af71ee3",
+        "text": "temps",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "48740bb7-4241-49fc-9127-159942aa2881",
+        "text": "indices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "2c2993df-cf59-4522-9f9b-7e7ebb9c070e",
+    "text": "Les investisseurs utilisent des indices pour évaluer le <label>0</label> d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bcaabe05-2064-406b-a23d-7313b5ee7125",
+        "text": "origine",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "153c8a7c-5fc1-4f85-aa06-73f4842f293e",
+        "text": "couleur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "da742d07-692d-4074-85ed-fe14089938b5",
+        "text": "nom",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d976bfe7-4996-428e-9688-a2879ff8ed14",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "eba7dc98-a0f4-4de7-adab-7dd29eaca523",
+        "text": "performance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "372d6fdd-fb5e-4434-b653-9fc9569f1702",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6d530ec7-4833-4d02-8534-72be56e01df4",
+        "text": "Sucre",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2812ec2a-1ed5-4313-a268-6645399dfc67",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_372d6fdd-fb5e-4434-b653-9fc9569f1702_6d530ec7-4833-4d02-8534-72be56e01df4.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c8ba0ce7-e835-4aac-8b23-486e7915a645",
+        "text": "huile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b6ecadff-3beb-4fec-ba82-bf4bd38d8979",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_372d6fdd-fb5e-4434-b653-9fc9569f1702_c8ba0ce7-e835-4aac-8b23-486e7915a645.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "9baa59c5-f269-486b-9778-3edc4ba0dc7e",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "30350544-728a-4dd8-9dc1-6386fdd3809e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_372d6fdd-fb5e-4434-b653-9fc9569f1702_9baa59c5-f269-486b-9778-3edc4ba0dc7e.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "8ca38f79-0c3f-4bcc-b476-5ece7d64e540",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_372d6fdd-fb5e-4434-b653-9fc9569f1702_66c6fa7a-748d-43e2-9a98-48b29ddeaae4.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "66c6fa7a-748d-43e2-9a98-48b29ddeaae4",
+        "text": "immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "46a53ac7-5846-4c7e-acef-4fe19cc2ee29",
+        "text": "Index (S&P 500)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "6c3859f0-6ef7-4263-a0c3-ea57236fdb44",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_372d6fdd-fb5e-4434-b653-9fc9569f1702_46a53ac7-5846-4c7e-acef-4fe19cc2ee29.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "56143a55-4e7f-4d32-858b-3849c6dfb31f",
+    "text": "S&P 500 est l'un des indices de marché les plus couramment utilisés.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_56143a55-4e7f-4d32-858b-3849c6dfb31f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9485df1e-7652-41a8-bf85-c9c41a0ff207",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "02d2c094-bd43-4f97-9fd5-fa6b8144f3d4",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "65880138-0fda-4715-90e4-dd095040a289",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "09bc7fd6-7e3f-41a1-8014-68f454f826a6",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_65880138-0fda-4715-90e4-dd095040a289_9222f5e7-ecb2-449f-87de-77b7a7dc5f1d.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9222f5e7-ecb2-449f-87de-77b7a7dc5f1d",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d38669f0-cecb-43dd-be1f-c35ef5abc00f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_65880138-0fda-4715-90e4-dd095040a289_350176c6-62ba-44d4-8b9f-1a590fca72a4.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "350176c6-62ba-44d4-8b9f-1a590fca72a4",
+        "text": "huile",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1bc227d2-d32a-4c82-bf79-93b9c31fa1ee",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_65880138-0fda-4715-90e4-dd095040a289_6d1e20a4-7b5b-449e-978a-f2c2d06a1aa6.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6d1e20a4-7b5b-449e-978a-f2c2d06a1aa6",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8bf3e992-1a49-4f85-bdf9-7d7c36bd83a5",
+        "text": "immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "3cc87de6-b649-4dbf-962a-bae6b0d38b0b",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_65880138-0fda-4715-90e4-dd095040a289_8bf3e992-1a49-4f85-bdf9-7d7c36bd83a5.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "97d88ce1-14e1-40d0-8744-994e70bdff1c",
+        "text": "Index (S&P 500)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "158b38bd-83f9-40f4-b66d-f98bb37fae93",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_65880138-0fda-4715-90e4-dd095040a289_97d88ce1-14e1-40d0-8744-994e70bdff1c.svg",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "6cd44702-f836-4328-a578-3d005811ae14",
+    "text": "Le <label>0</label> mesure le cours des actions de 500 des plus grandes sociétés publiques aux États-Unis.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f63d8b13-ee11-4eaf-91ae-c5a8fc0fa8e2",
+        "text": "Prix du pétrole",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "542f96cc-bb3a-4243-8f7f-21d37dcdf8d4",
+        "text": "Taux d'inflation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "4f19b132-fb19-4ccd-a44f-e67c8eb4d9ff",
+        "text": "Taux de base",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c56b4ce8-674a-4813-bd15-77752a9d9e03",
+        "text": "Djia",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d9163687-cf99-4eb5-a106-92fbb62bd36f",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "949586ca-1434-4d05-aaca-bd534a95f02d",
+    "text": "Les investisseurs utilisent des indices pour évaluer les performances d'un marché donné.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_949586ca-1434-4d05-aaca-bd534a95f02d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8136fed5-644b-423a-a40d-8736509220ca",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "660992ef-62c6-4089-b9e5-329813e92710",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a2223124-f4c2-41b9-9ca0-482ef40ddbc8",
+    "text": "Les investisseurs utilisent L<label>0</label> pour évaluer le <label>1</label> d'un marché donné.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "15a53888-37c2-4de7-ba2c-31909d54dd6f",
+        "text": "chance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9a30b400-e278-4153-b174-d3db55a2d306",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "e06fb28e-ae11-4717-a97c-b7eef21365fd",
+        "text": "humeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3ea0a605-44b5-45d7-8c19-07ded645434b",
+        "text": "origine",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "17ee0bbf-a4fc-428e-a119-dfe27b4c3d5c",
+        "text": "indices",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "35ca2696-d85c-47c5-a0ab-0bb75f737994",
+        "text": "performance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a8329ac5-b5ed-48d1-8f20-afeffaca3eb7",
+    "text": "Le S&P 500 mesure le cours des actions de 500 des plus grandes sociétés publiques aux États-Unis.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_a8329ac5-b5ed-48d1-8f20-afeffaca3eb7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a0c98666-4f8b-4131-b652-7a88c1ba0729",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6cfa0b19-ff50-469b-90cd-cdabda62f87c",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a8b44651-29a1-467a-b26d-bad2422fcaf6",
+    "text": "S&P 500 est l'un des <label>0</label> les plus couramment utilisés.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4e1828ab-dee1-4721-9353-15e7a2f9961b",
+        "text": "actions",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "80aa8124-c6cd-4e93-a870-b8f8fadbc5f5",
+        "text": "devises",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a0b00a99-6d75-4281-9ec6-2b443d20c554",
+        "text": "obligations",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5504a6f5-a29f-4173-b884-1c92b525673c",
+        "text": "cartes",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fa570c26-0ab5-4f83-9d32-b52578fdb745",
+        "text": "indices de marché",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "aaa473db-487a-4074-aa75-c87a1c00364e",
+    "text": "Le S&P 500 mesure les cours des actions de L<label>0</label> des plus grandes sociétés publiques aux États-Unis.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ad6d22ee-6271-4672-8547-1c6c42816b4f",
+        "text": "dix",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "95c9577e-c69c-4383-8eee-292afbee907f",
+        "text": "400",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ad410b3f-213e-4861-8080-df475502fddb",
+        "text": "200",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "14c5fe26-3443-4123-91ea-378e66680a95",
+        "text": "300",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "503539ce-aa5a-4101-a263-898abf41737e",
+        "text": "500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c10818e3-b70f-4c9e-af82-1f196c353d69",
+    "text": "<label>0</label> est l'un des indices de marché les plus couramment utilisés.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "44b428e7-7fe0-4a03-8053-da98b3849eb5",
+        "text": "Taux d'inflation",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3ea7cb2b-27a2-496e-ada0-8032addb23be",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "93d9355a-acfe-4bb8-92af-25abb3539fae",
+        "text": "Prix du pétrole",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "964491d9-0e13-45d1-9d00-a9d73d620893",
+        "text": "Taux de base",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "46b80af7-ca51-4e21-aac1-02c22c39ac5b",
+        "text": "S&P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cf134f9e-1276-4e5a-8d64-599c4b9be5c9",
+    "text": "Le S&P 500 mesure le cours des actions de 500 du <label>0</label>, des sociétés du L<label>1</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4654eaae-b1d0-4c81-b344-dd61b02bccca",
+        "text": "monde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "735e9252-0a4f-44be-bc0a-2c922966e57a",
+        "text": "moyenne",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1ee4e9b0-3441-4873-b85f-e79a9fd07838",
+        "text": "le plus petit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "697dc375-9b7a-4e4d-b844-e63da84cc8b2",
+        "text": "L'Europe ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "85172cf4-4de8-41f4-8fc3-85a36b9baf0b",
+        "text": "le plus grand",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "eeccd152-23cd-4e82-aa3b-a431792568ba",
+        "text": "NOUS",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "de2ec431-ed38-409c-8762-ab4ad4856cca",
+    "text": "Faire correspondre les images avec des mots",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9c5375d4-453d-49b6-b4dd-160ba30bcb91",
+        "text": "Or",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "14a63be8-2bab-43bf-b2f1-d4f4b3e5187c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_de2ec431-ed38-409c-8762-ab4ad4856cca_9c5375d4-453d-49b6-b4dd-160ba30bcb91.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "834ea555-3e66-43ab-93b5-4997cea22d9a",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_de2ec431-ed38-409c-8762-ab4ad4856cca_802e4019-d481-4970-8823-62c412009000.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "802e4019-d481-4970-8823-62c412009000",
+        "text": "espèces",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "8384c421-c16e-4021-935a-b07cbe71d046",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_de2ec431-ed38-409c-8762-ab4ad4856cca_3a3322d2-22b0-455c-ad41-7341fb35c5a3.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3a3322d2-22b0-455c-ad41-7341fb35c5a3",
+        "text": "action",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "15fdc586-cd9a-4911-bc42-22b4076c8daf",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_de2ec431-ed38-409c-8762-ab4ad4856cca_7de30e50-65ff-4fee-8e37-fb2083cedc75.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "7de30e50-65ff-4fee-8e37-fb2083cedc75",
+        "text": "immobilier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "c36fae0d-1ad6-4634-a7a3-5b7085b1ed42",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_0b027cff-6821-40a6-a970-9624992933d9_f2e9a52e-76f4-4725-8d73-87a44e7344c3_de2ec431-ed38-409c-8762-ab4ad4856cca_faea9095-b3e0-4928-be9e-c941c2cda9be.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "faea9095-b3e0-4928-be9e-c941c2cda9be",
+        "text": "Index (S&P 500)",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      }
+    ]
+  }
+]

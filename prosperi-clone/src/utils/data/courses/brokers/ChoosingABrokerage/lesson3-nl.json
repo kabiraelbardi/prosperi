@@ -1,0 +1,485 @@
+[
+  {
+    "id": "0ce59162-cbd7-4230-97b2-59a373bc0253",
+    "text": "Wat is ook van cruciaal belang om te begrijpen bij het kiezen van een brokerage?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "29bc025f-35a1-4ab7-b368-81f0637698c7",
+        "text": "Makelaarskantoor",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_0ce59162-cbd7-4230-97b2-59a373bc0253_29bc025f-35a1-4ab7-b368-81f0637698c7.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b12e68cf-8cf1-4c0a-8afd-9676ce0b99ba",
+        "text": "Informatiebeveiliging",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_0ce59162-cbd7-4230-97b2-59a373bc0253_b12e68cf-8cf1-4c0a-8afd-9676ce0b99ba.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "954191c8-7ff0-4226-a30c-6be3bf11d042",
+        "text": "Jij Zodiac Sign",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_0ce59162-cbd7-4230-97b2-59a373bc0253_954191c8-7ff0-4226-a30c-6be3bf11d042.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "29d5a65a-c71d-4a08-95cf-578868ae5fe4",
+        "text": "Makelaar's leeftijd",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_0ce59162-cbd7-4230-97b2-59a373bc0253_29d5a65a-c71d-4a08-95cf-578868ae5fe4.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "1906fd46-ca42-46ad-8d42-d3a47a050a59",
+    "text": "De meeste makelaars bieden <label>0</label>-bronnen zoals analistenbeoordelingen uit verschillende bronnen, realtime nieuwsitems en relevante <label>1</label>-gegevens.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2ac17d25-8eda-42a7-ae64-673bf19dcd03",
+        "text": "kosten",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c728ed48-a807-45f2-944c-c80931ab643a",
+        "text": "betaald",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "94e28c92-11c5-46ed-8083-b173c9d719af",
+        "text": "analytisch",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3f6b76ce-82d5-41fb-a879-309207254911",
+        "text": "markt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1f03488d-8020-4342-a199-96ba6a8acea5",
+    "text": "Om de meeste <label>0</label> voor uw geld te verkrijgen, moet u de meest <label>1</label> -makelaar kiezen die op uw interesses is afgestemd.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06039366-08f0-4715-a4db-b010c9362f26",
+        "text": "duur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d867c0e5-decf-4fb3-99bc-61d23672e04b",
+        "text": "persoonlijkheid",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "16bb9334-bdef-4975-a011-5036381ec4ca",
+        "text": "waarde",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "077c0949-491e-4416-9b8f-6ce40e5da97b",
+        "text": "geschikt",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3d2987be-44db-4e3f-a941-76fd13781bbe",
+    "text": "Het testen van het makelaarplatform voordat een echt account wordt geopend, is het beste om de <label>0</label> te beoordelen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f8a15607-4611-4456-ac1f-2aaed3c7af36",
+        "text": "belegger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "48b1da11-7e84-497e-88eb-8375b8de1a03",
+        "text": "geschiedenis",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d7a1cb69-677f-47c2-910c-68920a0a4364",
+        "text": "kwaliteit",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "3d5b1ffb-ebc6-492a-8e7a-f476e6d1fe86",
+    "text": "U moet een vrij nauwkeurige schatting van de kosten hebben voordat u een makelaardij gebruikt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_3d5b1ffb-ebc6-492a-8e7a-f476e6d1fe86.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7c1211de-73f9-4a0b-bbf6-e9e0679d250d",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c544a64d-d8e1-4fda-80db-683b107ddf94",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3f80e1c8-51f2-458d-8330-ade70d4a5eaa",
+    "text": "Wat moet u weten voordat u een brokerage kiest?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b5b7764b-4639-411d-bec9-87b4ce0ff49e",
+        "text": "Het adres van de brokerage",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0b0ce79e-554c-4831-b5c5-1208d13c4a57",
+        "text": "Schatting van de kosten",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "2d6dfef6-e9e0-4020-9626-c1cae4c75f72",
+        "text": "Makelaar's leeftijd",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e5080714-6081-4374-98bc-82f87beea92b",
+        "text": "Het sterrenbeeld van de makelaar",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4c151e8f-dbdb-4b79-b57f-8be3a58a255e",
+    "text": "Makelaars moeten een verzekering en garanties hebben voor bescherming om u te beschermen in geval van falen en fraude.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_4c151e8f-dbdb-4b79-b57f-8be3a58a255e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d3e3d0a4-9e5c-4062-a74e-94cf2198f1da",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "17afe8b7-f0ba-4497-ad57-01288f41a021",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "58442ead-2122-45ad-983c-61a4d125e995",
+    "text": "Het is van cruciaal belang om te begrijpen hoe goed een brokerage uw informatiebeveiliging ondersteunt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_58442ead-2122-45ad-983c-61a4d125e995.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "318ef74c-dd96-420c-8355-4b33be85df0b",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "01019f02-648d-4b87-9387-856f674baffd",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "652f4ae5-2726-4653-b550-b21832c8616f",
+    "text": "Wat is een effectievere aanpak om de kwaliteit van het brokerageplatform te beoordelen dan het zien van een grondige beschrijving van de tools en bronnen die ze bieden?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "100daacb-b49b-4289-92c7-ea6b2439c4c6",
+        "text": "Vertrouw op uw intuïtie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3f6b8019-9874-4f8b-8d0e-d21e692127a3",
+        "text": "Het platform testen",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "de706a1e-ca33-456b-9a87-ebc11b54a325",
+        "text": "Je vrienden vragen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "2288a367-3575-47dd-ac2b-0fe3fc0361f5",
+        "text": "Lees er online over",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "75848fea-f623-47b3-a836-53490a013962",
+    "text": "U moet een geschikte makelaar selecteren op basis van uw doelen en ervaring.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_75848fea-f623-47b3-a836-53490a013962.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "24f7b42b-8284-4886-84e5-2b348a67c969",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "38706213-cf4d-43d4-a4ca-ed5830062f80",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "781800b9-8ed8-475b-834d-4f08e3d53d0f",
+    "text": "De meeste makelaars bieden analytische bronnen zoals analistenbeoordelingen uit verschillende bronnen, realtime nieuwsartikelen en relevante marktgegevens.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_781800b9-8ed8-475b-834d-4f08e3d53d0f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c28ee37c-a33f-472e-8065-cad0dc9ace34",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f5454ade-05fa-49e8-9853-15a73057182d",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b29c08a7-8a6e-4ba7-991e-647a709cf42d",
+    "text": "Het testen van het makelaarplatform voordat een echt account wordt geopend, is het beste om de kwaliteit te beoordelen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/8c4eb8a7-3256-4b76-9003-e7148c963087_6a87b56f-8cd5-4d73-b812-b6e1e6d922be_e8aa2176-a18a-47a5-8614-9f85cfa54c78_b29c08a7-8a6e-4ba7-991e-647a709cf42d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "db06e51b-7930-44b6-ad72-9d7dde1ba0cb",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4127e31f-4388-4c3d-9827-8647205a6634",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "c04aa957-5219-484d-a222-b7c57025906d",
+    "text": "Welke van de volgende is niet een van de analytische bronnen die de brokerage kan bieden?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "53ad1242-37e6-4dd8-9d6b-6fa8568869c3",
+        "text": "Klantenservice",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c360cc86-d50f-4dfa-94f1-af94a5a29ee1",
+        "text": "Analistenbeoordelingen uit verschillende bronnen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d492c5b5-6494-472a-8b09-2158d704bf7b",
+        "text": "Relevante markt- en industriële gegevens",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d49643c2-12ff-442f-9c81-969f6487e6bf",
+        "text": "Realtime nieuwsartikelen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "da112e38-9178-40e1-a7ca-0a399b3afc61",
+    "text": "Welke van de volgende vragen is niet relevant om te beantwoorden voordat u een makelaar kiest?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "79d306e9-b47e-413e-be03-da0c93ce1a65",
+        "text": "Wat is jouw sterrenbeeld?",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "86783bf9-db9f-4a8c-97c7-dbdcc80bc9d3",
+        "text": "Wilt u een actieve of passieve belegger zijn?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3ee9f256-cf14-41b8-ae9c-231c8451a807",
+        "text": "Op wat voor soort effecten wilt u zich concentreren?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "aadd72ce-7e43-4507-ae37-5e44ee7219e5",
+        "text": "Wat zijn uw beleggingsdoelen?",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

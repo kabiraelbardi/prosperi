@@ -1,0 +1,286 @@
+[
+  {
+    "id": "0d78ac53-7da0-4334-9cba-00986b837bf0",
+    "text": "أنت مساهم إذا كنت تملك الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_0d78ac53-7da0-4334-9cba-00986b837bf0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b21c4923-6bb9-4fa1-b3f3-5cef49f76040",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7b9e27a6-9f1a-4ed3-ae06-69baa0ab0455",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "78646b97-051f-4899-814d-250ab728fefd",
+    "text": "يمكنك الاستفادة من الأسهم من خلال الزيادات في أسعار الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_78646b97-051f-4899-814d-250ab728fefd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f34772ca-70b8-4385-9e35-fb037abf7acb",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2f6515c8-db3f-4c71-b420-9f6fabb6b5e3",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7f63c417-9ca3-4887-8684-61f9408cc40c",
+    "text": "يمكن للشركات جمع الأموال عن طريق بيع الأسهم للجمهور.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_7f63c417-9ca3-4887-8684-61f9408cc40c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4fe9477a-3e0c-4a8a-b96c-013449afb71c",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e6e3d763-dd6d-40e6-bbae-fb328d63a5e0",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "89b76bdf-67d4-4e09-8e9e-cb056ee1e978",
+    "text": "جزء من الربح الموزع بين المساهمين بما يتناسب مع حصتهم في الشركة هو:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "85b68d82-049f-46ba-9801-69ccd712c6f6",
+        "text": "عملة مشفرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "abd0d494-244d-4e6e-85b0-3bc910ce0b5e",
+        "text": "مرتب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f24c7eff-e689-457f-a23e-4ba80e0a30c9",
+        "text": "أرباح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "c87d49b9-73ba-4e31-b790-88ba2e1ccb8c",
+        "text": "هدية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b05adee9-ec3a-4d99-a451-8cec57bae961",
+    "text": "توزيعات الأرباح هي جزء من الربح الموزعة بين المساهمين بما يتناسب مع حصتها في الشركة.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_b05adee9-ec3a-4d99-a451-8cec57bae961.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "bb351ae4-f409-4a5c-9de0-2c2a85c2c479",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "62b4c113-d714-418c-be6c-4ced10bbac1b",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "78646b97-051f-4899-814d-250ab728fefd",
+    "text": "يمكنك الاستفادة من الأسهم من خلال الزيادات في أسعار الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_78646b97-051f-4899-814d-250ab728fefd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f34772ca-70b8-4385-9e35-fb037abf7acb",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2f6515c8-db3f-4c71-b420-9f6fabb6b5e3",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7f63c417-9ca3-4887-8684-61f9408cc40c",
+    "text": "يمكن للشركات جمع الأموال عن طريق بيع الأسهم للجمهور.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_7f63c417-9ca3-4887-8684-61f9408cc40c.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4fe9477a-3e0c-4a8a-b96c-013449afb71c",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e6e3d763-dd6d-40e6-bbae-fb328d63a5e0",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "cd43cd5f-3c21-4b49-9144-23ba1c092e6e",
+    "text": "المكسب الرأسمالي هو اختلاف في السعر بين الشراء وسعر البيع.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_cd43cd5f-3c21-4b49-9144-23ba1c092e6e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3548f2f4-d288-48a5-8529-229b0f5aad43",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "92fae1cb-bb67-4f23-93ee-c2be0afb312a",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0d78ac53-7da0-4334-9cba-00986b837bf0",
+    "text": "أنت مساهم إذا كنت تملك الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_0d78ac53-7da0-4334-9cba-00986b837bf0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b21c4923-6bb9-4fa1-b3f3-5cef49f76040",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "7b9e27a6-9f1a-4ed3-ae06-69baa0ab0455",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "78646b97-051f-4899-814d-250ab728fefd",
+    "text": "يمكنك الاستفادة من الأسهم من خلال الزيادات في أسعار الأسهم.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_6097b909-ff38-41ad-b018-9011a8aee51e_78646b97-051f-4899-814d-250ab728fefd.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f34772ca-70b8-4385-9e35-fb037abf7acb",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2f6515c8-db3f-4c71-b420-9f6fabb6b5e3",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

@@ -1,0 +1,590 @@
+[
+  {
+    "id": "01f935f4-15e2-43f5-a3b9-2d3194955091",
+    "text": "الشركات المدرجة في بورصة نيويورك لديها رائع ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f63e9d9d-cd9c-406b-95ef-0cd839cc73da",
+        "text": "مصداقية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "79ff7522-7753-4c4d-9880-ef871441ec62",
+        "text": "موظفين",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "fa0071ef-c925-478b-8879-1a384395f821",
+        "text": "الشعارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "e4eff837-350a-4031-8fc1-3b26246527d1",
+        "text": "المكاتب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "0dd25507-8c2f-4d1e-8905-e45304a1881e",
+    "text": "حاليًا ، فإن بورصة نيويورك مفتوحة للتداول من الاثنين إلى الجمعة من الساعة 9:30 صباحًا إلى الساعة 4:00 مساءً.ET.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_0dd25507-8c2f-4d1e-8905-e45304a1881e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3cc066f0-2d41-4128-84fd-661d7a1c0614",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b4bf973f-f293-46f1-97cf-0c9a8ec013b0",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "276b7fa3-df4b-4af8-8669-d5ad9138e0e6",
+    "text": "<label>0</label> هو سوق مزاد حيث يتم إقران <label>1</label> المطابقة معًا.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ca60f0be-1587-46b3-9431-dea4add038ae",
+        "text": "المستثمرون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "61584153-5d79-4ab7-8a16-60f7b62decf2",
+        "text": "ناسداك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1828beca-cbba-457e-9b3d-937e47ee1fe4",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f91226c3-6710-469b-a56c-e00d4eb97e55",
+        "text": "نيويورك",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ac59f6bb-4542-4568-ad96-41fa5034fdf6",
+        "text": "المشترين والبائعين",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "281e60bb-2d11-481b-86e7-b910a9fa860a",
+    "text": "يستفيد المستثمرون الذين يتاجرون في بورصة نيويورك من مجموعة من ___.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3beaa1d6-6fd3-44cd-86a2-d68c957d5485",
+        "text": "عروض",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "1a1e462c-eb99-4603-ad37-930adffea0ed",
+        "text": "الأسعار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "6b41ae7d-1f7a-45cc-9c09-3fde30ddd93a",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "d8c3572a-62a4-4801-926b-382cf7d5a3e4",
+        "text": "الحماية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 5
+      }
+    ]
+  },
+  {
+    "id": "34dc0dcd-3291-40d2-b5a2-ce2ca381f416",
+    "text": "بورصة نيويورك هي سوق تاجر.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_34dc0dcd-3291-40d2-b5a2-ce2ca381f416.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "26851af8-c146-411d-8cd8-3bf9114e5727",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "0599a89a-b798-429f-a0ae-d3d5f0e768d9",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "897d968f-ba55-4b38-95e0-c55ea370f55d",
+    "text": "تميز أجراس الافتتاح والإغلاق للبورصة بداية ونهاية يوم التداول.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_897d968f-ba55-4b38-95e0-c55ea370f55d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "aa362edc-a21b-429e-850a-8ccf22bcf824",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "58963190-e71d-4d78-b927-1c6acaa043c3",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "951a45c0-048b-4d32-94ea-21a1bb027949",
+    "text": "الشركات المدرجة في بورصة نيويورك لديها <label>0</label> رائع لأنها يجب أن تلبي الإدراج الأولي <label>1</label> والامتثال لمتطلبات الصيانة السنوية.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9a312166-4222-4437-bbe8-6615b005042d",
+        "text": "الأسعار",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fbff36ad-f252-4379-aea5-048bd67db575",
+        "text": "الناس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a3986629-c6bf-4298-ab1b-d0dfbf54acf8",
+        "text": "المكاتب",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5099728e-b98c-46b0-8311-72b2d7f3331d",
+        "text": "مصداقية",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "0d029848-9909-4483-8b8e-143847bf4a24",
+        "text": "متطلبات",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a7b6009f-bbdf-4b74-b9e1-72270c8d6e8d",
+    "text": "من الذي يرن الجرس عادة على الاكتتاب العام؟",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e7632632-788f-4900-9f41-b42f6d11d821",
+        "text": "أشخاص عشوائيين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_a7b6009f-bbdf-4b74-b9e1-72270c8d6e8d_e7632632-788f-4900-9f41-b42f6d11d821.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "789d8e10-559a-4312-a51a-b5c0e321e943",
+        "text": "الرؤساء",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_a7b6009f-bbdf-4b74-b9e1-72270c8d6e8d_789d8e10-559a-4312-a51a-b5c0e321e943.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b8d51d72-c6d0-44fd-9ec7-1a686cb27b1b",
+        "text": "المديرين التنفيذيين للشركة",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_a7b6009f-bbdf-4b74-b9e1-72270c8d6e8d_b8d51d72-c6d0-44fd-9ec7-1a686cb27b1b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "96fac98f-b9fe-469a-aa00-432a81ce6f9a",
+        "text": "المستثمرون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_a7b6009f-bbdf-4b74-b9e1-72270c8d6e8d_96fac98f-b9fe-469a-aa00-432a81ce6f9a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ad5929c8-517e-4dcc-890d-49d2c091c6f6",
+    "text": "علامة الافتتاح والإغلاق ___ للبورصة ببداية ونهاية يوم التداول.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a55e34eb-973c-40e4-ad87-a50be2005f25",
+        "text": "غونغ",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ad5929c8-517e-4dcc-890d-49d2c091c6f6_a55e34eb-973c-40e4-ad87-a50be2005f25.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e8cf9455-0be9-4a7e-938d-140ecfbd7368",
+        "text": "الرقصات",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ad5929c8-517e-4dcc-890d-49d2c091c6f6_e8cf9455-0be9-4a7e-938d-140ecfbd7368.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "cf780b4d-6594-4771-8049-eeb1579828ba",
+        "text": "أجراس",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ad5929c8-517e-4dcc-890d-49d2c091c6f6_cf780b4d-6594-4771-8049-eeb1579828ba.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "cf157c98-9004-4615-8437-2f18a4c15ec8",
+        "text": "الأغاني",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ad5929c8-517e-4dcc-890d-49d2c091c6f6_cf157c98-9004-4615-8437-2f18a4c15ec8.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "b4aed959-753b-4cc3-b1cf-1e193ddf31e0",
+    "text": "تتم دعوة شركة <label>0</label> الجرس ، ولكن في بعض الأحيان تتم دعوة أرقام <label>1</label> الأخرى ، مثل الرياضيين والمشاهير لاتخاذ الجرس.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "33c9b861-1111-476c-9ad6-2867da548711",
+        "text": "خاص",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "92429ad6-97ca-41bd-8807-23b9b9f79e09",
+        "text": "المستثمرون",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "86d35ffe-c976-498a-b383-ecaed8b4699a",
+        "text": "المديرين",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "425a34d6-beac-4937-8bc4-7bf07e00d57d",
+        "text": "عام",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b71f4719-1b88-4fd3-92f0-3d5ddcf86496",
+    "text": "NYSE هو سوق ___ حيث يتم إقران المشترين والبائعين مطابقة معًا.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7394b47f-680a-4b55-8736-ffee2337ff6b",
+        "text": "مزاد علني",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "ddb7dd00-4978-4ad1-b5e3-3962c87dbb57",
+        "text": "العقارات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "19f16cbc-c1ad-4e8f-889a-03019b6ffade",
+        "text": "رفاهية",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "dcfd1cf7-892a-4eb6-a1d1-cebcf6d93b7b",
+        "text": "خضروات",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d",
+    "text": "تطابق الكلمات مع الصور",
+    "image": "",
+    "type": "MATCHING",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fffcbdec-952a-464c-8bd4-c4d3cd6f9a4e",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_9c05323d-ca37-4a59-b60f-e938efb78812.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "9c05323d-ca37-4a59-b60f-e938efb78812",
+        "text": "تنفيذي",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b3ae25bb-6a0a-484c-aeb1-4292859bd42c",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_95bc9c6b-3474-4e66-9922-efe52ba87a35.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "95bc9c6b-3474-4e66-9922-efe52ba87a35",
+        "text": "المستثمر",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "87032b97-9a5a-4ef6-a2b9-90a851048774",
+        "text": "جرس",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3366e73b-e64f-4090-819a-020cefbd89e9",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_87032b97-9a5a-4ef6-a2b9-90a851048774.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "a56cb8a0-0d30-47cc-b1a9-03e72aced942",
+        "text": "لوحة كبيرة",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      },
+      {
+        "id": "e282bdf9-d75c-4c47-ae8e-9dc5177f4b2f",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_a56cb8a0-0d30-47cc-b1a9-03e72aced942.svg",
+        "is_correct": true,
+        "ordering": 4
+      },
+      {
+        "id": "f02714b5-5c45-41c8-8b53-ac7458213685",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_a23d37cb-375e-4f60-9f25-4a89278ef9c6.svg",
+        "is_correct": true,
+        "ordering": 5
+      },
+      {
+        "id": "a23d37cb-375e-4f60-9f25-4a89278ef9c6",
+        "text": "نيويورك",
+        "image": "",
+        "is_correct": false,
+        "ordering": 5
+      },
+      {
+        "id": "70c269ef-b586-44e2-a6fa-eb93d2a27476",
+        "text": "مخازن",
+        "image": "",
+        "is_correct": false,
+        "ordering": 6
+      },
+      {
+        "id": "2f0d3d19-3789-4e50-aa85-42908bc11415",
+        "text": "",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ce0d9363-5a1f-4bdc-b5af-3c00ce0ea77d_70c269ef-b586-44e2-a6fa-eb93d2a27476.svg",
+        "is_correct": true,
+        "ordering": 6
+      }
+    ]
+  },
+  {
+    "id": "dab80e78-d479-4017-bd25-5c0d151f25b5",
+    "text": "يستفيد المستثمرون الذين يتاجرون في بورصة نيويورك من مجموعة من الحماية.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_dab80e78-d479-4017-bd25-5c0d151f25b5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6cd8b447-7d9c-484c-86c3-b95b0cf0347d",
+        "text": "خطأ",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4e646da0-f542-4578-a94c-5648257959f8",
+        "text": "صحيح",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ec780e43-c0aa-457a-bbf9-3a83f5a532b0",
+    "text": "___ الذين يتاجرون على بورصة نيويورك يستفيدون من مجموعة من الحد الأدنى من الحماية.",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "587d491d-2df9-4bcc-a303-725d30a1e760",
+        "text": "الأطباء",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ec780e43-c0aa-457a-bbf9-3a83f5a532b0_587d491d-2df9-4bcc-a303-725d30a1e760.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "86a157e3-5706-41fc-b58a-b49875d4a2fc",
+        "text": "الرؤساء",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ec780e43-c0aa-457a-bbf9-3a83f5a532b0_86a157e3-5706-41fc-b58a-b49875d4a2fc.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ce95302d-7ef1-4db1-8e4a-b366ed0a930b",
+        "text": "الطيارين",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ec780e43-c0aa-457a-bbf9-3a83f5a532b0_ce95302d-7ef1-4db1-8e4a-b366ed0a930b.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "16acffdc-b676-49ed-ab4c-9e3150368238",
+        "text": "المستثمرون",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/f41c787f-e3f7-452d-87fe-6c5df651680b_e642bc16-4ab0-4f77-ab8e-efafc5006539_bdedc9bd-6455-49a5-9f3e-59157f4c6d49_ec780e43-c0aa-457a-bbf9-3a83f5a532b0_16acffdc-b676-49ed-ab4c-9e3150368238.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]

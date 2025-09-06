@@ -1,0 +1,485 @@
+[
+  {
+    "id": "0fa5e864-383b-4ca3-9cca-0df144587337",
+    "text": "ETF ist wie ein Investmentfonds, wird aber normalerweise automatisch verwaltet.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_0fa5e864-383b-4ca3-9cca-0df144587337.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5ea249c6-14cd-40ad-9b0c-0654dac35b9d",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "cee7ef55-07c4-4d03-a327-4e3130de5ef6",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1e673d03-52d4-4b99-a0b5-6ecc50543fa5",
+    "text": "Marktindex und ETF sind die gleichen Dinge.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_1e673d03-52d4-4b99-a0b5-6ecc50543fa5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eb6062aa-6595-455b-baf1-f236cf2ec539",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "b807aebe-b87d-4afe-8351-cfd47d075d5f",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "2493dd42-732f-4346-8073-846b9b101029",
+    "text": "Was ist ETF?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3d92dddf-c280-4806-8f68-cdce6f11955a",
+        "text": "Futures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "2a6a5b95-d9a4-44e2-ab5f-163edc2a0905",
+        "text": "Aktie",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f80f3bc2-8865-41cd-b07d-2cd7f2b014f8",
+        "text": "Börse gehandelter Fonds",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b7d4e732-3e24-40d6-b629-7448292507c9",
+        "text": "Möglichkeit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "2b7fe5a6-2731-4979-84ea-2c67d90d57ae",
+    "text": "Börse gehandelte Fonds handelt wie eine reguläre Aktie auf dem Markt.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_2b7fe5a6-2731-4979-84ea-2c67d90d57ae.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "78f3cbe0-7995-4001-83af-f311e95b9ec3",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a7656a2a-9bb6-4877-a442-1f6e60cece5d",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "38b08755-d45b-4807-bd45-02c457e313ab",
+    "text": "Was verfolgt ein ETF normalerweise?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "70db3a9f-0cb7-41ac-9ba3-67f750df0113",
+        "text": "Wetter",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_38b08755-d45b-4807-bd45-02c457e313ab_70db3a9f-0cb7-41ac-9ba3-67f750df0113.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4e0c2c4d-af0c-4003-8fef-e8eed780d13a",
+        "text": "Grammatik",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_38b08755-d45b-4807-bd45-02c457e313ab_4e0c2c4d-af0c-4003-8fef-e8eed780d13a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "64cff90a-b11c-4707-9634-d4d9aae224c5",
+        "text": "Marktindex",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_38b08755-d45b-4807-bd45-02c457e313ab_64cff90a-b11c-4707-9634-d4d9aae224c5.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "bedfb499-5dda-4f0b-bb4a-9babfef9e6db",
+        "text": "Menschen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_38b08755-d45b-4807-bd45-02c457e313ab_bedfb499-5dda-4f0b-bb4a-9babfef9e6db.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "63139178-47ab-4e89-a2f8-774904bfba5c",
+    "text": "Kann ein ETF eine bestimmte Branche verfolgen?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7ce5685-7e8c-4bd7-b278-d9a2a79dbf8d",
+        "text": "Vielleicht",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bcbafb04-556a-40fb-a4ae-6798ad2108bb",
+        "text": "Ja",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "e3f931d6-3105-473d-a5dc-a0e2d7d76705",
+        "text": "NEIN",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "6d757e5f-3640-43ab-8456-f24b227d9b23",
+    "text": "Ein ETF kann strukturiert werden, um alles vom Preis einer individuellen Ware bis hin zu einer großen und vielfältigen Sammlung von Wertpapieren zu verfolgen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_6d757e5f-3640-43ab-8456-f24b227d9b23.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "004bf5dd-f060-41fc-acf3-a182b17ce44c",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "15523998-1e2d-400f-ab3e-dc24144014ff",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "75570910-bc8e-432e-82c4-dc5cd7ae230b",
+    "text": "Welchen Index verfolgt ein SPDR S & P 500 ETF?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "82f6ed4a-2b3d-4724-9e21-8c6132a5abff",
+        "text": "FTSE 1000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b745b0dc-81fd-48b2-8063-3d0636a3a47a",
+        "text": "S & P 500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "c5745c98-4160-4d76-9822-af70405afc89",
+        "text": "DJI",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8e1b6725-3c16-477d-8db0-698dc3ce8599",
+        "text": "Russell 3000",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "9b34d6b9-879f-46e2-b737-96ff55d37643",
+    "text": "Wählen Sie einen ETF",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "59db3abd-8304-4533-9ca2-e7860b3c8f4e",
+        "text": "Amazon Stock",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_9b34d6b9-879f-46e2-b737-96ff55d37643_59db3abd-8304-4533-9ca2-e7860b3c8f4e.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "debcfe3d-4519-4cd4-aa69-b1083a23feb5",
+        "text": "SPDR S & P500",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_9b34d6b9-879f-46e2-b737-96ff55d37643_debcfe3d-4519-4cd4-aa69-b1083a23feb5.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "cadd0d6c-37da-4c98-b7a0-46e7462b9660",
+        "text": "Apfelbestand",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_9b34d6b9-879f-46e2-b737-96ff55d37643_cadd0d6c-37da-4c98-b7a0-46e7462b9660.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "8ef225bc-1c25-4861-a0a9-fd19d67e6d3e",
+        "text": "BMW",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_9b34d6b9-879f-46e2-b737-96ff55d37643_8ef225bc-1c25-4861-a0a9-fd19d67e6d3e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ce38df74-8d52-449d-b625-7ee78c8a597a",
+    "text": "Was ist ein SPDR S & P 500 (Spion)?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e556aa1d-f771-47b2-be3d-50d52c9ee39c",
+        "text": "Aktie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_ce38df74-8d52-449d-b625-7ee78c8a597a_e556aa1d-f771-47b2-be3d-50d52c9ee39c.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ad64316c-0c28-42cb-b4e6-a1f4c70a9f57",
+        "text": "Derivat",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_ce38df74-8d52-449d-b625-7ee78c8a597a_ad64316c-0c28-42cb-b4e6-a1f4c70a9f57.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "b8e28194-2db6-4332-b2bd-4077631d0690",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_ce38df74-8d52-449d-b625-7ee78c8a597a_b8e28194-2db6-4332-b2bd-4077631d0690.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "97d1a29e-707c-47be-b64d-2ea206abe78f",
+        "text": "Marktindex",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_ce38df74-8d52-449d-b625-7ee78c8a597a_97d1a29e-707c-47be-b64d-2ea206abe78f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d8389de2-98a2-46f1-95b6-6aab332f9d72",
+    "text": "Ein Exchange Traded Fund (ETF) ist eine Art von gepooltem Investitionssicherheit, die ähnlich wie ein Investmentfonds tätig ist.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_d8389de2-98a2-46f1-95b6-6aab332f9d72.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c69dc79f-1b4a-411e-a0d2-b228d3d43b62",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "35693d14-8135-4f6d-9323-e33e02b7ffe8",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "f45becf7-3b6a-41a3-964d-4fca3a986920",
+    "text": "Wenn Sie einen Korb mit Aktien besitzen möchten, möchten Sie vielleicht eine…",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "09aaf1b1-258e-4092-8655-4cdedab31988",
+        "text": "Aktie",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f45becf7-3b6a-41a3-964d-4fca3a986920_09aaf1b1-258e-4092-8655-4cdedab31988.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3bc9843b-1cde-418a-b7f0-5d3f0b0b72fc",
+        "text": "Optionen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f45becf7-3b6a-41a3-964d-4fca3a986920_3bc9843b-1cde-418a-b7f0-5d3f0b0b72fc.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "bf4b61d3-a73c-4860-9cfb-2b8b021320c8",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f45becf7-3b6a-41a3-964d-4fca3a986920_bf4b61d3-a73c-4860-9cfb-2b8b021320c8.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "90998dc9-b524-49aa-ac18-697f7115a49a",
+        "text": "Futures",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f45becf7-3b6a-41a3-964d-4fca3a986920_90998dc9-b524-49aa-ac18-697f7115a49a.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f5588930-92dc-4e91-b14d-dc8d0d3de76a",
+    "text": "Wie wird ein ETF gehandelt?Wie …",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "5f66b788-2cf7-4808-8601-94149cbece3b",
+        "text": "Optionen",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f5588930-92dc-4e91-b14d-dc8d0d3de76a_5f66b788-2cf7-4808-8601-94149cbece3b.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d53d777f-9701-481b-bc18-83bbdc734fd6",
+        "text": "Futures",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f5588930-92dc-4e91-b14d-dc8d0d3de76a_d53d777f-9701-481b-bc18-83bbdc734fd6.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "96f3576e-f880-4e2d-893f-c33bd990519b",
+        "text": "Regulärer Bestand",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f5588930-92dc-4e91-b14d-dc8d0d3de76a_96f3576e-f880-4e2d-893f-c33bd990519b.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "d8dc2e3d-039c-4d49-b2f7-9eb7cb02fb4d",
+        "text": "Autos",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_f5588930-92dc-4e91-b14d-dc8d0d3de76a_d8dc2e3d-039c-4d49-b2f7-9eb7cb02fb4d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "fe3f4cd9-be2b-4e57-9e05-63985e14d01e",
+    "text": "ETFs können sogar strukturiert sein, um bestimmte Anlagestrategien zu verfolgen.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f150c0a5-8d94-4e11-9807-529890a5a313_fe3f4cd9-be2b-4e57-9e05-63985e14d01e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2034abda-0d2a-4a2c-aff0-d8f2c3f3aec1",
+        "text": "WAHR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "39743015-8922-44e2-9fe2-0d5d6255f9de",
+        "text": "FALSCH",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  }
+]

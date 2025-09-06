@@ -1,0 +1,478 @@
+[
+  {
+    "id": "0f146c7c-82e3-42ce-89e9-1fda661cf17e",
+    "text": "L'objectif de l'investissement de L<label>0</label> est de percevoir un portefeuille de sociétés matures qui paient une partie de leurs bénéfices aux propriétaires des actions.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e2cf7e66-d6be-499c-afc5-3d05503ee912",
+        "text": "Croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0c6d82ee-43d9-4dcc-93d4-efb10525bf81",
+        "text": "Active",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9be4779e-138b-4d63-857e-a79fedad46cc",
+        "text": "Valeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd71cbd7-c70e-435d-b2f7-81b3fcaeff3f",
+        "text": "Dividende",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "0f4eecbe-80f8-4aeb-8a55-31759edae369",
+    "text": "Freddy a acheté Tesla pour 10 000 $ et l'a vendu pour 12 000 $ en une semaine.C'est un exemple de",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "63125fa1-3fb5-477e-b483-6715025f3618",
+        "text": "Investissement passif",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "33396623-a756-4249-b008-4489710303c4",
+        "text": "Investissement actif",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1ac9bf47-fc09-4c5c-8f63-1d4b576447d1",
+    "text": "Quand quelqu'un veut un profit élevé et qu'il est prêt à prendre le risque, quelle stratégie devrait-il utiliser?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0a88ed25-e44d-405b-834c-c5478473bcc6",
+        "text": "Valeur",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_1ac9bf47-fc09-4c5c-8f63-1d4b576447d1_0a88ed25-e44d-405b-834c-c5478473bcc6.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "3f985ed2-9ca5-48dd-bc3e-56fd8f5fbb87",
+        "text": "Investissement",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_1ac9bf47-fc09-4c5c-8f63-1d4b576447d1_3f985ed2-9ca5-48dd-bc3e-56fd8f5fbb87.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "aa1e6439-32d5-4549-b1e7-94f4a3239a13",
+        "text": "Commerce",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_1ac9bf47-fc09-4c5c-8f63-1d4b576447d1_aa1e6439-32d5-4549-b1e7-94f4a3239a13.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "1f01fbf8-4351-471e-bcbd-2596e40050b5",
+        "text": "Dividende",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_1ac9bf47-fc09-4c5c-8f63-1d4b576447d1_1f01fbf8-4351-471e-bcbd-2596e40050b5.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "22f3ce60-13d7-47a6-b40c-f1096dc11c2e",
+    "text": "L'investissement en croissance achète des entreprises qui ont un potentiel de hausse élevé.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_22f3ce60-13d7-47a6-b40c-f1096dc11c2e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ca647cba-a11a-4449-b974-44b54afc6563",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "14c53c52-d44d-486c-b28a-3147f88f1e50",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "43a72234-e309-416a-a826-99c769ef8266",
+    "text": "L'objectif de <label>0</label> est de tirer pleinement parti des fluctuations des prix pour battre le marché.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "27a039a7-d424-4424-b056-bc0964b6a6f5",
+        "text": "Investissement de croissance",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2d6885c3-bd11-43ff-b544-300ecae058b3",
+        "text": "Investissement de valeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9cffbe88-5fe1-475d-925f-98875d801f67",
+        "text": "Investissement actif",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "47bc481e-e381-41d5-a8e5-e5e482b3c81d",
+    "text": "Si vous achetez et vendez un stock dans la même journée, c'est",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4554402c-ee6f-4947-8677-4c9b49b9de20",
+        "text": "Investissement",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_47bc481e-e381-41d5-a8e5-e5e482b3c81d_4554402c-ee6f-4947-8677-4c9b49b9de20.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f7103215-9b94-43d4-aef8-fc2ccce70e51",
+        "text": "Valeur",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_47bc481e-e381-41d5-a8e5-e5e482b3c81d_f7103215-9b94-43d4-aef8-fc2ccce70e51.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "d5a03876-046d-4002-be20-0bf074f6775e",
+        "text": "Croissance",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_47bc481e-e381-41d5-a8e5-e5e482b3c81d_d5a03876-046d-4002-be20-0bf074f6775e.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "d3191551-9bca-4242-8358-1afc236504dd",
+        "text": "Commerce",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_47bc481e-e381-41d5-a8e5-e5e482b3c81d_d3191551-9bca-4242-8358-1afc236504dd.svg",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4f4b44f4-faae-4112-819c-46b096cc7c6a",
+    "text": "Un investisseur doit sélectionner un <label>0</label> approprié en fonction de la tolérance au risque et des attentes de revenus.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6e7b6f8f-44b2-4a2c-bf85-05d3479d716c",
+        "text": "Niveau de risque",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "04ca88cb-55b0-4c22-ac58-ce20aa845c89",
+        "text": "Marché boursier",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "611edc61-8a4d-4e94-905e-db878a054bc9",
+        "text": "Investissement actif",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "aeb818db-91c0-41d1-9e98-52cb795ab7a1",
+        "text": "Stratégie d'investissement",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "759aa713-4755-4064-b428-48a08761fea4",
+    "text": "L'investissement à long terme implique plus de risques que le commerce.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_759aa713-4755-4064-b428-48a08761fea4.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3742b6f0-39fb-43c0-ab40-5d5f97406e10",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "98de1db9-058b-4d5b-ab7f-899b8f346dfb",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "76ebdbfa-6041-4ddd-8534-5fcbb313fbd4",
+    "text": "Lorsque vous achetez un stock et le maintenez pendant 10 ans, c'est",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c478ec03-f35e-4412-9a40-74c4214b81e2",
+        "text": "Commerce",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "20c3b58d-b6ea-4b9b-af90-f17dfd8ac39c",
+        "text": "Investissement",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "77aec7ee-491f-4224-abcd-3cc0a9d4e37f",
+    "text": "Quel type de stratégie d'investissement implique plus de fluctuations de valeur de portefeuille?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f75db01e-a6ff-45f7-be7f-4432b2c0aa61",
+        "text": "Passive",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d2057ddd-4800-475f-828e-32aa6bd7f88c",
+        "text": "Croissance",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "8f8aaa8e-dde8-4133-97db-549d41621a64",
+        "text": "Valeur",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      }
+    ]
+  },
+  {
+    "id": "7c1eaea0-26c7-44ae-9ac0-f03f27c97e32",
+    "text": "L'investissement de valeur est d'acheter des entreprises en dessous de leur juste valeur.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_7c1eaea0-26c7-44ae-9ac0-f03f27c97e32.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b383db2a-138d-4406-9007-db2b952a87c4",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "4ece705d-e06a-427b-ab0e-07f04423aa5f",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9939e69f-bfcb-4615-afc7-7c88647e90cc",
+    "text": "L'investissement <label>0</label> achète et détient des actifs pendant longtemps.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "06462513-423d-45a4-a1d6-f2703f7d9582",
+        "text": "Micro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "3aa3eee6-2125-4cdd-a81e-f105b32f87b4",
+        "text": "Active",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f8fd67d6-6553-4b2f-b3e3-d20232312578",
+        "text": "Balançoire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "234d1faa-9543-4a19-a0fc-e35b69ef75f4",
+        "text": "Passive",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "9d08d175-3459-451d-a382-648dfc979463",
+    "text": "L'investissement <label>0</label> implique des transactions à court terme.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4de0dde7-d224-4f40-af80-bdc77bc32ebc",
+        "text": "Micro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "13db8a52-6123-4dd8-887b-6ede16b048c0",
+        "text": "Passive",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "069374aa-92ac-471a-82c5-ad22c11a8d73",
+        "text": "Balançoire",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "888b6f7a-2a0e-4f40-9ac5-ef651999c161",
+        "text": "Active",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f343805d-243b-4efd-a691-8e918693669f",
+    "text": "L'investissement en valeur est une stratégie d'investissement pour les entreprises sous-estimées sur le marché.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_f93feaad-3b74-4f5b-95bd-3007ee080c04_f343805d-243b-4efd-a691-8e918693669f.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e06ba1f5-0585-4312-8ee1-8c77bf2d8b07",
+        "text": "FAUX",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "d934c5cb-a7e8-46ce-85b3-13927e9ea141",
+        "text": "Vrai",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  }
+]

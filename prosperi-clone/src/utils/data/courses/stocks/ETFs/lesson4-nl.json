@@ -1,0 +1,541 @@
+[
+  {
+    "id": "3e6ca8dd-0d74-408c-99d0-49a6c944d94f",
+    "text": "Hoe wordt een ETF verhandeld?Leuk vinden …",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80064a07-9855-4905-8ef2-2b81d7ec502f",
+        "text": "Regelmatige voorraad",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_3e6ca8dd-0d74-408c-99d0-49a6c944d94f_80064a07-9855-4905-8ef2-2b81d7ec502f.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "26a08f93-1032-4aa1-9dfc-608cef5fd298",
+        "text": "Auto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_3e6ca8dd-0d74-408c-99d0-49a6c944d94f_26a08f93-1032-4aa1-9dfc-608cef5fd298.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "c7a2c795-a581-4c53-b4e5-43dd9b930182",
+        "text": "Futures",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_3e6ca8dd-0d74-408c-99d0-49a6c944d94f_c7a2c795-a581-4c53-b4e5-43dd9b930182.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "12f9d860-f914-4a5c-afaf-737ec88c9f66",
+        "text": "Opties",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_3e6ca8dd-0d74-408c-99d0-49a6c944d94f_12f9d860-f914-4a5c-afaf-737ec88c9f66.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "532da8cb-8817-407e-a74b-1d70c42c3098",
+    "text": "ETF's kunnen alle soorten beleggingen bevatten, inclusief aandelen, grondstoffen of obligaties.",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "eca7c9dc-2e63-464b-ae62-d31b4d8ff922",
+        "text": "Ja",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3fb9d99a-75ae-40ab-b037-f086c142b40d",
+        "text": "Nee",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "5afd680b-49ac-4905-ac65-dcdc2d2682cf",
+    "text": "ETF's kunnen zelfs worden gestructureerd om specifieke <label>0</label> -strategieën te volgen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b35cb705-d51c-489e-9e36-5a3fa6b0b947",
+        "text": "race",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f77e4a90-f4a2-4826-98fd-c55ed8eba5ad",
+        "text": "groei",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "abb977b0-8280-4e67-8af2-ee104d720740",
+        "text": "bezit",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6a72ca2f-a0ad-4bc0-bce0-a6f08a0d805d",
+        "text": "investering",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5e7e7ef7-7217-4ca8-bb16-77fe87739157",
+    "text": "Als u een ETF koopt in plaats van een mand met individuele aandelen, zijn uw commissiekosten <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "931ef4cd-ce53-4ea7-bade-bd56effe388f",
+        "text": "hetzelfde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "98790eed-9d83-47fd-902e-572dd973bdd4",
+        "text": "hoger",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "37f7f791-25fc-4b55-84a7-fc3648a1edc2",
+        "text": "lager",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "5ffd26eb-098b-4cdd-b6ff-a3492c998cac",
+    "text": "Een ETF kan gemakkelijk <label>0</label> en <label>1</label> zijn op beurzen gedurende de dag.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f865369a-a9a8-472d-8d4b-8ff0db123eae",
+        "text": "opgemerkt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "442130fc-e6ad-48a6-aed8-7b40af599af5",
+        "text": "gezien",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d7d5d6ef-c64e-4e31-972b-0b08992c8d2e",
+        "text": "afgedekt",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "59fc445e-3889-4de6-949e-ea6abfb0bdbf",
+        "text": "gekocht",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bc131546-7d8f-4891-aa5b-92ed1a3a50a1",
+        "text": "verkocht",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "9fe786bf-5843-40f8-ad8b-c01eb0d3d521",
+    "text": "Een fonds wordt verhandeld in ruil en volgt S&P 500. Het is een ...",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "443d4313-eeaa-4b99-aee4-f73bafe71132",
+        "text": "Voorraad",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_9fe786bf-5843-40f8-ad8b-c01eb0d3d521_443d4313-eeaa-4b99-aee4-f73bafe71132.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e9e520ce-2d60-4ec7-b737-f06e9d1ec037",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_9fe786bf-5843-40f8-ad8b-c01eb0d3d521_e9e520ce-2d60-4ec7-b737-f06e9d1ec037.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "05f23bea-b79b-4380-b13d-fdbea00fdfaf",
+        "text": "Beleggingsfonds",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_9fe786bf-5843-40f8-ad8b-c01eb0d3d521_05f23bea-b79b-4380-b13d-fdbea00fdfaf.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "3d96ea78-346a-46d4-8e3f-7b47b79b9104",
+        "text": "Keuze",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_9fe786bf-5843-40f8-ad8b-c01eb0d3d521_3d96ea78-346a-46d4-8e3f-7b47b79b9104.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a13b359b-a33e-4327-9626-b6e540f22b80",
+    "text": "ETF is als een beleggingsfonds, maar meestal beheerd <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "23f58e13-d346-4a34-bc05-398170770aac",
+        "text": "langzaam",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "9d33a30f-1581-4ff2-a185-5eb0cab939be",
+        "text": "handmatig",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "37521965-b13b-4f79-9235-4ea8a98a5d06",
+        "text": "automatisch",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "a1b5ae51-a089-4f5d-8d54-04ceb0c84bbf",
+    "text": "Selecteer een ETF",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d8e7bb4f-48a8-4c79-b075-bc1abb5b0eb3",
+        "text": "Apple -voorraad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c4181208-dcaf-4874-bf09-239d78053d29",
+        "text": "Amazon Stock",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "14f1845d-b942-43e2-8e5c-0126dc3eff9e",
+        "text": "SPDR S & P500",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "2f21b1e1-b06a-4682-96d8-c8deb29d857f",
+        "text": "BMW",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a67cc936-ae3a-4925-b388-b82c173ce02d",
+    "text": "Als u een mand met aandelen wilt bezitten, wilt u misschien een <label>0</label> kopen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d07a8e3d-b487-4d23-9712-ae5177aab0cd",
+        "text": "Voorraad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "106cb167-d47b-4422-9db9-a08e9abdbc82",
+        "text": "Opties",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "db13e837-a616-4069-9271-f388a0e94dfe",
+        "text": "Futures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bfc54952-7fd2-4354-b880-710f2cae0e0b",
+        "text": "ETF",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c4327ea1-83bf-47b9-b67c-94ea8073c6ae",
+    "text": "Investor Academy is leuk :)",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_c4327ea1-83bf-47b9-b67c-94ea8073c6ae.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f908403b-340b-4d41-82f0-4822695e9f37",
+        "text": "WAAR",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "bf01ed11-c296-4dad-a636-efd410f1904b",
+        "text": "Vals",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "dc593dae-5522-4ddc-b13b-080f659600ff",
+    "text": "Wat is ETF?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "73d99383-fce2-47c4-9002-f4ac33d9b7cf",
+        "text": "Voorraad",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "787a8f7a-6bc3-4912-a476-51f9522a3fdf",
+        "text": "Wisselkoers fonds",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "ef116841-0bd9-4ab5-9d5f-c3cdc1cb4820",
+        "text": "Keuze",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "87acc7c9-33f2-4c35-8594-0f4dab4e1207",
+        "text": "Futures",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "f2f91297-e422-42a7-a61b-40a4d833e960",
+    "text": "Marktindex en ETF zijn <label>0</label> -dingen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac165dbe-15bb-4747-b88e-0d6866618f26",
+        "text": "dezelfde",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6f931cd9-8582-43a3-91bf-f1cf7689fc83",
+        "text": "oud",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c449355d-dee7-4b79-ab27-8ab459418dd1",
+        "text": "nieuw",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "85283688-2611-450a-9fc2-96ce0bbd0a3c",
+        "text": "verschillend",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f3989841-ea42-4b6a-8d97-226059518e08",
+    "text": "Een ETF betaalt dividenden als <label>0</label> -activa dividenden betalen.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ee7f00c5-f913-4f0e-8f59-1040145c38cd",
+        "text": "geen",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "8c577467-92d2-4859-a4df-136c9a788a16",
+        "text": "alle",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6812b170-eb5f-42ac-bd16-9fdb1bba82e2",
+        "text": "ander",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "88f40dd4-8eff-4e3b-80ae-dc41c31006e1",
+        "text": "onderliggende",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "f973b7bb-8eab-475b-a623-d8d7d4ec8f30",
+    "text": "Een fonds wordt verhandeld in ruil en volgt Russell 3000 Index.Het is een …",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ef6937f6-5a8a-45f7-8e82-ee8fc9de31a9",
+        "text": "Beleggingsfonds",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_f973b7bb-8eab-475b-a623-d8d7d4ec8f30_ef6937f6-5a8a-45f7-8e82-ee8fc9de31a9.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "527e35fb-0eb8-4932-b560-6167be4d2476",
+        "text": "Voorraad",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_f973b7bb-8eab-475b-a623-d8d7d4ec8f30_527e35fb-0eb8-4932-b560-6167be4d2476.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "07379e90-d277-4fe3-bc4f-5709031ee81d",
+        "text": "ETF",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_f973b7bb-8eab-475b-a623-d8d7d4ec8f30_07379e90-d277-4fe3-bc4f-5709031ee81d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "18294998-8d4f-4aa0-9282-8900419e5e46",
+        "text": "Keuze",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_ffd0c22a-a342-4a1d-b7fb-fcbb1edd31e6_f1e30669-b9af-41f3-a873-1ad902fa7c47_f973b7bb-8eab-475b-a623-d8d7d4ec8f30_18294998-8d4f-4aa0-9282-8900419e5e46.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

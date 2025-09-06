@@ -1,0 +1,492 @@
+[
+  {
+    "id": "1db5f677-69fa-4d0d-a8f7-fe41aae98ce1",
+    "text": "For every individual, there is an investing strategy that best suits them.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_1db5f677-69fa-4d0d-a8f7-fe41aae98ce1.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2f5c1d37-8f1a-4959-b743-f49e75e9864f",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "31daa727-a8ea-4bcf-b9da-5e4bcaad2640",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4e161db8-219d-40d0-9fc4-2117e2c60c02",
+    "text": "A strategy to focus on collecting dividend-paying stocks is",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ae9fa5a7-2dee-4d9f-b09e-ff041f65ed01",
+        "text": "Active investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "92b07681-ec9c-43af-bc2f-4c770c4ed787",
+        "text": "Growth investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "6d9b04a6-dbec-4e8a-babc-03b28dddcfbc",
+        "text": "Dividend investing",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "6a80c0d3-6a4d-4d6f-adf2-25594dcc5fa1",
+        "text": "Value investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "4eab5134-0b98-447d-860b-9984d287871e",
+    "text": "High-income potential generally involves higher risk.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_4eab5134-0b98-447d-860b-9984d287871e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "0460d1be-6bca-4734-8950-1b4ff840b2d6",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e199f891-4918-4f21-b81b-53227acea68f",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "518ef802-e733-443c-996f-a56ba8b96e15",
+    "text": "Value investing is a strategy that involves buying stocks that appear overpriced.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_518ef802-e733-443c-996f-a56ba8b96e15.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4feebab2-b6b3-4a75-9c5e-83b6eccfb78e",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "ed116aa6-ed3e-4df3-9291-7d02910834ab",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "6251f10a-71b6-4e17-bf23-20ded9b6058b",
+    "text": "Active investing is also called",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e81c90dd-8659-4f43-b562-5a8c26c15330",
+        "text": "Swing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "32de2aec-7b7d-4d14-af14-811cb3b1d0da",
+        "text": "Trading",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "95b0420d-8d89-410f-ad69-ebe0e7cfa167",
+        "text": "Micro",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9c74504f-bafd-4d75-b69b-d35388670c1f",
+        "text": "Hedging",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "6bfffdac-7ea7-49b6-96b7-5a2accb4e9dc",
+    "text": "Which type of investing refers to buying and holding?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4cda5d15-a9b1-4622-9b35-db61dba8a669",
+        "text": "Passive",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_6bfffdac-7ea7-49b6-96b7-5a2accb4e9dc_4cda5d15-a9b1-4622-9b35-db61dba8a669.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "572977a6-ecc3-4f39-9615-edb3f21a778a",
+        "text": "Micro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_6bfffdac-7ea7-49b6-96b7-5a2accb4e9dc_572977a6-ecc3-4f39-9615-edb3f21a778a.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "217f6e0b-5616-4edb-9263-44c13179a94a",
+        "text": "Swing",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_6bfffdac-7ea7-49b6-96b7-5a2accb4e9dc_217f6e0b-5616-4edb-9263-44c13179a94a.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "b8d64c10-7f21-4915-9d3d-118f1a34618c",
+        "text": "Active",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_6bfffdac-7ea7-49b6-96b7-5a2accb4e9dc_b8d64c10-7f21-4915-9d3d-118f1a34618c.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "822eaa7f-a0f8-4b41-be3b-c561d1ce1995",
+    "text": "What strategy focuses on companies whose earnings are expected to increase at an above-average rate?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61139fe0-8954-46eb-9bc5-ebc92f17b094",
+        "text": "Growth investing",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "74eefb54-7852-46a7-8a1c-3f04f4b97f39",
+        "text": "Active investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "e62a8b80-f336-4096-a3c5-bb4840b3c301",
+        "text": "Dividend investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "5b6c05ba-6689-48c8-ab43-0935c78b1858",
+        "text": "Value investing",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "898d4b11-94b7-4697-b96e-8bd6b19ee4bc",
+    "text": "Which type of investing involves short-term transactions?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "87f798bc-49c0-4440-aadd-8d1ec353bf51",
+        "text": "Micro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_898d4b11-94b7-4697-b96e-8bd6b19ee4bc_87f798bc-49c0-4440-aadd-8d1ec353bf51.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e36e74ae-b5d1-4a20-9264-4575d9ce8fd6",
+        "text": "Swing",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_898d4b11-94b7-4697-b96e-8bd6b19ee4bc_e36e74ae-b5d1-4a20-9264-4575d9ce8fd6.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "867362da-feae-4b98-a0a9-b408e59742e3",
+        "text": "Active",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_898d4b11-94b7-4697-b96e-8bd6b19ee4bc_867362da-feae-4b98-a0a9-b408e59742e3.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "5f2d07ea-c2a7-403c-85f1-eb235cea8f31",
+        "text": "Passive",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_898d4b11-94b7-4697-b96e-8bd6b19ee4bc_5f2d07ea-c2a7-403c-85f1-eb235cea8f31.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "993b01b8-ae5c-47b0-bda1-d585e48ad596",
+    "text": "Which one is considered an investment?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "872a5276-6103-4e97-a1b3-88da4feee5b8",
+        "text": "Boat",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_993b01b8-ae5c-47b0-bda1-d585e48ad596_872a5276-6103-4e97-a1b3-88da4feee5b8.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c6d5bfb7-cfcd-4652-8d88-cfdd0984e505",
+        "text": "Sofa",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_993b01b8-ae5c-47b0-bda1-d585e48ad596_c6d5bfb7-cfcd-4652-8d88-cfdd0984e505.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "a33d5fa8-4e1c-4a7f-a52f-3efdf53674fd",
+        "text": "Apple stock",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_993b01b8-ae5c-47b0-bda1-d585e48ad596_a33d5fa8-4e1c-4a7f-a52f-3efdf53674fd.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "0cdbd781-db61-43e9-835c-58beecd4faa8",
+        "text": "Iphone",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_993b01b8-ae5c-47b0-bda1-d585e48ad596_0cdbd781-db61-43e9-835c-58beecd4faa8.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a93ee2b6-6526-40e5-a99f-9f7c35a8d57b",
+    "text": "What are the main styles of investing?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "01106985-3a5e-479e-b09a-2bce04ae085c",
+        "text": "Hard & soft",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "da5d2895-dcb8-441d-8980-2b8392ae08cd",
+        "text": "Running & walking",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "139e6643-bef4-4171-82dc-a50e00dbfd39",
+        "text": "Active & passive",
+        "image": "",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "b9e5c4a7-53fe-4727-96a4-260f806b053f",
+        "text": "Red & green",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "a9bb1d10-e956-421d-9f3b-3156eb387c12",
+    "text": "Active investing requires little time.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_a9bb1d10-e956-421d-9f3b-3156eb387c12.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "80390f75-e6b0-4ed5-8b58-5ca6ddd07c95",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "c3f9bb76-ca9e-4566-80cc-e14d11f82dd2",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b830d7c4-22a6-4f6c-a159-7fbf8b38e43e",
+    "text": "There is only one way of investing.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_b830d7c4-22a6-4f6c-a159-7fbf8b38e43e.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cd630966-e5de-4924-a479-055ede73d1b3",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1a094230-dbb1-4dc8-b231-2e0b2d0a5b83",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e14579e0-bf30-491f-9c10-e2e07b46e034",
+    "text": "Passive investing usually requires low maintenance.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_e14579e0-bf30-491f-9c10-e2e07b46e034.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "714ad04e-52f8-49cd-b0a2-4aadc63e1957",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "6fef7b3c-d203-47d3-8533-7b7e7da6b5d9",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "e6f1e512-7170-4137-8d91-2325a55e176f",
+    "text": "What do you select based on your risk and return expectations?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a9a6ac21-cf5f-40ee-bb76-a89f38af2f6f",
+        "text": "Education",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_e6f1e512-7170-4137-8d91-2325a55e176f_a9a6ac21-cf5f-40ee-bb76-a89f38af2f6f.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "f93e0bdc-832b-4cda-8951-0ac3b8db543f",
+        "text": "Phone",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_e6f1e512-7170-4137-8d91-2325a55e176f_f93e0bdc-832b-4cda-8951-0ac3b8db543f.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "182b2ac9-d4fe-46f4-8953-e4a38870f33d",
+        "text": "Investing strategy",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_e6f1e512-7170-4137-8d91-2325a55e176f_182b2ac9-d4fe-46f4-8953-e4a38870f33d.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "00fa0a2e-8b41-4fbb-8509-aebb087fe3f4",
+        "text": "Salary",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_f272f74c-2ba1-43f0-9c7a-235b817d4247_12f8d14b-689b-49dc-9907-f396a565633c_e6f1e512-7170-4137-8d91-2325a55e176f_00fa0a2e-8b41-4fbb-8509-aebb087fe3f4.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

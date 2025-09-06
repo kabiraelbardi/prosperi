@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "645165ce619cc8a983e69644"
+  },
+  "user_id": "645165cd619cc8a983e69643",
+  "cash": 2000,
+  "streak": 0,
+  "current_course": 1,
+  "current_lesson": 0,
+  "next_reward_timestamp": {
+    "$numberLong": "1683241200000"
+  },
+  "total_invested_today": 0
+}]

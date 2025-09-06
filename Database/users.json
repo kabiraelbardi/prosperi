@@ -1,0 +1,11 @@
+[{
+  "_id": {
+    "$oid": "645165cd619cc8a983e69643"
+  },
+  "email": "sarah.rachid@gmail.com",
+  "username": "sarah",
+  "password": "azerty",
+  "is_active": true,
+  "is_news_active": true,
+  "is_news_letter_active": true
+}]

@@ -1,0 +1,548 @@
+[
+  {
+    "id": "05ad461b-836c-4307-940b-ae9d3cdba338",
+    "text": "There are two main types of stock: <label>0</label> and preferred.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ac6c0d99-ec32-462a-8a37-2962996aed7b",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6d9f4f7e-9a8f-4569-b7db-ec93b5e4876a",
+        "text": "advanced",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ae0ab627-2e1a-4183-8583-863b2e8fb628",
+        "text": "Preferred",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f6219f12-3543-4dde-9fe4-93f7cbc352f1",
+        "text": "common",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "10c45af2-e47e-49a2-8212-f628e2d58468",
+    "text": "Common stockholders have the right to vote on company policies",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_10c45af2-e47e-49a2-8212-f628e2d58468.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b5c6b40-97d5-4323-adba-aab05c961577",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3035a071-f503-4a4f-847d-8229caaae2dc",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "167f0735-ac23-49e3-b990-dad696ec8300",
+    "text": "Common stocks are also called <label>0</label> shares.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6e466ff5-d263-461d-abc3-8ec2a1242f77",
+        "text": "Preferred",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "66f52817-b79b-44bb-9358-fa0131cdf341",
+        "text": "value",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "128e78fe-be5b-4b96-bed1-7328db2e4301",
+        "text": "growth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "2ea452bc-5ce5-4fee-a431-9203d8ebfaa8",
+        "text": "ordinary",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "2083bf95-297b-47a0-9395-8e6d6ecc740d",
+    "text": "Common stockholders have the right to <label>0</label> on company policies.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "cda86fd8-4951-4e2d-9fbc-aaa14989a11c",
+        "text": "change",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "5e9d4933-190d-49ec-843a-6296d05c3fa3",
+        "text": "Restrict",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "66bcefbb-924f-4cc6-823e-25597706e34c",
+        "text": "develop",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6b745ecf-4303-4e56-be95-f7e6169eaa3d",
+        "text": "vote",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "21ae6205-734a-439d-b054-aa89327f2a8e",
+    "text": "There are two main types of stock: <label>0</label> and <label>1</label> .",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "f65aabda-2526-4050-bc59-0602d3610a16",
+        "text": "Advanced",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "dd74452a-96ab-4563-a38a-5a74869dd25d",
+        "text": "growth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0fb905cc-47de-4c20-b533-930bbe000c9c",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "fccb5fc8-ac23-49a7-ad40-d8f8e55a5b52",
+        "text": "common",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "d11fe02e-ee01-49ae-b551-4d58d1335b86",
+        "text": "preferred",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "3b603f52-cd21-4b61-8f4a-da116e392ea0",
+    "text": "There are two main types of stock: common and preferred.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_3b603f52-cd21-4b61-8f4a-da116e392ea0.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b381eab3-76a0-4e1f-afaa-5c4d7695b3e9",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "5206bec0-0494-497c-8607-477a02faa680",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "7acc7259-1976-4296-8ff7-c061686b5d8f",
+    "text": "Select a common stock type",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fbfb484a-e204-4d97-ae64-987c6faff621",
+        "text": "cash",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_7acc7259-1976-4296-8ff7-c061686b5d8f_fbfb484a-e204-4d97-ae64-987c6faff621.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "bca3a2e1-8dad-4a8b-a858-eebe2d440a43",
+        "text": "oil",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_7acc7259-1976-4296-8ff7-c061686b5d8f_bca3a2e1-8dad-4a8b-a858-eebe2d440a43.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "3bbdac73-db00-4420-89ee-21a7b5e68e00",
+        "text": "Stock/share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_7acc7259-1976-4296-8ff7-c061686b5d8f_3bbdac73-db00-4420-89ee-21a7b5e68e00.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "3695b190-03ae-4276-8f45-e6d29d84633e",
+        "text": "Gold",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_7acc7259-1976-4296-8ff7-c061686b5d8f_3695b190-03ae-4276-8f45-e6d29d84633e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "8efb9837-a68c-46f8-b763-a60fbc0a1fab",
+    "text": "Select a preferred stock type",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "302d93bf-eacf-4c7f-9b92-ea9f7dca8b7d",
+        "text": "Stock/share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_8efb9837-a68c-46f8-b763-a60fbc0a1fab_302d93bf-eacf-4c7f-9b92-ea9f7dca8b7d.svg",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "953544a0-7168-4ad9-92af-d56b1c58372d",
+        "text": "real estate",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_8efb9837-a68c-46f8-b763-a60fbc0a1fab_953544a0-7168-4ad9-92af-d56b1c58372d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "03818a99-995c-400c-b3a8-4a94ec46f4ce",
+        "text": "crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_8efb9837-a68c-46f8-b763-a60fbc0a1fab_03818a99-995c-400c-b3a8-4a94ec46f4ce.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "fad4d3fd-39f8-47c8-9e21-2494741b22e3",
+        "text": "Gold",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_8efb9837-a68c-46f8-b763-a60fbc0a1fab_fad4d3fd-39f8-47c8-9e21-2494741b22e3.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "95d6ccca-aa72-4f27-845b-105a309a6e99",
+    "text": "There are two main types of stock: common and <label>0</label> .",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4fcf91f0-0304-4c19-90ad-3ff2bf4824d3",
+        "text": "Common",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "0cfb61a5-7de6-4619-93df-2c8aa5e68dab",
+        "text": "advanced",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ccd9ebfd-94c1-4078-818e-bd151a890520",
+        "text": "growth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "1229b8f4-4dda-4180-8e9d-1402fa65cfe6",
+        "text": "preferred",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "c9304ba2-37d5-4f93-b466-735cc36e28d3",
+    "text": "<label>0</label> stocks are also called ordinary shares.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "1d5b99f1-aebd-428e-a70a-117b95f73979",
+        "text": "simple",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "803b4f40-fcf6-4067-8fcd-11f6871dc356",
+        "text": "Preferred",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "bc8ec7e1-55e0-4d1d-b27b-871e25fa97d3",
+        "text": "growth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "150da8d0-a29e-461a-aeaa-dc5d120752bb",
+        "text": "Common",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "dae8ef5b-2c41-472b-8652-44c674404548",
+    "text": "<label>0</label> stocks are also called <label>1</label> shares.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ca3e6698-b837-42e7-81b6-30c42b078a0b",
+        "text": "value",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "7594233a-d698-42f9-a265-e1c3b848ef96",
+        "text": "Preferred",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "97803e7c-f027-4f3e-b27a-934faa1aeb51",
+        "text": "growth",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "a3af52a2-7dec-42ba-8910-e142028dd7f3",
+        "text": "Common",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "446a87df-d37c-4587-a589-8f04f83952ab",
+        "text": "ordinary",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "defbb361-24c3-4dac-a821-333c14935b75",
+    "text": "Select a common stock type",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "fc68909a-0640-4741-a9d2-bf1ac4b3420d",
+        "text": "cash",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_defbb361-24c3-4dac-a821-333c14935b75_fc68909a-0640-4741-a9d2-bf1ac4b3420d.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "b2933a18-edf1-4eda-b9eb-ea522bee026c",
+        "text": "Stock/share",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_defbb361-24c3-4dac-a821-333c14935b75_b2933a18-edf1-4eda-b9eb-ea522bee026c.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "893ddb24-61b9-4581-91bf-6c38581262c2",
+        "text": "crypto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_defbb361-24c3-4dac-a821-333c14935b75_893ddb24-61b9-4581-91bf-6c38581262c2.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c9fc4f50-97da-47de-9fcf-a07d7bf8b524",
+        "text": "Gold",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_defbb361-24c3-4dac-a821-333c14935b75_c9fc4f50-97da-47de-9fcf-a07d7bf8b524.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "ed2358e4-1362-4301-aff7-0b7c473b359a",
+    "text": "Common stocks are also called ordinary shares.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/b91e26e9-327e-4363-92f7-4eeff56e2f3c_bddb2e29-5ae5-47b7-9844-2f34aea5e5c4_4dc04db1-a609-4421-acff-b364ea053075_ed2358e4-1362-4301-aff7-0b7c473b359a.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "7f813329-91bf-4658-a78a-a1d247bf9f3f",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a3bb915e-9d9b-4604-af7c-b89f63e4e658",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "ede3ca8e-7249-4b05-b105-e7f055c3a056",
+    "text": "Common stockholders have the right to … on company policies",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a47a769f-af62-47c7-9bb2-5f0c65e66919",
+        "text": "Restrict",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "373a65eb-a803-488f-9b9e-dd96042545f5",
+        "text": "vote",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "348c20b2-1d42-4663-a7e7-b16212d59cfa",
+        "text": "change",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "18372226-3d48-4563-ae3c-b19121e230c7",
+        "text": "develop",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  }
+]

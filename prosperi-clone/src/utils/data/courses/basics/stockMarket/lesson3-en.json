@@ -1,0 +1,443 @@
+[
+  {
+    "id": "1cbb677b-907e-4346-a860-75e9b2289108",
+    "text": "How stock markets are regulated?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "3878538e-7a6c-4039-9807-8140fc2529ed",
+        "text": "Not regulated",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "03dc90df-d273-40bf-b3c1-d03e5c2ebdfc",
+        "text": "By government authorities",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "1dc56239-431e-458b-870d-43d3e7d58c17",
+    "text": "When someone refers to a price of a stock as “going to the moon”, it’s price is <label>0</label>.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c2c2676b-8ca4-444c-84bf-75c7a4b1b949",
+        "text": "Falling",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "d851f396-d23a-4b34-abde-1f5c2e7d1f72",
+        "text": "Flat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "de3788ff-7eaf-42af-b4ad-68d7c3b75a90",
+        "text": "Rising",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "2544657f-2284-43b1-a9b7-f085ec64d7e7",
+    "text": "Broker is an intermediary between an investor and a securities exchange",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_2544657f-2284-43b1-a9b7-f085ec64d7e7.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "b7953030-1f95-4bbb-888b-4017feef6632",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "3b743f38-5148-48f2-8046-ead1aa003346",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "4b9449f7-1694-4b71-a2d8-8b182d746cce",
+    "text": "The chance of being scammed in the stock market is very high.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_4b9449f7-1694-4b71-a2d8-8b182d746cce.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "a2af1c37-4aa1-4413-80eb-addcca7cb755",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "714b1953-5fd9-4d43-b0fa-649916515c8d",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "61bed885-811e-48a0-b99d-ba075a4750a7",
+    "text": "When the stock prices are rising, it is called <label>0</label> market.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8ab20ebd-630b-4d87-9e6a-543312c86a7e",
+        "text": "Flat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "817e3f2f-f932-47b8-bfd2-740f06b9c3c6",
+        "text": "Bear",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "f1bc99f6-233d-4154-b9ad-ad2895864093",
+        "text": "Bull",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "7a49a51a-0373-495b-8928-264801d6d23d",
+    "text": "New York Stock Exchange is also known as NYSE.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_7a49a51a-0373-495b-8928-264801d6d23d.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "e99f2523-f890-4171-b037-4e567a326fd9",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "a545b8a2-8a46-4140-908a-67eb2d773867",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "831ce641-758d-44fd-b342-dbaa98903dd8",
+    "text": "The stock market is where company shares are traded",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_831ce641-758d-44fd-b342-dbaa98903dd8.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c50f625c-c214-4d1a-9cc9-3a3e6207a3ee",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "e816d74d-b1da-4098-931d-8b9c4a6c9168",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "91c3bb6f-0fbb-493d-8875-a51d7acbb789",
+    "text": "The stock market is an unregulated and illegal venue.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_91c3bb6f-0fbb-493d-8875-a51d7acbb789.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4a4e0532-498c-4ded-ae6f-37962c46e874",
+        "text": "True",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "efdb75a9-b67b-468a-9fb7-4df1d2f7e7a1",
+        "text": "False",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "a7b4c280-6db8-4022-8ea6-330eb6560128",
+    "text": "Amazon is a technology giant. Where can you buy its shares?",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "8aef49fb-ce0a-483c-9a0a-7fc51a4eff53",
+        "text": "NYSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_a7b4c280-6db8-4022-8ea6-330eb6560128_8aef49fb-ce0a-483c-9a0a-7fc51a4eff53.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "62b1dad5-8540-4c81-a500-1b32c9475fd0",
+        "text": "NASDAQ",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_a7b4c280-6db8-4022-8ea6-330eb6560128_62b1dad5-8540-4c81-a500-1b32c9475fd0.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "8a19c4d4-a03d-46b8-bfe9-bb781a07855b",
+        "text": "LSE",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_a7b4c280-6db8-4022-8ea6-330eb6560128_8a19c4d4-a03d-46b8-bfe9-bb781a07855b.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "c4f39439-305f-472d-8af7-db487ce9e8bf",
+        "text": "HKX",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_a7b4c280-6db8-4022-8ea6-330eb6560128_c4f39439-305f-472d-8af7-db487ce9e8bf.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c8dd7fa8-697f-4a80-ab05-b60641d83c3a",
+    "text": "Only <label>0</label> companies are traded on stock exchanges.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "007c2a90-9205-4f74-9525-7253a97b7232",
+        "text": "Private",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "c758a2b8-4025-4a5a-bccf-7c2c21c7286e",
+        "text": "New",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "ad34be86-6fd7-4ca8-a481-13d98292716c",
+        "text": "Public",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "cd0c8d0d-88aa-48c4-8ce0-dd0cd0b105c6",
+    "text": "Nasdaq is an electronic marketplace where many technology giants are traded.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_1333b603-922f-4b88-ac93-6a6eebe9570c_849f4f4f-69da-448d-a2b6-e3c606ff7ad8_cd0c8d0d-88aa-48c4-8ce0-dd0cd0b105c6.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "d4e5a032-3f9f-42ec-9dd4-51fe808adf97",
+        "text": "True",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "59a6b8db-58a5-4679-b5e1-2c35b7e12940",
+        "text": "False",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "d752048d-ffd1-4e93-a42c-101c84f55127",
+    "text": "Where can you buy Coca-Cola stock?",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "6758f0f7-6f5f-4e6c-a22e-25e00bd46835",
+        "text": "Shop",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "e296b7e5-0f56-4e22-a4c7-b9711bf316ad",
+        "text": "NYSE",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "731bd261-79cb-4f4e-a410-71c35a2670c7",
+        "text": "Ebay",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "846c2ded-aede-4f31-a634-740027a4db1c",
+        "text": "Amazon",
+        "image": "",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "d8d2fd22-d8cd-4aef-b841-f2301e13ccb2",
+    "text": "Primary market is where companies sell their share for the <label>0</label> time.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "4256846b-8f49-4ade-9215-f63548919951",
+        "text": "Third",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "6ec3b349-813e-441c-8ef0-66c732f079c6",
+        "text": "Second",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "947a491f-6f47-4285-93e5-93f8cc499a50",
+        "text": "First",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  },
+  {
+    "id": "e45688b3-3e78-4d8a-abc0-9eea906df381",
+    "text": "When the stock prices are falling, it is called <label>0</label> market.",
+    "image": "",
+    "type": "GAP_FILL",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "21745961-1df7-4436-b92c-086b1efd63c9",
+        "text": "Bull",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "93abe2b4-6f9a-4ace-97a0-534cd6c0e49a",
+        "text": "Flat",
+        "image": "",
+        "is_correct": false,
+        "ordering": 0
+      },
+      {
+        "id": "89c90a42-79aa-4d36-b338-aa1909899811",
+        "text": "Bear",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      }
+    ]
+  }
+]

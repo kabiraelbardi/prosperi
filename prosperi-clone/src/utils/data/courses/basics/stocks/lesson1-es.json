@@ -1,0 +1,315 @@
+[
+  {
+    "id": "c85d30d2-cf70-4e51-9dd3-3afeb0b0b460",
+    "text": "Se llama una propiedad en una empresa:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b9c50e6-06f2-4b31-bbb0-0f235e3508f7",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c85583af-1717-4516-8c50-922e42cb93e8",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ebbbbd88-5968-49a0-800f-9d37b402252d",
+        "text": "Deuda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9067380c-1569-4abc-a1e4-ce178687bd3d",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "09955e3b-b5a1-40a9-90ce-3fbd80247255",
+    "text": "Una propiedad en una empresa es las acciones.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_09955e3b-b5a1-40a9-90ce-3fbd80247255.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2095310a-7bd1-449b-bdd2-596c13bfa949",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "f76744b1-9efd-4e1f-b90c-5ce78984d934",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "0f83c81e-9e5d-4734-99dd-c2e3d318fc22",
+    "text": "Seleccione una acción/acción de una empresa pública",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "712e6806-bb8f-4192-b1dd-f2ee7d7126d9",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_712e6806-bb8f-4192-b1dd-f2ee7d7126d9.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "50eabbf0-6cc0-4564-a2bf-509ad2e28e64",
+        "text": "Netflix",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_50eabbf0-6cc0-4564-a2bf-509ad2e28e64.svg",
+        "is_correct": true,
+        "ordering": 2
+      },
+      {
+        "id": "03c6381f-9af9-4eaa-a522-8af2264a1963",
+        "text": "Aceite",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_03c6381f-9af9-4eaa-a522-8af2264a1963.svg",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "0a417981-3309-446d-b34e-9677d681ab6d",
+        "text": "Bienes raíces",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_0f83c81e-9e5d-4734-99dd-c2e3d318fc22_0a417981-3309-446d-b34e-9677d681ab6d.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "5ef914bb-9d51-4766-acda-dbc9d83059de",
+    "text": "Seleccione una acción/acción de una empresa pública",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "07019808-ab79-407d-993d-af55d4df23bc",
+        "text": "Dinero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_07019808-ab79-407d-993d-af55d4df23bc.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "460d4ef4-b715-4658-8879-14270d3e7c54",
+        "text": "Trigo",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_460d4ef4-b715-4658-8879-14270d3e7c54.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "f9b4bd18-6136-4ae9-acfd-8f5bb8f55605",
+        "text": "Manzana",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_f9b4bd18-6136-4ae9-acfd-8f5bb8f55605.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "65de3f86-c5c7-4318-97ef-9857f884394e",
+        "text": "Deuda",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_5ef914bb-9d51-4766-acda-dbc9d83059de_65de3f86-c5c7-4318-97ef-9857f884394e.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "694fdffd-d117-412a-90d3-2008727954c9",
+    "text": "Cuando una empresa quiere expandirse y requiere dinero adicional, puede emitir acciones.",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_694fdffd-d117-412a-90d3-2008727954c9.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "c7529dc0-1450-4de3-ac96-2828b6c4b56d",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "1873bb4d-24e3-4352-9976-1fdc322a2cb8",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "83288781-e6a5-432a-973b-eb16815452cd",
+    "text": "Bond es una propiedad en una empresa.",
+    "image": "",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "9d9598b4-6240-4221-af16-b504c27f9cf6",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": true,
+        "ordering": 1
+      },
+      {
+        "id": "5e2cac43-a041-4dfb-82cb-dd9c818e6404",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "84348040-cc80-4d52-8ae0-07efdeb29bb5",
+    "text": "Las acciones y las acciones son términos intercambiables",
+    "image": "https://d16u1tlpnq9jj6.cloudfront.net/questions/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_84348040-cc80-4d52-8ae0-07efdeb29bb5.svg",
+    "type": "BOOLEAN",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "ff3b8b1a-d7c7-4c1c-aa0e-7a55663f83a6",
+        "text": "FALSO",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c8874bdb-b4c1-4eeb-98cf-276aff7a36fe",
+        "text": "Verdadero",
+        "image": "",
+        "is_correct": true,
+        "ordering": 2
+      }
+    ]
+  },
+  {
+    "id": "b2118492-34b4-4b1f-8815-e91c034a2cb1",
+    "text": "Seleccione una acción/acción de una empresa pública",
+    "image": "",
+    "type": "SINGLE_MEDIA",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "61e0c76a-96a4-41fe-8fd9-d7445a8fbacc",
+        "text": "Oro",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_61e0c76a-96a4-41fe-8fd9-d7445a8fbacc.svg",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "79ab70da-9bee-4f62-8328-26e41f2dc87d",
+        "text": "Cripto",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_79ab70da-9bee-4f62-8328-26e41f2dc87d.svg",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "2ffd5b73-824a-4cac-8712-12eeac6bcb01",
+        "text": "Tesla",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_2ffd5b73-824a-4cac-8712-12eeac6bcb01.svg",
+        "is_correct": true,
+        "ordering": 3
+      },
+      {
+        "id": "cb21a93a-3277-4e72-86c0-9d115902443f",
+        "text": "Dinero",
+        "image": "https://d16u1tlpnq9jj6.cloudfront.net/choices/3652543b-dbea-4865-b482-05c70d00e663_742001ae-bd27-4b33-a2cf-d40ef6d807df_d6369b90-7d96-401b-8d9d-857739d14f14_b2118492-34b4-4b1f-8815-e91c034a2cb1_cb21a93a-3277-4e72-86c0-9d115902443f.svg",
+        "is_correct": false,
+        "ordering": 4
+      }
+    ]
+  },
+  {
+    "id": "c85d30d2-cf70-4e51-9dd3-3afeb0b0b460",
+    "text": "Se llama una propiedad en una empresa:",
+    "image": "",
+    "type": "SINGLE_TEXT",
+    "hints": {},
+    "show_after": false,
+    "positive_text": "",
+    "negative_text": "",
+    "is_active": true,
+    "choices": [
+      {
+        "id": "2b9c50e6-06f2-4b31-bbb0-0f235e3508f7",
+        "text": "Cripto",
+        "image": "",
+        "is_correct": false,
+        "ordering": 1
+      },
+      {
+        "id": "c85583af-1717-4516-8c50-922e42cb93e8",
+        "text": "Dinero",
+        "image": "",
+        "is_correct": false,
+        "ordering": 2
+      },
+      {
+        "id": "ebbbbd88-5968-49a0-800f-9d37b402252d",
+        "text": "Deuda",
+        "image": "",
+        "is_correct": false,
+        "ordering": 3
+      },
+      {
+        "id": "9067380c-1569-4abc-a1e4-ce178687bd3d",
+        "text": "Existencias",
+        "image": "",
+        "is_correct": true,
+        "ordering": 4
+      }
+    ]
+  }
+]
